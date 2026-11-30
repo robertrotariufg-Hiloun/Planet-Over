@@ -4,18 +4,18 @@ public class WeaponController : MonoBehaviour
 {
     [SerializeField]
     private float knockBackForce;
+
     private Animator animator;
     private LevelManager levelManager;
     private PlayerController player;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         animator = GetComponent<Animator>();
         levelManager = FindObjectOfType<LevelManager>();
         player = GetComponentInParent<PlayerController>();
     }
-    // Update is called once per frame
+
     public void Attack()
     {
         animator.SetTrigger("Attack");
@@ -24,18 +24,26 @@ public class WeaponController : MonoBehaviour
     {
         if (collision.CompareTag("Enemy"))
         {
-            EnemyBase enemy = collision.GetComponent<EnemyBase>();
 
-            if (enemy != null)
+
+            // Busca l'enemic al mateix objecte o als seus pares
+            ReptilianEnemy reptilian = collision.GetComponentInParent<ReptilianEnemy>();
+
+            if (reptilian != null)
             {
-                enemy.TakeDamage(player.damage);
-                enemy.KnockBack(knockBackForce, (enemy.transform.position - transform.position).normalized);
+                reptilian.TakeDamage(player.damage);
+                reptilian.KnockBack(
+                    knockBackForce,
+                    (reptilian.transform.position - transform.position).normalized
+                );
             }
         }
-        /*else if (collision.CompareTag("Wood"))
-        {
-            Destroy(collision.gameObject);
-            levelManager.AddItem("Wood", 1);
-        }*/
     }
+
+    /*else if (collision.CompareTag("Wood"))
+    {
+        Destroy(collision.gameObject);
+        levelManager.AddItem("Wood", 1);
+    }*/
 }
+

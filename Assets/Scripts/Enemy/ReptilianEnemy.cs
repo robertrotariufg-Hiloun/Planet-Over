@@ -1,4 +1,4 @@
-
+using System.Collections;
 using UnityEngine;
 
 public class ReptilianEnemy : MonoBehaviour
@@ -8,7 +8,8 @@ public class ReptilianEnemy : MonoBehaviour
         Idle,
         Patrol,
         Chase,
-        Search
+        Search,
+        ReturnSpawn
     }
 
     [Header("Comportament")]
@@ -37,23 +38,40 @@ public class ReptilianEnemy : MonoBehaviour
 
     [Header("Referències")]
     [SerializeField] private Transform visual;
+    [SerializeField] private Animator animator;
+
+    [Header("Vida")]
+    [SerializeField] private float maxHealth = 100f;
+
+    [Header("Efecte de dany")]
+    [SerializeField] private float flashDuration = 0.1f;
+
+    [Header("Mort")]
+    [SerializeField] private float deathFadeDuration = 1f;
 
     private Rigidbody2D rb;
+    private SpriteRenderer spriteRenderer;
     private Transform player;
     private EnemyState currentState;
 
     private Vector2 facingDirection = Vector2.down;
     private Vector2 lastKnownPosition;
     private Vector2 originalFacingDirection;
+    private Vector2 spawnPosition;
 
     private int currentPatrolPoint;
     private int lookDirection = 1;
 
+    private float currentHealth;
     private float waitTimer;
     private float lookTimer;
 
     private bool waiting;
     private bool searching;
+    private bool isDead;
+
+    private Color originalColor;
+    private Coroutine flashCoroutine;
 
     private void Start()
     {
@@ -62,18 +80,37 @@ public class ReptilianEnemy : MonoBehaviour
         if (visual == null)
             visual = transform;
 
+        if (animator == null)
+            animator = GetComponentInChildren<Animator>();
+
+        spriteRenderer = visual.GetComponent<SpriteRenderer>();
+
+        if (spriteRenderer == null)
+            spriteRenderer = GetComponentInChildren<SpriteRenderer>();
+
+        if (spriteRenderer != null)
+            originalColor = spriteRenderer.color;
+
+        currentHealth = maxHealth;
+        spawnPosition = transform.position;
+
         if (searchIcon != null)
             searchIcon.SetActive(false);
 
         lastKnownPosition = transform.position;
 
-        currentState = canPatrol && patrolPoints.Length > 0
+        currentState = canPatrol && HasPatrolPoints()
             ? EnemyState.Patrol
             : EnemyState.Idle;
+
+        UpdateVisual(facingDirection);
     }
 
     private void Update()
     {
+        if (isDead)
+            return;
+
         if (canAttack)
         {
             DetectPlayer();
@@ -83,7 +120,7 @@ public class ReptilianEnemy : MonoBehaviour
             player = null;
             HideSearchIcon();
 
-            currentState = canPatrol && patrolPoints.Length > 0
+            currentState = canPatrol && HasPatrolPoints()
                 ? EnemyState.Patrol
                 : EnemyState.Idle;
         }
@@ -91,6 +128,9 @@ public class ReptilianEnemy : MonoBehaviour
 
     private void FixedUpdate()
     {
+        if (isDead)
+            return;
+
         switch (currentState)
         {
             case EnemyState.Idle:
@@ -107,6 +147,10 @@ public class ReptilianEnemy : MonoBehaviour
 
             case EnemyState.Search:
                 SearchLastPosition();
+                break;
+
+            case EnemyState.ReturnSpawn:
+                ReturnToSpawn();
                 break;
         }
     }
@@ -185,16 +229,9 @@ public class ReptilianEnemy : MonoBehaviour
         // Atac a distància
         if (rangedAttack != null)
         {
-            float preferredDistance = rangedAttack.AttackRange;
-            float minimumDistance = rangedAttack.MinimumRange;
-
-            if (distance > preferredDistance)
+            if (distance > rangedAttack.AttackRange)
             {
                 Move(direction.normalized);
-            }
-            else if (distance < minimumDistance)
-            {
-                Move(-direction.normalized);
             }
             else
             {
@@ -269,9 +306,9 @@ public class ReptilianEnemy : MonoBehaviour
                 searching = false;
                 HideSearchIcon();
 
-                currentState = canPatrol && patrolPoints.Length > 0
+                currentState = canPatrol && HasPatrolPoints()
                     ? EnemyState.Patrol
-                    : EnemyState.Idle;
+                    : EnemyState.ReturnSpawn;
             }
         }
     }
@@ -279,7 +316,7 @@ public class ReptilianEnemy : MonoBehaviour
     // Patrulla entre punts
     private void Patrol()
     {
-        if (!canPatrol || patrolPoints.Length == 0)
+        if (!canPatrol || !HasPatrolPoints())
         {
             currentState = EnemyState.Idle;
             StopMovement();
@@ -315,6 +352,21 @@ public class ReptilianEnemy : MonoBehaviour
         Move(direction.normalized);
     }
 
+    // Torna al punt inicial
+    private void ReturnToSpawn()
+    {
+        Vector2 direction = spawnPosition - rb.position;
+
+        if (direction.magnitude < 0.15f)
+        {
+            StopMovement();
+            currentState = EnemyState.Idle;
+            return;
+        }
+
+        Move(direction.normalized);
+    }
+
     private void Move(Vector2 direction)
     {
         facingDirection = direction;
@@ -327,15 +379,164 @@ public class ReptilianEnemy : MonoBehaviour
         rb.linearVelocity = Vector2.zero;
     }
 
+    // Actualitza la direcció de l'Animator
     private void UpdateVisual(Vector2 direction)
     {
-        if (visual == null)
+        if (animator == null || direction.sqrMagnitude < 0.001f)
             return;
 
-        if (direction.x < -0.01f)
-            visual.localScale = new Vector3(-1, 1, 1);
-        else if (direction.x > 0.01f)
-            visual.localScale = Vector3.one;
+        int directionValue;
+
+        if (Mathf.Abs(direction.x) > Mathf.Abs(direction.y))
+            directionValue = direction.x > 0 ? 3 : 2;
+        else
+            directionValue = direction.y > 0 ? 1 : 0;
+
+        animator.SetInteger("Direction", directionValue);
+    }
+
+    // Rep dany del jugador
+    public void TakeDamage(float damage)
+    {
+        if (isDead)
+            return;
+
+        currentHealth -= damage;
+
+        Debug.Log("Reptilià ha rebut " + damage +
+                  " de dany. Vida actual: " + currentHealth);
+
+        if (flashCoroutine != null)
+            StopCoroutine(flashCoroutine);
+
+        flashCoroutine = StartCoroutine(DamageFlash());
+
+        if (currentHealth <= 0)
+            Die();
+    }
+
+    // Rep l'impuls del cop
+    public void KnockBack(float force, Vector2 direction)
+    {
+        if (isDead)
+            return;
+
+        rb.AddForce(
+            direction.normalized * force,
+            ForceMode2D.Impulse
+        );
+    }
+
+    // Efecte blanc quan rep un cop
+    private IEnumerator DamageFlash()
+    {
+        if (spriteRenderer == null)
+            yield break;
+
+        spriteRenderer.color = Color.white;
+
+        yield return new WaitForSeconds(flashDuration);
+
+        if (!isDead)
+            spriteRenderer.color = originalColor;
+
+        flashCoroutine = null;
+    }
+
+    // Gestiona la mort
+    private void Die()
+    {
+        if (isDead)
+            return;
+
+        isDead = true;
+
+        Debug.Log("El reptilià ha mort!");
+
+        StopMovement();
+
+        // Atura la física
+        rb.simulated = false;
+
+        // Atura l'Animator
+        if (animator != null)
+            animator.enabled = false;
+
+        // Desactiva els atacs
+        if (meleeAttack != null)
+            meleeAttack.enabled = false;
+
+        if (rangedAttack != null)
+            rangedAttack.enabled = false;
+
+        // Desactiva el hitbox de l'arma
+        ReptilianWeaponHitbox hitbox =
+            GetComponentInChildren<ReptilianWeaponHitbox>();
+
+        if (hitbox != null)
+            hitbox.enabled = false;
+
+        // Desactiva tots els colliders
+        Collider2D[] colliders =
+            GetComponentsInChildren<Collider2D>();
+
+        foreach (Collider2D col in colliders)
+            col.enabled = false;
+
+        // Amaga la icona de cerca
+        if (searchIcon != null)
+            searchIcon.SetActive(false);
+
+        // Atura l'efecte de dany
+        if (flashCoroutine != null)
+        {
+            StopCoroutine(flashCoroutine);
+            flashCoroutine = null;
+        }
+
+        StartCoroutine(DeathFade());
+    }
+
+    // Redueix l'alpha fins que desapareix
+    private IEnumerator DeathFade()
+    {
+        if (spriteRenderer == null)
+        {
+            Destroy(gameObject);
+            yield break;
+        }
+
+        Color color = spriteRenderer.color;
+        float timer = 0f;
+
+        while (timer < deathFadeDuration)
+        {
+            timer += Time.deltaTime;
+
+            float alpha = Mathf.Lerp(
+                color.a,
+                0f,
+                timer / deathFadeDuration
+            );
+
+            spriteRenderer.color = new Color(
+                color.r,
+                color.g,
+                color.b,
+                alpha
+            );
+
+            yield return null;
+        }
+
+        Debug.Log("Reptilià eliminat de l'escena.");
+
+        Destroy(gameObject);
+    }
+
+    private bool HasPatrolPoints()
+    {
+        return patrolPoints != null && patrolPoints.Length > 0;
     }
 
     private void ShowSearchIcon()
@@ -357,11 +558,11 @@ public class ReptilianEnemy : MonoBehaviour
 
         Vector3 left =
             Quaternion.Euler(0, 0, viewAngle / 2f) *
-            (Vector3)facingDirection;
+            Vector3.down;
 
         Vector3 right =
             Quaternion.Euler(0, 0, -viewAngle / 2f) *
-            (Vector3)facingDirection;
+            Vector3.down;
 
         Gizmos.color = Color.red;
         Gizmos.DrawRay(transform.position, left * detectionRadius);
