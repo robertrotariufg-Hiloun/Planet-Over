@@ -7,13 +7,19 @@ EditorBuildSettings:
   m_Scenes:
   - enabled: 1
     path: Assets/Scenes/MainMenu.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
+    guid: a1227046c943f9142bd8a1741fe4b1d6
   - enabled: 1
     path: Assets/Scenes/Planetas.unity
     guid: caa95136c56a9ac408a47cbdfce92037
   - enabled: 1
     path: Assets/Scenes/Nave.unity
     guid: bb51b5938f3770b4ca5a1632eb5bcc10
+  - enabled: 1
+    path: Assets/Scenes/TransKeshar.unity
+    guid: 966c6f8ede542a14a81cb05fb0abc4db
+  - enabled: 1
+    path: Assets/Scenes/TransVysar.unity
+    guid: 2c57770bfca45b742b8a57d18fc112f0
   - enabled: 1
     path: Assets/Scenes/Vysar.unity
     guid: cef31fb8b9c91498c9d2ab7e046988be

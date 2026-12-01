@@ -35,10 +35,12 @@ public class PlayerController : MonoBehaviour
     private AudioClip deathSound;*/
 
     [Header("UI Stats")]
-    [SerializeField]
-    private Text lifeText;
-    [SerializeField]
-    private Image lifeBar;
+    [SerializeField] private HealthBar healthBar;
+
+    /*
+    [SerializeField] private Text lifeText;
+    [SerializeField] private Image lifeBar;
+    */
 
     private Rigidbody2D rb;
     private Animator animator;
@@ -175,5 +177,7 @@ public class PlayerController : MonoBehaviour
     {
         //lifeBar.fillAmount = currentLife / maxLife;
         //lifeText.text = "LIFE: " + currentLife + " / " + maxLife;
+
+        healthBar.UpdateBar(currentLife, maxLife);
     }
 }
