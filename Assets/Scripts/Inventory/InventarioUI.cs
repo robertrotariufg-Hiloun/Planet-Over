@@ -1,0 +1,148 @@
+using System;
+using System.Collections;
+using UnityEngine;
+using UnityEngine.UI;
+
+public class InventarioUI : MonoBehaviour
+{
+    [Serializable]
+    public class SlotCrafteo
+    {
+        public Button boton;
+        public Receta recetaActual;
+    }
+
+    [Header("Panel de crafteo")]
+    public GameObject panelCrafteo;
+    [SerializeField]
+    private Animator animator;
+
+    [Header("Info del item seleccionado")]
+    public Image imagenItem;
+    public Text nombreText;
+    public Text descripcionText;
+    public Text costeText;
+    public Button craftButton;
+    public Text nombreBoton;
+
+    [Header("Botones (qué puedes craftear)")]
+    [SerializeField] private SlotCrafteo arma;
+    [SerializeField] private SlotCrafteo armadura;
+    [SerializeField] private SlotCrafteo curacion;
+    [SerializeField] private SlotCrafteo vidaMaxima;
+
+    private SlotCrafteo seleccionado;
+    private CraftingManager craftingManager;
+
+    void Start()
+    {
+        craftingManager = FindObjectOfType<CraftingManager>();
+        animator.SetBool("Closed", true);
+        panelCrafteo.SetActive(false);
+
+        arma.boton.onClick.AddListener(delegate { MostrarInfo(arma); });
+        armadura.boton.onClick.AddListener(delegate { MostrarInfo(armadura); });
+        curacion.boton.onClick.AddListener(delegate { MostrarInfo(curacion); });
+        vidaMaxima.boton.onClick.AddListener(delegate { MostrarInfo(vidaMaxima); });
+    }
+
+    void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.F))
+        {
+            if (animator.GetBool("Closed") == false)
+            {
+                animator.SetBool("Closed", true);
+                StartCoroutine(TiempoClose());
+            }
+            else
+            {
+                StopAllCoroutines();
+                animator.SetBool("Closed", false);
+            }
+        }
+    }
+
+    public IEnumerator TiempoClose()
+    {
+        yield return new WaitForSeconds(2f);
+        panelCrafteo.SetActive(false);
+    }
+    public void MostrarInfo(SlotCrafteo slot)
+    {
+        Receta receta = slot.recetaActual;
+        if (receta == null)
+        {
+            return;
+        }
+
+        seleccionado = slot;
+        nombreBoton.text = "CRAFT";
+        craftButton.interactable = true;
+        craftingManager.errorText.SetActive(false);
+        panelCrafteo.SetActive(true);
+
+        nombreText.text = receta.itemName;
+        descripcionText.text = receta.description;
+        if (imagenItem != null)
+        {
+            imagenItem.sprite = receta.objectImage;
+        }
+
+        string coste = "";
+        if (receta.redPlant > 0)
+        {
+            coste += "x" + receta.redPlant + " Planta Roja  ";
+        }
+        if (receta.bluePlant > 0)
+        {
+            coste += "x" + receta.bluePlant + " Planta Azul  ";
+        }
+        if (receta.metal > 0)
+        {
+            coste += "x" + receta.metal + " Fragmentos de metal  ";
+        }
+        if (receta.stone > 0)
+        {
+            coste += "x" + receta.stone + " Piedra  ";
+        }
+        if (receta.fluorita > 0)
+        {
+            coste += "x" + receta.fluorita + " Fluorita  ";
+        }
+        if (receta.sugilita > 0)
+        {
+            coste += "x" + receta.sugilita + " Mineral  ";
+        }
+        costeText.text = coste;
+    }
+    public void Craftear()
+    {
+        if (seleccionado == null || seleccionado.recetaActual == null)
+        {
+            return;
+        }
+
+        Receta receta = seleccionado.recetaActual;
+        bool crafteoExitoso = craftingManager.Craft(receta);
+        if (crafteoExitoso == false)
+        {
+            return;
+        }
+
+        if (receta.siguienteNivel != null)
+        {
+            seleccionado.recetaActual = receta.siguienteNivel;
+            MostrarInfo(seleccionado);
+        }
+        else if (receta.tipo == TipoCrafteo.MejoraArma || receta.tipo == TipoCrafteo.MejoraArmadura)
+        {
+            nombreBoton.text = "MAX LVL";
+            craftButton.interactable = false;
+            seleccionado.boton.interactable = false;
+        }
+    }
+}
+    
+
+
