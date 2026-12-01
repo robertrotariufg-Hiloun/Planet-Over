@@ -3,7 +3,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 
-public class SettingsManager : MonoBehaviour
+public class SettingsPanel : MonoBehaviour
 {
     [Header("Referencias UI")]
     [SerializeField]
@@ -14,12 +14,17 @@ public class SettingsManager : MonoBehaviour
     private TMP_Dropdown qualityDropdown;
     [SerializeField]
     private TMP_Dropdown resolutionDropdown;
+    [SerializeField]
+    private TMP_Dropdown fpsDropdown;                                  // NUEVO
+
     private List<Resolution> resolutions = new List<Resolution>();
+    private int[] fpsOptions = { 30, 60, 120, 144, -1 };               // NUEVO (-1 = sin límite)
 
     void OnEnable()
     {
         SetupQualityDropdown();
         SetupResolutionDropdown();
+        SetupFpsDropdown();                                            // NUEVO
         LoadSettings();
     }
 
@@ -59,12 +64,39 @@ public class SettingsManager : MonoBehaviour
         resolutionDropdown.AddOptions(options);
     }
 
+    // NUEVO
+    private void SetupFpsDropdown()
+    {
+        if (fpsDropdown == null)
+        {
+            return;
+        }
+
+        fpsDropdown.ClearOptions();
+
+        List<string> options = new List<string>();
+        foreach (int fps in fpsOptions)
+        {
+            if (fps == -1)
+            {
+                options.Add("Sin límite");
+            }
+            else
+            {
+                options.Add(fps + " FPS");
+            }
+        }
+
+        fpsDropdown.AddOptions(options);
+    }
+
     private void LoadSettings()
     {
         float savedVolume = PlayerPrefs.GetFloat("volume", 1f);
         bool savedFullscreen = PlayerPrefs.GetInt("fullscreen", Screen.fullScreen ? 1 : 0) == 1;
         int savedQuality = PlayerPrefs.GetInt("quality", QualitySettings.GetQualityLevel());
         int savedResolution = PlayerPrefs.GetInt("resolution", GetCurrentResolutionIndex());
+        int savedFps = PlayerPrefs.GetInt("fps", 1);                   // NUEVO (1 = 60 FPS por defecto)
 
         if (volumeSlider != null)
         {
@@ -85,6 +117,12 @@ public class SettingsManager : MonoBehaviour
         if (resolutionDropdown != null && savedResolution < resolutions.Count)
         {
             resolutionDropdown.SetValueWithoutNotify(savedResolution);
+        }
+
+        // NUEVO
+        if (fpsDropdown != null && savedFps < fpsOptions.Length)
+        {
+            fpsDropdown.SetValueWithoutNotify(savedFps);
         }
     }
 
@@ -118,6 +156,8 @@ public class SettingsManager : MonoBehaviour
     {
         QualitySettings.SetQualityLevel(qualityIndex);
         PlayerPrefs.SetInt("quality", qualityIndex);
+
+        SetFps(PlayerPrefs.GetInt("fps", 1));                          // CAMBIO: volver a aplicar los FPS
     }
 
     public void SetResolution(int resolutionIndex)
@@ -130,5 +170,29 @@ public class SettingsManager : MonoBehaviour
         Resolution res = resolutions[resolutionIndex];
         Screen.SetResolution(res.width, res.height, Screen.fullScreen);
         PlayerPrefs.SetInt("resolution", resolutionIndex);
+    }
+
+    // NUEVO
+    public void SetFps(int fpsIndex)
+    {
+        if (fpsIndex >= fpsOptions.Length)
+        {
+            return;
+        }
+
+        QualitySettings.vSyncCount = 0;                                // apagar VSync, si no, ignora el límite
+        Application.targetFrameRate = fpsOptions[fpsIndex];
+        PlayerPrefs.SetInt("fps", fpsIndex);
+    }
+
+    public void ApplySettings()
+    {
+        PlayerPrefs.Save();
+    }
+
+    public void ClosePanel()
+    {
+        PlayerPrefs.Save();
+        gameObject.SetActive(false);
     }
 }
