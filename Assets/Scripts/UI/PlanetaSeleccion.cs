@@ -20,7 +20,7 @@ public class PlanetaSeleccion : MonoBehaviour
         }
         else
         {
-            SceneManager.LoadScene(escenaDestino);
+            SceneFader.LoadScene(escenaDestino);
         }
     }
 }
