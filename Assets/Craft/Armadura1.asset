@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27d75fa3192792444b8dd8dff4674b3d, type: 3}
+  m_Name: Armadura1
+  m_EditorClassIdentifier: Assembly-CSharp::Receta
+  tipo: 1
+  damageBonus: 0
+  armorBonus: 25
+  lifeBonus: 0
+  objectImage: {fileID: 0}
+  itemName: ARMOR LVL1
+  description: Mejora la armadura.
+  LVL: LVL 0
+  redPlant: 0
+  bluePlant: 0
+  metal: 1
+  stone: 1
+  fluorita: 0
+  sugilita: 0
+  siguienteNivel: {fileID: 11400000, guid: af814fce2d4c4a344b3a8434ab7cade9, type: 2}
