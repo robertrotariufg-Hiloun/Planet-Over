@@ -9,7 +9,8 @@ public enum TipoRecurso
     Piedra,
     PlantaAzul,
     Fluorita,
-    Mineral
+    Mineral,
+    Comida
 }
 
 [Serializable]

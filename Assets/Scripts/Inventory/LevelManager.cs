@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.Serialization;
@@ -8,6 +9,21 @@ using UnityEngine.UI;
 public class LevelManager : MonoBehaviour
 {
     public GameData gameData;
+
+    [Header("Temps")]
+    [SerializeField] private float dayDuration = 300f; // 5 minuts reals
+    [SerializeField] private int startHour;
+    [SerializeField] private int endHour;
+
+    [Header("Interfície")]
+    [SerializeField] private TMP_Text clockText;
+    [SerializeField] private GameObject endDayPanel;
+    [SerializeField] private Button continueButton;
+
+    private float elapsedTime;
+    private bool dayEnded;
+
+
 
     [Header("Inventario (esquina)")]
     public Text[] textos;
@@ -34,6 +50,19 @@ public class LevelManager : MonoBehaviour
 
     void Start()
     {
+        elapsedTime = 0f;
+        dayEnded = false;
+
+        endDayPanel.SetActive(false);
+
+        continueButton.onClick.AddListener(ContinueToShip);
+
+        UpdateClock();
+
+        Debug.Log("Dia iniciat. Hora: 08:00");
+
+
+
         //AudioManager.Instance.PlayMusic(musica);
         UpdateUI();
     }
@@ -43,6 +72,18 @@ public class LevelManager : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.Escape))
         {
             Pause();
+        }
+
+        if (dayEnded)
+            return;
+
+        elapsedTime += Time.deltaTime;
+
+        UpdateClock();
+
+        if (elapsedTime >= dayDuration)
+        {
+            EndDay();
         }
     }
     public void Pause()
@@ -164,4 +205,51 @@ public class LevelManager : MonoBehaviour
             }
         }
     }
+
+    // Actualitza el rellotge digital
+    private void UpdateClock()
+    {
+        float progress = Mathf.Clamp01(elapsedTime / dayDuration);
+
+        float totalGameMinutes =
+            (endHour - startHour) * 60f * progress;
+
+        int currentHour = startHour +
+            Mathf.FloorToInt(totalGameMinutes / 60f);
+
+        int currentMinute =
+            Mathf.FloorToInt(totalGameMinutes % 60f);
+
+        clockText.text = currentHour.ToString("00") +
+                         ":" +
+                         currentMinute.ToString("00");
+    }
+
+    // Finalitza el dia
+    private void EndDay()
+    {
+        dayEnded = true;
+
+        elapsedTime = dayDuration;
+
+        UpdateClock();
+
+        endDayPanel.SetActive(true);
+
+        Time.timeScale = 0f;
+
+        Debug.Log("Dia finalitzat! Hora: 23:00");
+        Debug.Log("Esperant que el jugador continuï cap a Nave.");
+    }
+
+    // Carrega la nau quan premem el botó
+    public void ContinueToShip()
+    {
+        Debug.Log("Carregant escena Nave...");
+
+        Time.timeScale = 1f;
+
+        SceneManager.LoadScene("Nave");
+    }
+
 }
