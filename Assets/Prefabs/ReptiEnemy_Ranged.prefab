@@ -253,6 +253,9 @@ MonoBehaviour:
   lookAroundTime: 3
   lookAngle: 60
   searchIcon: {fileID: 7041187435002579966}
+  dropMeat: {fileID: 3435128382672993805, guid: 524fa50fc3fb1cc44bf25761cce5bb63, type: 3}
+  dropChance: 30
+  dropResource: 6
   meleeAttack: {fileID: 0}
   rangedAttack: {fileID: 603278929790940382}
   visual: {fileID: 1002021934083910789}
