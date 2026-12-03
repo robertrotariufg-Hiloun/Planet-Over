@@ -36,6 +36,7 @@ public class LevelManager : MonoBehaviour
     {
         //AudioManager.Instance.PlayMusic(musica);
         UpdateUI();
+        ActualizarStats();
     }
 
     void Update()
@@ -93,8 +94,14 @@ public class LevelManager : MonoBehaviour
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 
-    private void ActualizarStats()
+    public void ActualizarStats()
     {
+        if (armaText == null || armaduraText == null)
+        {
+            Debug.LogWarning("LevelManager: faltan armaText o armaduraText en el inspector");
+            return;
+        }
+
         armaText.text = TextoNivel(armaActual);
         armaduraText.text = TextoNivel(armaduraActual);
     }

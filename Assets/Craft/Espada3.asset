@@ -19,7 +19,7 @@ MonoBehaviour:
   objectImage: {fileID: 0}
   itemName: SWORD LVL3
   description: "+15 de da\xF1o."
-  LVL: LVL 2
+  LVL: LVL2
   redPlant: 0
   bluePlant: 0
   metal: 0

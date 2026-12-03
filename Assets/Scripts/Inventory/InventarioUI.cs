@@ -10,6 +10,7 @@ public class InventarioUI : MonoBehaviour
     {
         public Button boton;
         public Receta recetaActual;
+        public Text etiqueta;
     }
 
     [Header("Panel de crafteo")]
@@ -26,10 +27,14 @@ public class InventarioUI : MonoBehaviour
     public Text nombreBoton;
 
     [Header("Botones (qué puedes craftear)")]
-    [SerializeField] private SlotCrafteo arma;
-    [SerializeField] private SlotCrafteo armadura;
-    [SerializeField] private SlotCrafteo curacion;
-    [SerializeField] private SlotCrafteo vidaMaxima;
+    [SerializeField] 
+    private SlotCrafteo arma;
+    [SerializeField] 
+    private SlotCrafteo armadura;
+    [SerializeField] 
+    private SlotCrafteo curacion;
+    [SerializeField] 
+    private SlotCrafteo vidaMaxima;
 
     private SlotCrafteo seleccionado;
     private CraftingManager craftingManager;
@@ -37,13 +42,18 @@ public class InventarioUI : MonoBehaviour
     void Start()
     {
         craftingManager = FindObjectOfType<CraftingManager>();
-        animator.SetBool("Closed", true);
+        //animator.SetBool("Closed", true);
         panelCrafteo.SetActive(false);
 
         arma.boton.onClick.AddListener(delegate { MostrarInfo(arma); });
         armadura.boton.onClick.AddListener(delegate { MostrarInfo(armadura); });
         curacion.boton.onClick.AddListener(delegate { MostrarInfo(curacion); });
         vidaMaxima.boton.onClick.AddListener(delegate { MostrarInfo(vidaMaxima); });
+
+        RefrescarSlot(arma);
+        RefrescarSlot(armadura);
+        RefrescarSlot(curacion);
+        RefrescarSlot(vidaMaxima);
     }
 
     void Update()
@@ -133,6 +143,7 @@ public class InventarioUI : MonoBehaviour
         if (receta.siguienteNivel != null)
         {
             seleccionado.recetaActual = receta.siguienteNivel;
+            RefrescarSlot(seleccionado);
             MostrarInfo(seleccionado);
         }
         else if (receta.tipo == TipoCrafteo.MejoraArma || receta.tipo == TipoCrafteo.MejoraArmadura)
@@ -140,6 +151,17 @@ public class InventarioUI : MonoBehaviour
             nombreBoton.text = "MAX LVL";
             craftButton.interactable = false;
             seleccionado.boton.interactable = false;
+        }
+    }
+    private void RefrescarSlot(SlotCrafteo slot)
+    {
+        if (slot.recetaActual == null)
+        {
+            return;
+        }
+        if (slot.etiqueta != null)
+        {
+            slot.etiqueta.text = slot.recetaActual.itemName;
         }
     }
 }

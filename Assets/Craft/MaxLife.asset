@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 27d75fa3192792444b8dd8dff4674b3d, type: 3}
   m_Name: MaxLife
   m_EditorClassIdentifier: Assembly-CSharp::Receta
-  tipo: 0
+  tipo: 2
   damageBonus: 0
   armorBonus: 0
   lifeBonus: 100

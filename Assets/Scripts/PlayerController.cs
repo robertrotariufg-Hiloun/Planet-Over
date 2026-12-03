@@ -178,6 +178,9 @@ public class PlayerController : MonoBehaviour
         //lifeBar.fillAmount = currentLife / maxLife;
         //lifeText.text = "LIFE: " + currentLife + " / " + maxLife;
 
-        healthBar.UpdateBar(currentLife, maxLife);
+        if (healthBar != null)
+        {
+            healthBar.UpdateBar(currentLife, maxLife);
+        }
     }
 }

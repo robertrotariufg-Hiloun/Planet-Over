@@ -179,7 +179,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: 4360cd1969a73324b88ae72733f6855d, type: 3}
-    m_FontSize: 10
+    m_FontSize: 13
     m_FontStyle: 1
     m_BestFit: 0
     m_MinSize: 1
@@ -276,7 +276,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: 4360cd1969a73324b88ae72733f6855d, type: 3}
-    m_FontSize: 10
+    m_FontSize: 13
     m_FontStyle: 1
     m_BestFit: 0
     m_MinSize: 1
@@ -2227,7 +2227,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.73333335, g: 0.76470596, b: 0.82745105, a: 1}
+  m_Color: {r: 0.58431375, g: 0.627451, b: 0.7372549, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -2292,15 +2292,19 @@ MonoBehaviour:
   arma:
     boton: {fileID: 881864754}
     recetaActual: {fileID: 11400000, guid: 432fade17d3e86a4db391ffe429db906, type: 2}
+    etiqueta: {fileID: 367885480}
   armadura:
     boton: {fileID: 881864753}
     recetaActual: {fileID: 11400000, guid: eeaed14a571d6024cb24891a50eb54d2, type: 2}
+    etiqueta: {fileID: 1253066866}
   curacion:
     boton: {fileID: 881864752}
     recetaActual: {fileID: 11400000, guid: 11e6671d1673d9342b26ab59c8159683, type: 2}
+    etiqueta: {fileID: 692351980}
   vidaMaxima:
     boton: {fileID: 881864745}
     recetaActual: {fileID: 11400000, guid: 9e386c9e4c8f5214c8b75a5982167267, type: 2}
+    etiqueta: {fileID: 1822442833}
 --- !u!4 &96159553
 Transform:
   m_ObjectHideFlags: 0
@@ -3144,7 +3148,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.73333335, g: 0.76470596, b: 0.82745105, a: 1}
+  m_Color: {r: 0.58431375, g: 0.627451, b: 0.7372549, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -3462,7 +3466,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: 4360cd1969a73324b88ae72733f6855d, type: 3}
-    m_FontSize: 10
+    m_FontSize: 13
     m_FontStyle: 1
     m_BestFit: 0
     m_MinSize: 1
@@ -3878,7 +3882,7 @@ PrefabInstance:
     - target: {fileID: 976807637654657152, guid: 46e8e3b73d44c2e468378cb2fbd3fe90, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 1791274219293637565, guid: 70648595c69b3024e87162d2fcab73de, type: 3}
+      objectReference: {fileID: 6165034130356666402, guid: ff8781d5f350cfa44840655de4c510cf, type: 3}
     - target: {fileID: 1217344446199289833, guid: 46e8e3b73d44c2e468378cb2fbd3fe90, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -3941,7 +3945,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1910383916970883533, guid: 46e8e3b73d44c2e468378cb2fbd3fe90, type: 3}
       propertyPath: m_SizeDelta.y
-      value: -67.04996
+      value: -50.929962
       objectReference: {fileID: 0}
     - target: {fileID: 1910383916970883533, guid: 46e8e3b73d44c2e468378cb2fbd3fe90, type: 3}
       propertyPath: m_AnchoredPosition.x
@@ -3949,7 +3953,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1910383916970883533, guid: 46e8e3b73d44c2e468378cb2fbd3fe90, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 48.17502
+      value: 40.11502
       objectReference: {fileID: 0}
     - target: {fileID: 1920258542919853846, guid: 46e8e3b73d44c2e468378cb2fbd3fe90, type: 3}
       propertyPath: m_Pivot.x
@@ -4029,7 +4033,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1920258542919853846, guid: 46e8e3b73d44c2e468378cb2fbd3fe90, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 6
+      value: 38
       objectReference: {fileID: 0}
     - target: {fileID: 1920258542919853846, guid: 46e8e3b73d44c2e468378cb2fbd3fe90, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -4198,7 +4202,7 @@ PrefabInstance:
     - target: {fileID: 5478574852708001577, guid: 46e8e3b73d44c2e468378cb2fbd3fe90, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 5748932526030688344, guid: 70648595c69b3024e87162d2fcab73de, type: 3}
+      objectReference: {fileID: 4297323382308112050, guid: ff8781d5f350cfa44840655de4c510cf, type: 3}
     - target: {fileID: 5566010918182719908, guid: 46e8e3b73d44c2e468378cb2fbd3fe90, type: 3}
       propertyPath: m_IsActive
       value: 1
@@ -4253,7 +4257,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7505928191001876818, guid: 46e8e3b73d44c2e468378cb2fbd3fe90, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -416
+      value: -428
       objectReference: {fileID: 0}
     - target: {fileID: 7521849235501486985, guid: 46e8e3b73d44c2e468378cb2fbd3fe90, type: 3}
       propertyPath: m_AnchoredPosition.x
@@ -4265,7 +4269,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7951042831625024353, guid: 46e8e3b73d44c2e468378cb2fbd3fe90, type: 3}
       propertyPath: m_SizeDelta.y
-      value: -28.099998
+      value: -32.010002
       objectReference: {fileID: 0}
     - target: {fileID: 7951042831625024353, guid: 46e8e3b73d44c2e468378cb2fbd3fe90, type: 3}
       propertyPath: m_LocalPosition.z
@@ -4305,11 +4309,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8553386398905550379, guid: 46e8e3b73d44c2e468378cb2fbd3fe90, type: 3}
       propertyPath: m_SizeDelta.y
-      value: -30.499985
+      value: -38.78029
       objectReference: {fileID: 0}
     - target: {fileID: 8553386398905550379, guid: 46e8e3b73d44c2e468378cb2fbd3fe90, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -4.75
+      value: -0.61013794
       objectReference: {fileID: 0}
     - target: {fileID: 8699001430876809865, guid: 46e8e3b73d44c2e468378cb2fbd3fe90, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -4318,7 +4322,7 @@ PrefabInstance:
     - target: {fileID: 8899036874143619132, guid: 46e8e3b73d44c2e468378cb2fbd3fe90, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 9216944772293240217, guid: 70648595c69b3024e87162d2fcab73de, type: 3}
+      objectReference: {fileID: 5940444152415913023, guid: ff8781d5f350cfa44840655de4c510cf, type: 3}
     - target: {fileID: 9026049162923764761, guid: 46e8e3b73d44c2e468378cb2fbd3fe90, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -4993,8 +4997,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -21, y: -12.5}
-  m_SizeDelta: {x: 79.7301, y: 27.5201}
+  m_AnchoredPosition: {x: -28, y: -12}
+  m_SizeDelta: {x: 86.9882, y: 27.5201}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &996655902
 MonoBehaviour:
@@ -5182,7 +5186,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.73333335, g: 0.76470596, b: 0.82745105, a: 1}
+  m_Color: {r: 0.58431375, g: 0.627451, b: 0.7372549, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -5267,7 +5271,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: 4360cd1969a73324b88ae72733f6855d, type: 3}
-    m_FontSize: 10
+    m_FontSize: 13
     m_FontStyle: 1
     m_BestFit: 0
     m_MinSize: 1
@@ -5354,7 +5358,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.73333335, g: 0.76470596, b: 0.82745105, a: 1}
+  m_Color: {r: 0.58431375, g: 0.627451, b: 0.7372549, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -5494,8 +5498,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -7, y: -515}
-  m_SizeDelta: {x: 367.3257, y: 77.0055}
+  m_AnchoredPosition: {x: -55, y: -497}
+  m_SizeDelta: {x: 586, y: 77.0055}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1301431884
 MonoBehaviour:
@@ -5519,12 +5523,12 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: c141c3df4937b2e4fb2ab8720e74b644, type: 3}
-    m_FontSize: 16
-    m_FontStyle: 1
+    m_FontSize: 20
+    m_FontStyle: 3
     m_BestFit: 0
     m_MinSize: 1
     m_MaxSize: 50
-    m_Alignment: 1
+    m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
     m_HorizontalOverflow: 0
@@ -5589,7 +5593,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.73333335, g: 0.76470596, b: 0.82745105, a: 1}
+  m_Color: {r: 0.58431375, g: 0.627451, b: 0.7372549, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -10544,7 +10548,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: 4360cd1969a73324b88ae72733f6855d, type: 3}
-    m_FontSize: 10
+    m_FontSize: 13
     m_FontStyle: 1
     m_BestFit: 0
     m_MinSize: 1
@@ -10616,8 +10620,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -34.3, y: -8.500008}
-  m_SizeDelta: {x: 113.205, y: 27.5201}
+  m_AnchoredPosition: {x: -41.9, y: -10}
+  m_SizeDelta: {x: 121.0214, y: 27.5201}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1466844205
 MonoBehaviour:
@@ -10805,7 +10809,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.73333335, g: 0.76470596, b: 0.82745105, a: 1}
+  m_Color: {r: 0.58431375, g: 0.627451, b: 0.7372549, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -10890,7 +10894,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: 4360cd1969a73324b88ae72733f6855d, type: 3}
-    m_FontSize: 10
+    m_FontSize: 13
     m_FontStyle: 1
     m_BestFit: 0
     m_MinSize: 1
@@ -10992,7 +10996,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: 4360cd1969a73324b88ae72733f6855d, type: 3}
-    m_FontSize: 10
+    m_FontSize: 13
     m_FontStyle: 1
     m_BestFit: 0
     m_MinSize: 1
@@ -11205,7 +11209,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.73333335, g: 0.76470596, b: 0.82745105, a: 1}
+  m_Color: {r: 0.58431375, g: 0.627451, b: 0.7372549, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -11438,7 +11442,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.73333335, g: 0.76470596, b: 0.82745105, a: 1}
+  m_Color: {r: 0.58431375, g: 0.627451, b: 0.7372549, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -11498,8 +11502,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 22.3, y: -22.2}
-  m_SizeDelta: {x: 24.2357, y: 14.516}
+  m_AnchoredPosition: {x: 26.3, y: -24.8}
+  m_SizeDelta: {x: 32.0752, y: 20.3956}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1920229565
 MonoBehaviour:
@@ -11514,7 +11518,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Text
   m_Material: {fileID: 0}
-  m_Color: {r: 0.09411766, g: 0.10980393, b: 0.21960786, a: 1}
+  m_Color: {r: 0.08235294, g: 0.10980393, b: 0.21568629, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -11523,7 +11527,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: 4360cd1969a73324b88ae72733f6855d, type: 3}
-    m_FontSize: 10
+    m_FontSize: 13
     m_FontStyle: 1
     m_BestFit: 0
     m_MinSize: 1
@@ -11557,7 +11561,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
-  m_EffectColor: {r: 0.9960785, g: 0.9960785, b: 0.9960785, a: 1}
+  m_EffectColor: {r: 1, g: 1, b: 1, a: 1}
   m_EffectDistance: {x: 0.5, y: -0.5}
   m_UseGraphicAlpha: 1
 --- !u!1 &1932904665
@@ -11942,7 +11946,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: 4360cd1969a73324b88ae72733f6855d, type: 3}
-    m_FontSize: 10
+    m_FontSize: 13
     m_FontStyle: 1
     m_BestFit: 0
     m_MinSize: 1
@@ -12014,8 +12018,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -21, y: -9.89999}
-  m_SizeDelta: {x: 79.7301, y: 27.5201}
+  m_AnchoredPosition: {x: -28, y: -9.89999}
+  m_SizeDelta: {x: 86.4299, y: 27.5201}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2105530661
 MonoBehaviour:
@@ -12124,7 +12128,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.73333335, g: 0.76470596, b: 0.82745105, a: 1}
+  m_Color: {r: 0.58431375, g: 0.627451, b: 0.7372549, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
