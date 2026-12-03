@@ -17,6 +17,8 @@ public class InventarioUI : MonoBehaviour
     public GameObject panelCrafteo;
     [SerializeField]
     private Animator animator;
+    [SerializeField]
+    private Animator fondoNegro;
 
     [Header("Info del item seleccionado")]
     public Image imagenItem;
@@ -42,7 +44,8 @@ public class InventarioUI : MonoBehaviour
     void Start()
     {
         craftingManager = FindObjectOfType<CraftingManager>();
-        //animator.SetBool("Closed", true);
+        animator.SetBool("Closed", true);
+        fondoNegro.SetBool("Closed", true);
         panelCrafteo.SetActive(false);
 
         arma.boton.onClick.AddListener(delegate { MostrarInfo(arma); });
@@ -60,15 +63,17 @@ public class InventarioUI : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.F))
         {
-            if (animator.GetBool("Closed") == false)
+            if (animator.GetBool("Closed") == false && fondoNegro.GetBool("Closed") == false)
             {
                 animator.SetBool("Closed", true);
+                fondoNegro.SetBool("Closed", true);
                 StartCoroutine(TiempoClose());
             }
             else
             {
                 StopAllCoroutines();
                 animator.SetBool("Closed", false);
+                fondoNegro.SetBool("Closed", false);
             }
         }
     }
@@ -102,27 +107,27 @@ public class InventarioUI : MonoBehaviour
         string coste = "";
         if (receta.redPlant > 0)
         {
-            coste += "x" + receta.redPlant + " Planta Roja  ";
+            coste += "x" + receta.redPlant + " Planta Roja\n";
         }
         if (receta.bluePlant > 0)
         {
-            coste += "x" + receta.bluePlant + " Planta Azul  ";
+            coste += "x" + receta.bluePlant + " Planta Azul\n";
         }
         if (receta.metal > 0)
         {
-            coste += "x" + receta.metal + " Fragmentos de metal  ";
+            coste += "x" + receta.metal + " Fragmentos de metal\n";
         }
         if (receta.stone > 0)
         {
-            coste += "x" + receta.stone + " Piedra  ";
+            coste += "x" + receta.stone + " Piedra\n";
         }
         if (receta.fluorita > 0)
         {
-            coste += "x" + receta.fluorita + " Fluorita  ";
+            coste += "x" + receta.fluorita + " Fluorita\n";
         }
         if (receta.sugilita > 0)
         {
-            coste += "x" + receta.sugilita + " Mineral  ";
+            coste += "x" + receta.sugilita + " Mineral\n";
         }
         costeText.text = coste;
     }

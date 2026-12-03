@@ -11,33 +11,41 @@ public class LevelManager : MonoBehaviour
     public GameData gameData;
 
     [Header("Temps")]
-    [SerializeField] private float dayDuration = 300f; // 5 minuts reals
-    [SerializeField] private int startHour;
-    [SerializeField] private int endHour;
+    [SerializeField] 
+    private float dayDuration = 300f; // 5 minuts reals
+    [SerializeField] 
+    private int startHour;
+    [SerializeField] 
+    private int endHour;
 
     [Header("Interfície")]
-    [SerializeField] private TMP_Text clockText;
-    [SerializeField] private GameObject endDayPanel;
-    [SerializeField] private Button continueButton;
+    [SerializeField] 
+    private TMP_Text clockText;
+    [SerializeField] 
+    private GameObject endDayPanel;
+    [SerializeField] 
+    private Button continueButton;
 
     private float elapsedTime;
     private bool dayEnded;
-
-
 
     [Header("Inventario (esquina)")]
     public Text[] textos;
     public GameObject[] imageInventory;
 
     [Header("UI")]
-    [SerializeField] private GameObject panelPausa;
+    [SerializeField] 
+    private GameObject panelPausa;
     [SerializeField]
 
     [FormerlySerializedAs("espadaText")]
     private Text armaText;
-    [SerializeField] private Text armaduraText;
-    [SerializeField] private GameObject panelLoading;
-    [SerializeField] private Animator loading;
+    [SerializeField] 
+    private Text armaduraText;
+    [SerializeField] 
+    private GameObject panelLoading;
+    [SerializeField] 
+    private Animator loading;
 
     [Header("Crafteos")]
     public List<Receta> todosObjetos;
@@ -53,15 +61,18 @@ public class LevelManager : MonoBehaviour
         elapsedTime = 0f;
         dayEnded = false;
 
-        endDayPanel.SetActive(false);
+        if (endDayPanel != null)
+        {
+            endDayPanel.SetActive(false);
+        }
 
-        continueButton.onClick.AddListener(ContinueToShip);
+        if (continueButton != null)
+        {
+            continueButton.onClick.AddListener(ContinueToShip);
+        }
 
         UpdateClock();
-
         Debug.Log("Dia iniciat. Hora: 08:00");
-
-
 
         //AudioManager.Instance.PlayMusic(musica);
         UpdateUI();
@@ -217,26 +228,21 @@ public class LevelManager : MonoBehaviour
     private void UpdateClock()
     {
         float progress = Mathf.Clamp01(elapsedTime / dayDuration);
+        float totalGameMinutes = (endHour - startHour) * 60f * progress;
 
-        float totalGameMinutes =
-            (endHour - startHour) * 60f * progress;
+        int currentHour = startHour + Mathf.FloorToInt(totalGameMinutes / 60f);
+        int currentMinute = Mathf.FloorToInt(totalGameMinutes % 60f);
 
-        int currentHour = startHour +
-            Mathf.FloorToInt(totalGameMinutes / 60f);
-
-        int currentMinute =
-            Mathf.FloorToInt(totalGameMinutes % 60f);
-
-        clockText.text = currentHour.ToString("00") +
-                         ":" +
-                         currentMinute.ToString("00");
+        if (clockText != null)
+        {
+            clockText.text = currentHour.ToString("00") + ":" + currentMinute.ToString("00");
+        }      
     }
 
     // Finalitza el dia
     private void EndDay()
     {
         dayEnded = true;
-
         elapsedTime = dayDuration;
 
         UpdateClock();
@@ -244,7 +250,6 @@ public class LevelManager : MonoBehaviour
         endDayPanel.SetActive(true);
 
         Time.timeScale = 0f;
-
         Debug.Log("Dia finalitzat! Hora: 23:00");
         Debug.Log("Esperant que el jugador continuï cap a Nave.");
     }
@@ -253,9 +258,7 @@ public class LevelManager : MonoBehaviour
     public void ContinueToShip()
     {
         Debug.Log("Carregant escena Nave...");
-
         Time.timeScale = 1f;
-
         SceneManager.LoadScene("Nave");
     }
 
