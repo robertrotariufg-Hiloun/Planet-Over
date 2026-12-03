@@ -221,6 +221,9 @@ MonoBehaviour:
   lookAroundTime: 3
   lookAngle: 60
   searchIcon: {fileID: 826170838341300598}
+  dropMeat: {fileID: 3435128382672993805, guid: 524fa50fc3fb1cc44bf25761cce5bb63, type: 3}
+  dropChance: 30
+  dropResource: 6
   meleeAttack: {fileID: 2660085039038738163}
   rangedAttack: {fileID: 0}
   visual: {fileID: 179832497742551486}
@@ -246,6 +249,7 @@ MonoBehaviour:
   attackDuration: 0.4
   swingAngle: 100
   thrustDistance: 0.7
+  thrustPivotAngle: 50
   hitboxStart: 0.1
   hitboxDuration: 0.15
   weaponPivot: {fileID: 3270888384461522538}

@@ -21,6 +21,7 @@ public class ReptilianAttack : MonoBehaviour
 
     [Header("Thrust")]
     [SerializeField] private float thrustDistance = 0.7f;
+    [SerializeField] private float thrustPivotAngle = 50f;
 
     [Header("Collider")]
     [SerializeField] private float hitboxStart = 0.1f;
@@ -38,12 +39,18 @@ public class ReptilianAttack : MonoBehaviour
     private Vector3 originalPivotPosition;
     private Vector3 originalPivotScale;
 
-    private int currentWeaponSide = 1;
+    private float currentDirectionAngle;
 
     public float AttackRange => attackRange;
 
     private void Start()
     {
+        if (weapon == null || weaponPivot == null)
+        {
+            Debug.LogError("Falten referències de l'arma a ReptilianAttack!");
+            return;
+        }
+
         originalWeaponPosition = weapon.localPosition;
         originalPivotPosition = weaponPivot.localPosition;
         originalPivotScale = weaponPivot.localScale;
@@ -51,34 +58,31 @@ public class ReptilianAttack : MonoBehaviour
         weaponPivot.localRotation = Quaternion.identity;
     }
 
-    // Canvia l'arma de costat segons el jugador
+    // Col·loca l'arma segons la direcció de l'atac
     public void SetWeaponSide(Vector2 direction)
     {
-        if (Mathf.Abs(direction.x) < 0.01f)
-            return;
+        if (direction.sqrMagnitude < 0.01f)
+            direction = Vector2.right;
 
-        currentWeaponSide = direction.x < 0 ? -1 : 1;
+        direction.Normalize();
 
-        weaponPivot.localPosition = new Vector3(
-            Mathf.Abs(originalPivotPosition.x) * currentWeaponSide,
-            originalPivotPosition.y,
-            originalPivotPosition.z
-        );
+        currentDirectionAngle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
 
-        weaponPivot.localScale = new Vector3(
-            Mathf.Abs(originalPivotScale.x) * currentWeaponSide,
-            originalPivotScale.y,
-            originalPivotScale.z
-        );
+        // Rota la posició original del pivot per adaptar-la a les quatre direccions
+        Quaternion directionRotation = Quaternion.Euler(0f, 0f, currentDirectionAngle);
+
+        weaponPivot.localPosition = directionRotation * originalPivotPosition;
+        weaponPivot.localScale = originalPivotScale;
+        weaponPivot.localRotation = directionRotation;
     }
 
     // Comprova si pot atacar
     public void TryAttack(Vector2 direction)
     {
-        SetWeaponSide(direction);
-
         if (isAttacking || Time.time < nextAttackTime)
             return;
+
+        SetWeaponSide(direction);
 
         StartCoroutine(AttackRoutine());
     }
@@ -92,11 +96,21 @@ public class ReptilianAttack : MonoBehaviour
         float timer = 0f;
         bool hitboxActive = false;
 
-        float targetAngle = currentWeaponSide == 1
-            ? -swingAngle
-            : swingAngle;
+        // Angle inicial segons la direcció
+        float baseAngle = currentDirectionAngle;
 
-        weaponPivot.localRotation = Quaternion.identity;
+        // Angle final del Swing
+        float targetAngle = -swingAngle;
+
+        // En Thrust, afegim 50 graus al pivot
+        if (attackType == AttackType.Thrust)
+        {
+            weaponPivot.localRotation = Quaternion.Euler(
+                0f,
+                0f,
+                baseAngle + thrustPivotAngle
+            );
+        }
 
         while (timer < attackDuration)
         {
@@ -113,7 +127,11 @@ public class ReptilianAttack : MonoBehaviour
                 else
                     angle = Mathf.Lerp(targetAngle, 0f, (progress - 0.5f) * 2f);
 
-                weaponPivot.localRotation = Quaternion.Euler(0, 0, angle);
+                weaponPivot.localRotation = Quaternion.Euler(
+                    0f,
+                    0f,
+                    baseAngle + angle
+                );
             }
             else
             {
@@ -128,22 +146,33 @@ public class ReptilianAttack : MonoBehaviour
             // Activa el collider durant el cop
             if (!hitboxActive && timer >= hitboxStart)
             {
-                weaponHitbox.BeginAttack();
+                if (weaponHitbox != null)
+                    weaponHitbox.BeginAttack();
+
                 hitboxActive = true;
             }
 
             if (hitboxActive && timer >= hitboxStart + hitboxDuration)
             {
-                weaponHitbox.EndAttack();
+                if (weaponHitbox != null)
+                    weaponHitbox.EndAttack();
+
                 hitboxActive = false;
             }
 
             yield return null;
         }
 
-        weaponHitbox.EndAttack();
+        if (weaponHitbox != null)
+            weaponHitbox.EndAttack();
 
-        weaponPivot.localRotation = Quaternion.identity;
+        // Recupera la posició inicial de l'arma
+        weaponPivot.localRotation = Quaternion.Euler(
+            0f,
+            0f,
+            currentDirectionAngle
+        );
+
         weapon.localPosition = originalWeaponPosition;
 
         isAttacking = false;

@@ -368,19 +368,19 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 128
   movementSpeed: 2
-  patrolPoints:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
+  patrolPoints: []
   patrolWaitTime: 2
   lookAroundTime: 3
   lookAngle: 60
   searchIcon: {fileID: 3027643545994871785}
+  dropMeat: {fileID: 3435128382672993805, guid: 524fa50fc3fb1cc44bf25761cce5bb63, type: 3}
+  dropChance: 67.3
+  dropResource: 6
   meleeAttack: {fileID: 2924091218284777160}
   rangedAttack: {fileID: 0}
   visual: {fileID: 5890627391216754902}
   animator: {fileID: 8526648743799786583}
-  maxHealth: 100
+  maxHealth: 1
   flashDuration: 0.1
   deathFadeDuration: 1
 --- !u!114 &2924091218284777160
@@ -401,6 +401,7 @@ MonoBehaviour:
   attackDuration: 0.4
   swingAngle: 100
   thrustDistance: 0.7
+  thrustPivotAngle: 50
   hitboxStart: 0.1
   hitboxDuration: 0.15
   weaponPivot: {fileID: 6075718009538912959}
