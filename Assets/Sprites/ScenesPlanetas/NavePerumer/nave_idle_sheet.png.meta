@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: 094061a5e378c8d49837745e24788381
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8438151489639162116
+    second: nave_idle_sheet_0
+  - first:
+      213: 4681178904904646436
+    second: nave_idle_sheet_1
+  - first:
+      213: -1213257846917119966
+    second: nave_idle_sheet_2
+  - first:
+      213: 1358575761543082978
+    second: nave_idle_sheet_3
+  - first:
+      213: 4053787046729990195
+    second: nave_idle_sheet_4
+  - first:
+      213: -4105530480826773072
+    second: nave_idle_sheet_5
+  - first:
+      213: -952412943110498107
+    second: nave_idle_sheet_6
+  - first:
+      213: 5906168790348507159
+    second: nave_idle_sheet_7
+  - first:
+      213: 5087435190247020084
+    second: nave_idle_sheet_8
+  - first:
+      213: 7818963179407632642
+    second: nave_idle_sheet_9
+  - first:
+      213: -4265344130538467110
+    second: nave_idle_sheet_10
+  - first:
+      213: 175250596656287109
+    second: nave_idle_sheet_11
+  - first:
+      213: 3194193975472353816
+    second: nave_idle_sheet_12
+  - first:
+      213: -8058766210445960220
+    second: nave_idle_sheet_13
+  - first:
+      213: 7751583563991258995
+    second: nave_idle_sheet_14
+  - first:
+      213: 644568192623866383
+    second: nave_idle_sheet_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: nave_idle_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 2331
+        width: 1509
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfedf1b6de9a5ea80800000000000000
+      internalID: -8438151489639162116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nave_idle_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 1588
+        y: 2328
+        width: 1517
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42fb4ec7963e6f040800000000000000
+      internalID: 4681178904904646436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nave_idle_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 3150
+        y: 2325
+        width: 1522
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 220cc859a64a92fe0800000000000000
+      internalID: -1213257846917119966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nave_idle_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 4713
+        y: 2323
+        width: 1526
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e33b330571aad210800000000000000
+      internalID: 1358575761543082978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nave_idle_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1552
+        width: 1531
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 330cb6357d1f14830800000000000000
+      internalID: 4053787046729990195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nave_idle_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 1553
+        width: 1513
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b118cb97c93607c0800000000000000
+      internalID: -4105530480826773072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nave_idle_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 3155
+        y: 1555
+        width: 1517
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c81a6e697958c2f0800000000000000
+      internalID: -952412943110498107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nave_idle_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 4711
+        y: 1558
+        width: 1528
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718a83cf83de6f150800000000000000
+      internalID: 5906168790348507159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nave_idle_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 791
+        width: 1526
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 436de74e9533a9640800000000000000
+      internalID: 5087435190247020084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nave_idle_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 794
+        width: 1519
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2096374c599828c60800000000000000
+      internalID: 7818963179407632642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nave_idle_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 3159
+        y: 797
+        width: 1513
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0157eac147ec4c0800000000000000
+      internalID: -4265344130538467110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nave_idle_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 4730
+        y: 799
+        width: 1509
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d8f583d7d9e6200800000000000000
+      internalID: 175250596656287109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nave_idle_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 30
+        width: 1528
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 812f8b34f7e045c20800000000000000
+      internalID: 3194193975472353816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nave_idle_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 29
+        width: 1522
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb927a24d2892090800000000000000
+      internalID: -8058766210445960220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nave_idle_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 3153
+        y: 27
+        width: 1519
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 377947a8e28239b60800000000000000
+      internalID: 7751583563991258995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nave_idle_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 4708
+        y: 24
+        width: 1531
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f027cda2b57f1f800800000000000000
+      internalID: 644568192623866383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      nave_idle_sheet_0: -8438151489639162116
+      nave_idle_sheet_1: 4681178904904646436
+      nave_idle_sheet_10: -4265344130538467110
+      nave_idle_sheet_11: 175250596656287109
+      nave_idle_sheet_12: 3194193975472353816
+      nave_idle_sheet_13: -8058766210445960220
+      nave_idle_sheet_14: 7751583563991258995
+      nave_idle_sheet_15: 644568192623866383
+      nave_idle_sheet_2: -1213257846917119966
+      nave_idle_sheet_3: 1358575761543082978
+      nave_idle_sheet_4: 4053787046729990195
+      nave_idle_sheet_5: -4105530480826773072
+      nave_idle_sheet_6: -952412943110498107
+      nave_idle_sheet_7: 5906168790348507159
+      nave_idle_sheet_8: 5087435190247020084
+      nave_idle_sheet_9: 7818963179407632642
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
