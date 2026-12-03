@@ -1,0 +1,1027 @@
+fileFormatVersion: 2
+guid: dacbf1ea76f9a3c469b213a70fffdf12
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1441289929844164228
+    second: Sci-fi_Props_Rooms_0
+  - first:
+      213: 2773662387639843405
+    second: Sci-fi_Props_Rooms_1
+  - first:
+      213: -4272208466793144612
+    second: Sci-fi_Props_Rooms_2
+  - first:
+      213: -7282528759062394149
+    second: Sci-fi_Props_Rooms_3
+  - first:
+      213: -6112705010784182777
+    second: Sci-fi_Props_Rooms_4
+  - first:
+      213: -6328774728303918517
+    second: Sci-fi_Props_Rooms_5
+  - first:
+      213: 6763354784862694761
+    second: Sci-fi_Props_Rooms_6
+  - first:
+      213: -5490671811172092425
+    second: Sci-fi_Props_Rooms_7
+  - first:
+      213: -2270794167444066524
+    second: Sci-fi_Props_Rooms_8
+  - first:
+      213: 4751307852847139756
+    second: Sci-fi_Props_Rooms_9
+  - first:
+      213: -4119379361263697694
+    second: Sci-fi_Props_Rooms_10
+  - first:
+      213: -3719251200058277963
+    second: Sci-fi_Props_Rooms_11
+  - first:
+      213: -441222433151871759
+    second: Sci-fi_Props_Rooms_12
+  - first:
+      213: 6619615173304548928
+    second: Sci-fi_Props_Rooms_13
+  - first:
+      213: -3696243350915914884
+    second: Sci-fi_Props_Rooms_14
+  - first:
+      213: 1694139818894622273
+    second: Sci-fi_Props_Rooms_15
+  - first:
+      213: 250339412281286050
+    second: Sci-fi_Props_Rooms_16
+  - first:
+      213: -718771354210733657
+    second: Sci-fi_Props_Rooms_17
+  - first:
+      213: -1004030061145328554
+    second: Sci-fi_Props_Rooms_18
+  - first:
+      213: -3430210259953719729
+    second: Sci-fi_Props_Rooms_19
+  - first:
+      213: -2227118151946349182
+    second: Sci-fi_Props_Rooms_20
+  - first:
+      213: 3350211352082222732
+    second: Sci-fi_Props_Rooms_21
+  - first:
+      213: 4664058038387546956
+    second: Sci-fi_Props_Rooms_22
+  - first:
+      213: -1551352124379607167
+    second: Sci-fi_Props_Rooms_23
+  - first:
+      213: -1606549614511019703
+    second: Sci-fi_Props_Rooms_24
+  - first:
+      213: 6403143172238355537
+    second: Sci-fi_Props_Rooms_25
+  - first:
+      213: 9109423077670536800
+    second: Sci-fi_Props_Rooms_26
+  - first:
+      213: -7629625018110356486
+    second: Sci-fi_Props_Rooms_27
+  - first:
+      213: 4457921256528267599
+    second: Sci-fi_Props_Rooms_28
+  - first:
+      213: 1461542026514810720
+    second: Sci-fi_Props_Rooms_29
+  - first:
+      213: 3800914478619169405
+    second: Sci-fi_Props_Rooms_30
+  - first:
+      213: -1344485492011990351
+    second: Sci-fi_Props_Rooms_31
+  - first:
+      213: 6450276005384832636
+    second: Sci-fi_Props_Rooms_32
+  - first:
+      213: 7732085954015406329
+    second: Sci-fi_Props_Rooms_33
+  - first:
+      213: -6477369941492725294
+    second: Sci-fi_Props_Rooms_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 431
+        width: 25
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48685be0e8d700410800000000000000
+      internalID: 1441289929844164228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_1
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 431
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a722efe370e7620800000000000000
+      internalID: 2773662387639843405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_2
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 431
+        width: 82
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cded06ad80116b4c0800000000000000
+      internalID: -4272208466793144612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_3
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 431
+        width: 42
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda05899da24fea90800000000000000
+      internalID: -7282528759062394149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_4
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 431
+        width: 29
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e557fdd2f4b2ba0800000000000000
+      internalID: -6112705010784182777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_5
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 431
+        width: 50
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b42c9f77aecab28a0800000000000000
+      internalID: -6328774728303918517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_6
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 383
+        width: 50
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96deda1d7534cdd50800000000000000
+      internalID: 6763354784862694761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_7
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 383
+        width: 23
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f536dc14173dc3b0800000000000000
+      internalID: -5490671811172092425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_8
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 383
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42fa7736cb48c70e0800000000000000
+      internalID: -2270794167444066524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_9
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 319
+        width: 14
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab4a73915900f140800000000000000
+      internalID: 4751307852847139756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_10
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 319
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e04dccdb4605d6c0800000000000000
+      internalID: -4119379361263697694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_11
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 319
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bfb41e2db0926cc0800000000000000
+      internalID: -3719251200058277963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_12
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 319
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f49c05e88670e9f0800000000000000
+      internalID: -441222433151871759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_13
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 319
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e7a9a8de89ddb50800000000000000
+      internalID: 6619615173304548928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_14
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 319
+        width: 18
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c73e141814e44bcc0800000000000000
+      internalID: -3696243350915914884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_15
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 319
+        width: 66
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14efe09703bc28710800000000000000
+      internalID: 1694139818894622273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_16
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 319
+        width: 14
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad5e4e7e52697300800000000000000
+      internalID: 250339412281286050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_17
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 319
+        width: 50
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a1fa85f2496606f0800000000000000
+      internalID: -718771354210733657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_18
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 319
+        width: 12
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6547e9d9af7f012f0800000000000000
+      internalID: -1004030061145328554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_19
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 207
+        width: 93
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f46ee8e41f17560d0800000000000000
+      internalID: -3430210259953719729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_20
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 204
+        width: 34
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 285d96037dfa711e0800000000000000
+      internalID: -2227118151946349182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_21
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 207
+        width: 64
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8e875b79775e7e20800000000000000
+      internalID: 3350211352082222732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_22
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 207
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b15ed13101ab040800000000000000
+      internalID: 4664058038387546956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_23
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 207
+        width: 19
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18f4ec8567d787ae0800000000000000
+      internalID: -1551352124379607167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_24
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 137
+        width: 26
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 949a70133a364b9e0800000000000000
+      internalID: -1606549614511019703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_25
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 143
+        width: 34
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15c2c333ac88cd850800000000000000
+      internalID: 6403143172238355537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_26
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 121
+        width: 34
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0664c4d760c2b6e70800000000000000
+      internalID: 9109423077670536800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_27
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 9
+        width: 34
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af3591238702e1690800000000000000
+      internalID: -7629625018110356486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_28
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 9
+        width: 34
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f49c70483c7bddd30800000000000000
+      internalID: 4457921256528267599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_29
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 15
+        width: 34
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06748b2cab0784410800000000000000
+      internalID: 1461542026514810720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_30
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 15
+        width: 34
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d721cb7849f8fb430800000000000000
+      internalID: 3800914478619169405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_31
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 47
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b285f2819d675de0800000000000000
+      internalID: -1344485492011990351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_32
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 47
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7640341adbf38950800000000000000
+      internalID: 6450276005384832636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_33
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 47
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f820e57533ed4b60800000000000000
+      internalID: 7732085954015406329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_Rooms_34
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 39
+        width: 18
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d988865b52cb16a0800000000000000
+      internalID: -6477369941492725294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sci-fi_Props_Rooms_0: 1441289929844164228
+      Sci-fi_Props_Rooms_1: 2773662387639843405
+      Sci-fi_Props_Rooms_10: -4119379361263697694
+      Sci-fi_Props_Rooms_11: -3719251200058277963
+      Sci-fi_Props_Rooms_12: -441222433151871759
+      Sci-fi_Props_Rooms_13: 6619615173304548928
+      Sci-fi_Props_Rooms_14: -3696243350915914884
+      Sci-fi_Props_Rooms_15: 1694139818894622273
+      Sci-fi_Props_Rooms_16: 250339412281286050
+      Sci-fi_Props_Rooms_17: -718771354210733657
+      Sci-fi_Props_Rooms_18: -1004030061145328554
+      Sci-fi_Props_Rooms_19: -3430210259953719729
+      Sci-fi_Props_Rooms_2: -4272208466793144612
+      Sci-fi_Props_Rooms_20: -2227118151946349182
+      Sci-fi_Props_Rooms_21: 3350211352082222732
+      Sci-fi_Props_Rooms_22: 4664058038387546956
+      Sci-fi_Props_Rooms_23: -1551352124379607167
+      Sci-fi_Props_Rooms_24: -1606549614511019703
+      Sci-fi_Props_Rooms_25: 6403143172238355537
+      Sci-fi_Props_Rooms_26: 9109423077670536800
+      Sci-fi_Props_Rooms_27: -7629625018110356486
+      Sci-fi_Props_Rooms_28: 4457921256528267599
+      Sci-fi_Props_Rooms_29: 1461542026514810720
+      Sci-fi_Props_Rooms_3: -7282528759062394149
+      Sci-fi_Props_Rooms_30: 3800914478619169405
+      Sci-fi_Props_Rooms_31: -1344485492011990351
+      Sci-fi_Props_Rooms_32: 6450276005384832636
+      Sci-fi_Props_Rooms_33: 7732085954015406329
+      Sci-fi_Props_Rooms_34: -6477369941492725294
+      Sci-fi_Props_Rooms_4: -6112705010784182777
+      Sci-fi_Props_Rooms_5: -6328774728303918517
+      Sci-fi_Props_Rooms_6: 6763354784862694761
+      Sci-fi_Props_Rooms_7: -5490671811172092425
+      Sci-fi_Props_Rooms_8: -2270794167444066524
+      Sci-fi_Props_Rooms_9: 4751307852847139756
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
