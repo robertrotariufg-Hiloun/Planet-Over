@@ -1,23 +1,50 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class VentanalController : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    [SerializeField] private GameObject promptCanvas;   
+    [SerializeField] private string sceneToLoad;        
+    [SerializeField] private KeyCode interactKey = KeyCode.E;
+
+
+    private bool playerInside;
+
+    private void Start()
     {
-        
+            promptCanvas.SetActive(false);
     }
 
-    // Update is called once per frame
-    void Update()
+    private void Update()
     {
-        
+        if (Input.GetKeyDown(interactKey) && playerInside == true)
+        {
+            SceneFader.LoadScene(sceneToLoad);
+            playerInside = true;
+        }
     }
+
     private void OnTriggerEnter2D(Collider2D collision)
     {
+
         if (collision.tag == "Player")
         {
-            
+            playerInside = true;
+            promptCanvas.SetActive(true);
         }
+
+
+    }
+
+
+    private void OnTriggerExit2D(Collider2D other)
+    {
+        if (other.tag == "Player")
+        {
+
+            playerInside = false;
+            promptCanvas.SetActive(false);
+        }
+
     }
 }
