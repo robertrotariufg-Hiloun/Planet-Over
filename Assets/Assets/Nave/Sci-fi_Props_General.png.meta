@@ -1,0 +1,819 @@
+fileFormatVersion: 2
+guid: c532a07dc420fce46bfb320217ae1545
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2823373375917811014
+    second: Sci-fi_Props_General_0
+  - first:
+      213: 2711384446276451557
+    second: Sci-fi_Props_General_1
+  - first:
+      213: -2428314214323322050
+    second: Sci-fi_Props_General_2
+  - first:
+      213: 8920163540569665302
+    second: Sci-fi_Props_General_3
+  - first:
+      213: -598785508324519931
+    second: Sci-fi_Props_General_4
+  - first:
+      213: -8881806159836527753
+    second: Sci-fi_Props_General_5
+  - first:
+      213: 3497725482864851688
+    second: Sci-fi_Props_General_6
+  - first:
+      213: -2490726430775766092
+    second: Sci-fi_Props_General_7
+  - first:
+      213: -1126291523925640302
+    second: Sci-fi_Props_General_8
+  - first:
+      213: -8924474275030950558
+    second: Sci-fi_Props_General_9
+  - first:
+      213: 64364861749565771
+    second: Sci-fi_Props_General_10
+  - first:
+      213: 1221856774253913502
+    second: Sci-fi_Props_General_11
+  - first:
+      213: -4558000354131636632
+    second: Sci-fi_Props_General_12
+  - first:
+      213: 3894943884172725265
+    second: Sci-fi_Props_General_13
+  - first:
+      213: -8161013471759899956
+    second: Sci-fi_Props_General_14
+  - first:
+      213: 3102596503487442175
+    second: Sci-fi_Props_General_15
+  - first:
+      213: -4774576826925000316
+    second: Sci-fi_Props_General_16
+  - first:
+      213: -7843785463556141253
+    second: Sci-fi_Props_General_17
+  - first:
+      213: 7631740000442933275
+    second: Sci-fi_Props_General_18
+  - first:
+      213: 9110816632443459205
+    second: Sci-fi_Props_General_19
+  - first:
+      213: 4953102979302303901
+    second: Sci-fi_Props_General_20
+  - first:
+      213: -8382673023675125624
+    second: Sci-fi_Props_General_21
+  - first:
+      213: 297343745691606770
+    second: Sci-fi_Props_General_22
+  - first:
+      213: -686419619761980411
+    second: Sci-fi_Props_General_23
+  - first:
+      213: -8326519767311268367
+    second: Sci-fi_Props_General_24
+  - first:
+      213: -394741290310619700
+    second: Sci-fi_Props_General_25
+  - first:
+      213: -7748826267580713897
+    second: Sci-fi_Props_General_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sci-fi_Props_General_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 303
+        width: 50
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba9f1c9fdc51d8d0800000000000000
+      internalID: -2823373375917811014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_General_1
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 303
+        width: 51
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ecb3d1d9c5c0a520800000000000000
+      internalID: 2711384446276451557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_General_2
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 303
+        width: 50
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e330a3c7615ec4ed0800000000000000
+      internalID: -2428314214323322050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_General_3
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 305
+        width: 18
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61fab06aa79cacb70800000000000000
+      internalID: 8920163540569665302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_General_4
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 303
+        width: 25
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5005aafa0cfa0b7f0800000000000000
+      internalID: -598785508324519931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_General_5
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 239
+        width: 34
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773411ffa5c7db480800000000000000
+      internalID: -8881806159836527753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_General_6
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 239
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eabdff7bca6a8030800000000000000
+      internalID: 3497725482864851688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_General_7
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 239
+        width: 34
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b31fe4f1892f6dd0800000000000000
+      internalID: -2490726430775766092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_General_8
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 239
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29bf0ea83db9e50f0800000000000000
+      internalID: -1126291523925640302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_General_9
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 239
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d1ba54ee5e52480800000000000000
+      internalID: -8924474275030950558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_General_10
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 239
+        width: 66
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b499990308ba4e000800000000000000
+      internalID: 64364861749565771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_General_11
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 191
+        width: 34
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e952fc33348e4f010800000000000000
+      internalID: 1221856774253913502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_General_12
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 191
+        width: 34
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e01e5c3dabeb0c0800000000000000
+      internalID: -4558000354131636632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_General_13
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 191
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c023c83de9d0630800000000000000
+      internalID: 3894943884172725265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_General_14
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 191
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc2e2908c714ebe80800000000000000
+      internalID: -8161013471759899956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_General_15
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 191
+        width: 14
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffcecb7e413ae0b20800000000000000
+      internalID: 3102596503487442175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_General_16
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 191
+        width: 34
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 489d2563cab4dbdb0800000000000000
+      internalID: -4774576826925000316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_General_17
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 191
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f0d56dda6452390800000000000000
+      internalID: -7843785463556141253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_General_18
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 191
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b106a80881369e960800000000000000
+      internalID: 7631740000442933275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_General_19
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 191
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586538eb47f107e70800000000000000
+      internalID: 9110816632443459205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_General_20
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 111
+        width: 34
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d982e31cae4fcb440800000000000000
+      internalID: 4953102979302303901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_General_21
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 111
+        width: 34
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 880389b5c43caab80800000000000000
+      internalID: -8382673023675125624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_General_22
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 111
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fed122bf80602400800000000000000
+      internalID: 297343745691606770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_General_23
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 111
+        width: 50
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c7a3d1ef85976f0800000000000000
+      internalID: -686419619761980411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_General_24
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 63
+        width: 66
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5c42e2362427c80800000000000000
+      internalID: -8326519767311268367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_General_25
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 63
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd2bdc43e8958af0800000000000000
+      internalID: -394741290310619700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Props_General_26
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 63
+        width: 50
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 754b2ae8093a67490800000000000000
+      internalID: -7748826267580713897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sci-fi_Props_General_0: -2823373375917811014
+      Sci-fi_Props_General_1: 2711384446276451557
+      Sci-fi_Props_General_10: 64364861749565771
+      Sci-fi_Props_General_11: 1221856774253913502
+      Sci-fi_Props_General_12: -4558000354131636632
+      Sci-fi_Props_General_13: 3894943884172725265
+      Sci-fi_Props_General_14: -8161013471759899956
+      Sci-fi_Props_General_15: 3102596503487442175
+      Sci-fi_Props_General_16: -4774576826925000316
+      Sci-fi_Props_General_17: -7843785463556141253
+      Sci-fi_Props_General_18: 7631740000442933275
+      Sci-fi_Props_General_19: 9110816632443459205
+      Sci-fi_Props_General_2: -2428314214323322050
+      Sci-fi_Props_General_20: 4953102979302303901
+      Sci-fi_Props_General_21: -8382673023675125624
+      Sci-fi_Props_General_22: 297343745691606770
+      Sci-fi_Props_General_23: -686419619761980411
+      Sci-fi_Props_General_24: -8326519767311268367
+      Sci-fi_Props_General_25: -394741290310619700
+      Sci-fi_Props_General_26: -7748826267580713897
+      Sci-fi_Props_General_3: 8920163540569665302
+      Sci-fi_Props_General_4: -598785508324519931
+      Sci-fi_Props_General_5: -8881806159836527753
+      Sci-fi_Props_General_6: 3497725482864851688
+      Sci-fi_Props_General_7: -2490726430775766092
+      Sci-fi_Props_General_8: -1126291523925640302
+      Sci-fi_Props_General_9: -8924474275030950558
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

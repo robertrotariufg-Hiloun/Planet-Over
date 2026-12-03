@@ -1,0 +1,819 @@
+fileFormatVersion: 2
+guid: a5ba98b3496c0b44e90eecbbf2fe8005
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2822019377156341811
+    second: Sci-fi_Tileset_0
+  - first:
+      213: 1483168434066099655
+    second: Sci-fi_Tileset_1
+  - first:
+      213: -8895017512851099685
+    second: Sci-fi_Tileset_2
+  - first:
+      213: 6796446439590481503
+    second: Sci-fi_Tileset_3
+  - first:
+      213: -3611624331078051976
+    second: Sci-fi_Tileset_4
+  - first:
+      213: -2535188373367314614
+    second: Sci-fi_Tileset_5
+  - first:
+      213: -1686999653023382585
+    second: Sci-fi_Tileset_6
+  - first:
+      213: -4386829707615162497
+    second: Sci-fi_Tileset_7
+  - first:
+      213: 8654368970050251233
+    second: Sci-fi_Tileset_8
+  - first:
+      213: 3404865217109816398
+    second: Sci-fi_Tileset_9
+  - first:
+      213: 3642084146626042861
+    second: Sci-fi_Tileset_10
+  - first:
+      213: -5573397122096326199
+    second: Sci-fi_Tileset_11
+  - first:
+      213: -8854670597333078788
+    second: Sci-fi_Tileset_12
+  - first:
+      213: 4951921669334210473
+    second: Sci-fi_Tileset_13
+  - first:
+      213: -3169792436086762470
+    second: Sci-fi_Tileset_14
+  - first:
+      213: 2777675750245597000
+    second: Sci-fi_Tileset_15
+  - first:
+      213: 4052083207824523878
+    second: Sci-fi_Tileset_16
+  - first:
+      213: 4494625998556998881
+    second: Sci-fi_Tileset_17
+  - first:
+      213: 4547570880999224018
+    second: Sci-fi_Tileset_18
+  - first:
+      213: -6454614839367251175
+    second: Sci-fi_Tileset_19
+  - first:
+      213: 5567527095043100042
+    second: Sci-fi_Tileset_20
+  - first:
+      213: -6802766247401789270
+    second: Sci-fi_Tileset_21
+  - first:
+      213: -5572082975931365218
+    second: Sci-fi_Tileset_22
+  - first:
+      213: 5737927028284506538
+    second: Sci-fi_Tileset_23
+  - first:
+      213: -9171040272905824128
+    second: Sci-fi_Tileset_24
+  - first:
+      213: 2214063146741331304
+    second: Sci-fi_Tileset_25
+  - first:
+      213: -6832994572911676025
+    second: Sci-fi_Tileset_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sci-fi_Tileset_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 255
+        width: 66
+        height: 98
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcfb353045c26d8d0800000000000000
+      internalID: -2822019377156341811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Tileset_1
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 319
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd059625d5459410800000000000000
+      internalID: 1483168434066099655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Tileset_2
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 319
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdfa1ab23bc8e8480800000000000000
+      internalID: -8895017512851099685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Tileset_3
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 255
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5e42c61704d15e50800000000000000
+      internalID: 6796446439590481503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Tileset_4
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 255
+        width: 66
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8775feb5ecee0edc0800000000000000
+      internalID: -3611624331078051976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Tileset_5
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 255
+        width: 66
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47adbe3b9331dcd0800000000000000
+      internalID: -2535188373367314614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Tileset_6
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 251
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c38551f0c29698e0800000000000000
+      internalID: -1686999653023382585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Tileset_7
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 252
+        width: 18
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7fa7739f99de13c0800000000000000
+      internalID: -4386829707615162497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Tileset_8
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 255
+        width: 66
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e92207b9be7a1870800000000000000
+      internalID: 8654368970050251233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Tileset_9
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 255
+        width: 66
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e44f9ed00e2804f20800000000000000
+      internalID: 3404865217109816398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Tileset_10
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 191
+        width: 34
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb1ab91c384b8230800000000000000
+      internalID: 3642084146626042861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Tileset_11
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 191
+        width: 66
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c99349b8d057a2b0800000000000000
+      internalID: -5573397122096326199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Tileset_12
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 191
+        width: 66
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfcadda7104ed1580800000000000000
+      internalID: -8854670597333078788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Tileset_13
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 189
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a799389582c8b440800000000000000
+      internalID: 4951921669334210473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Tileset_14
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 191
+        width: 18
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14145bd292a204d0800000000000000
+      internalID: -3169792436086762470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Tileset_15
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 191
+        width: 34
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ffa9ac0694c8620800000000000000
+      internalID: 2777675750245597000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Tileset_16
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 127
+        width: 66
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 662c4ba6534eb3830800000000000000
+      internalID: 4052083207824523878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Tileset_17
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 127
+        width: 66
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eca93a388e106e30800000000000000
+      internalID: 4494625998556998881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Tileset_18
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 127
+        width: 35
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d27ed84f973c1f30800000000000000
+      internalID: 4547570880999224018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Tileset_19
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 127
+        width: 18
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91bcc89600a9c66a0800000000000000
+      internalID: -6454614839367251175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Tileset_20
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 31
+        width: 50
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d08691564d34d40800000000000000
+      internalID: 5567527095043100042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Tileset_21
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 63
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa8699df328b791a0800000000000000
+      internalID: -6802766247401789270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Tileset_22
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 15
+        width: 18
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e980c983e0cfba2b0800000000000000
+      internalID: -5572082975931365218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Tileset_23
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 15
+        width: 18
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa1c20c3b3631af40800000000000000
+      internalID: 5737927028284506538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Tileset_24
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 63
+        width: 50
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08895a8467be9b080800000000000000
+      internalID: -9171040272905824128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Tileset_25
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 31
+        width: 34
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 865fccb83bee9be10800000000000000
+      internalID: 2214063146741331304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Tileset_26
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 15
+        width: 50
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7857d6183a35c21a0800000000000000
+      internalID: -6832994572911676025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3470ff1e6445fbe40a50e9b0cd4bd721
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sci-fi_Tileset_0: -2822019377156341811
+      Sci-fi_Tileset_1: 1483168434066099655
+      Sci-fi_Tileset_10: 3642084146626042861
+      Sci-fi_Tileset_11: -5573397122096326199
+      Sci-fi_Tileset_12: -8854670597333078788
+      Sci-fi_Tileset_13: 4951921669334210473
+      Sci-fi_Tileset_14: -3169792436086762470
+      Sci-fi_Tileset_15: 2777675750245597000
+      Sci-fi_Tileset_16: 4052083207824523878
+      Sci-fi_Tileset_17: 4494625998556998881
+      Sci-fi_Tileset_18: 4547570880999224018
+      Sci-fi_Tileset_19: -6454614839367251175
+      Sci-fi_Tileset_2: -8895017512851099685
+      Sci-fi_Tileset_20: 5567527095043100042
+      Sci-fi_Tileset_21: -6802766247401789270
+      Sci-fi_Tileset_22: -5572082975931365218
+      Sci-fi_Tileset_23: 5737927028284506538
+      Sci-fi_Tileset_24: -9171040272905824128
+      Sci-fi_Tileset_25: 2214063146741331304
+      Sci-fi_Tileset_26: -6832994572911676025
+      Sci-fi_Tileset_3: 6796446439590481503
+      Sci-fi_Tileset_4: -3611624331078051976
+      Sci-fi_Tileset_5: -2535188373367314614
+      Sci-fi_Tileset_6: -1686999653023382585
+      Sci-fi_Tileset_7: -4386829707615162497
+      Sci-fi_Tileset_8: 8654368970050251233
+      Sci-fi_Tileset_9: 3404865217109816398
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
