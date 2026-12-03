@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: 207341e59b7f5e6479d86cd16609ca3d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7023019651246299213
+    second: Sci-fi_Crate_0
+  - first:
+      213: -5646094959500754480
+    second: Sci-fi_Crate_1
+  - first:
+      213: -7692508330516239404
+    second: Sci-fi_Crate_2
+  - first:
+      213: 6086295751402473568
+    second: Sci-fi_Crate_3
+  - first:
+      213: 6495028486478154725
+    second: Sci-fi_Crate_4
+  - first:
+      213: -4627172134292901127
+    second: Sci-fi_Crate_5
+  - first:
+      213: 2606868000961716871
+    second: Sci-fi_Crate_6
+  - first:
+      213: 7524204383573762729
+    second: Sci-fi_Crate_7
+  - first:
+      213: -4112437262889825958
+    second: Sci-fi_Crate_8
+  - first:
+      213: -2191311469796671072
+    second: Sci-fi_Crate_9
+  - first:
+      213: -5275575674499972015
+    second: Sci-fi_Crate_10
+  - first:
+      213: 2275614980762192291
+    second: Sci-fi_Crate_11
+  - first:
+      213: -5360334099675696921
+    second: Sci-fi_Crate_12
+  - first:
+      213: 5289579442220189646
+    second: Sci-fi_Crate_13
+  - first:
+      213: 1956838645354077726
+    second: Sci-fi_Crate_14
+  - first:
+      213: -870083634122972406
+    second: Sci-fi_Crate_15
+  - first:
+      213: 1251979360464164967
+    second: Sci-fi_Crate_16
+  - first:
+      213: -8978354862221348922
+    second: Sci-fi_Crate_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sci-fi_Crate_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 79
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d489f1bc927c67160800000000000000
+      internalID: 7023019651246299213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Crate_1
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 79
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d185d27c8a05a1b0800000000000000
+      internalID: -5646094959500754480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Crate_2
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 79
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dba8d71e68be3590800000000000000
+      internalID: -7692508330516239404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Crate_3
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 79
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06840544dbdd67450800000000000000
+      internalID: 6086295751402473568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Crate_4
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 79
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ebc29e0ff9f22a50800000000000000
+      internalID: 6495028486478154725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Crate_5
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 79
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f2b2eca57bf8cfb0800000000000000
+      internalID: -4627172134292901127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Crate_6
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 79
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 782e7a592a47d2420800000000000000
+      internalID: 2606868000961716871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Crate_7
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 79
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a2e95c95085b6860800000000000000
+      internalID: 7524204383573762729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Crate_8
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 79
+        width: 34
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a594f581910bde6c0800000000000000
+      internalID: -4112437262889825958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Crate_9
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 15
+        width: 34
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1c78a04d5e691e0800000000000000
+      internalID: -2191311469796671072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Crate_10
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 15
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 154ccbf00e369c6b0800000000000000
+      internalID: -5275575674499972015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Crate_11
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 15
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a943eda4cb949f10800000000000000
+      internalID: 2275614980762192291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Crate_12
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 15
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0ba6f59844c95b0800000000000000
+      internalID: -5360334099675696921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Crate_13
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 15
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec74eb03a7c586940800000000000000
+      internalID: 5289579442220189646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Crate_14
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 15
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e16135166182b10800000000000000
+      internalID: 1956838645354077726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Crate_15
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 15
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a03283f6b87dce3f0800000000000000
+      internalID: -870083634122972406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Crate_16
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 15
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7685696589cef5110800000000000000
+      internalID: 1251979360464164967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-fi_Crate_17
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 15
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf25e972d9766380800000000000000
+      internalID: -8978354862221348922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sci-fi_Crate_0: 7023019651246299213
+      Sci-fi_Crate_1: -5646094959500754480
+      Sci-fi_Crate_10: -5275575674499972015
+      Sci-fi_Crate_11: 2275614980762192291
+      Sci-fi_Crate_12: -5360334099675696921
+      Sci-fi_Crate_13: 5289579442220189646
+      Sci-fi_Crate_14: 1956838645354077726
+      Sci-fi_Crate_15: -870083634122972406
+      Sci-fi_Crate_16: 1251979360464164967
+      Sci-fi_Crate_17: -8978354862221348922
+      Sci-fi_Crate_2: -7692508330516239404
+      Sci-fi_Crate_3: 6086295751402473568
+      Sci-fi_Crate_4: 6495028486478154725
+      Sci-fi_Crate_5: -4627172134292901127
+      Sci-fi_Crate_6: 2606868000961716871
+      Sci-fi_Crate_7: 7524204383573762729
+      Sci-fi_Crate_8: -4112437262889825958
+      Sci-fi_Crate_9: -2191311469796671072
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

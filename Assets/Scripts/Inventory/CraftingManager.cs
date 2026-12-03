@@ -48,6 +48,7 @@ public class CraftingManager : MonoBehaviour
                 break;
         }
 
+        levelManager.ActualizarStats();
         errorText.SetActive(false);
         return true;
     }

@@ -10,12 +10,15 @@ public class InventarioUI : MonoBehaviour
     {
         public Button boton;
         public Receta recetaActual;
+        public Text etiqueta;
     }
 
     [Header("Panel de crafteo")]
     public GameObject panelCrafteo;
     [SerializeField]
     private Animator animator;
+    [SerializeField]
+    private Animator fondoNegro;
 
     [Header("Info del item seleccionado")]
     public Image imagenItem;
@@ -26,10 +29,14 @@ public class InventarioUI : MonoBehaviour
     public Text nombreBoton;
 
     [Header("Botones (qué puedes craftear)")]
-    [SerializeField] private SlotCrafteo arma;
-    [SerializeField] private SlotCrafteo armadura;
-    [SerializeField] private SlotCrafteo curacion;
-    [SerializeField] private SlotCrafteo vidaMaxima;
+    [SerializeField] 
+    private SlotCrafteo arma;
+    [SerializeField] 
+    private SlotCrafteo armadura;
+    [SerializeField] 
+    private SlotCrafteo curacion;
+    [SerializeField] 
+    private SlotCrafteo vidaMaxima;
 
     private SlotCrafteo seleccionado;
     private CraftingManager craftingManager;
@@ -38,27 +45,35 @@ public class InventarioUI : MonoBehaviour
     {
         craftingManager = FindObjectOfType<CraftingManager>();
         animator.SetBool("Closed", true);
+        fondoNegro.SetBool("Closed", true);
         panelCrafteo.SetActive(false);
 
         arma.boton.onClick.AddListener(delegate { MostrarInfo(arma); });
         armadura.boton.onClick.AddListener(delegate { MostrarInfo(armadura); });
         curacion.boton.onClick.AddListener(delegate { MostrarInfo(curacion); });
         vidaMaxima.boton.onClick.AddListener(delegate { MostrarInfo(vidaMaxima); });
+
+        RefrescarSlot(arma);
+        RefrescarSlot(armadura);
+        RefrescarSlot(curacion);
+        RefrescarSlot(vidaMaxima);
     }
 
     void Update()
     {
         if (Input.GetKeyDown(KeyCode.F))
         {
-            if (animator.GetBool("Closed") == false)
+            if (animator.GetBool("Closed") == false && fondoNegro.GetBool("Closed") == false)
             {
                 animator.SetBool("Closed", true);
+                fondoNegro.SetBool("Closed", true);
                 StartCoroutine(TiempoClose());
             }
             else
             {
                 StopAllCoroutines();
                 animator.SetBool("Closed", false);
+                fondoNegro.SetBool("Closed", false);
             }
         }
     }
@@ -92,27 +107,27 @@ public class InventarioUI : MonoBehaviour
         string coste = "";
         if (receta.redPlant > 0)
         {
-            coste += "x" + receta.redPlant + " Planta Roja  ";
+            coste += "x" + receta.redPlant + " Planta Roja\n";
         }
         if (receta.bluePlant > 0)
         {
-            coste += "x" + receta.bluePlant + " Planta Azul  ";
+            coste += "x" + receta.bluePlant + " Planta Azul\n";
         }
         if (receta.metal > 0)
         {
-            coste += "x" + receta.metal + " Fragmentos de metal  ";
+            coste += "x" + receta.metal + " Fragmentos de metal\n";
         }
         if (receta.stone > 0)
         {
-            coste += "x" + receta.stone + " Piedra  ";
+            coste += "x" + receta.stone + " Piedra\n";
         }
         if (receta.fluorita > 0)
         {
-            coste += "x" + receta.fluorita + " Fluorita  ";
+            coste += "x" + receta.fluorita + " Fluorita\n";
         }
         if (receta.sugilita > 0)
         {
-            coste += "x" + receta.sugilita + " Mineral  ";
+            coste += "x" + receta.sugilita + " Mineral\n";
         }
         costeText.text = coste;
     }
@@ -133,6 +148,7 @@ public class InventarioUI : MonoBehaviour
         if (receta.siguienteNivel != null)
         {
             seleccionado.recetaActual = receta.siguienteNivel;
+            RefrescarSlot(seleccionado);
             MostrarInfo(seleccionado);
         }
         else if (receta.tipo == TipoCrafteo.MejoraArma || receta.tipo == TipoCrafteo.MejoraArmadura)
@@ -140,6 +156,17 @@ public class InventarioUI : MonoBehaviour
             nombreBoton.text = "MAX LVL";
             craftButton.interactable = false;
             seleccionado.boton.interactable = false;
+        }
+    }
+    private void RefrescarSlot(SlotCrafteo slot)
+    {
+        if (slot.recetaActual == null)
+        {
+            return;
+        }
+        if (slot.etiqueta != null)
+        {
+            slot.etiqueta.text = slot.recetaActual.itemName;
         }
     }
 }

@@ -32,6 +32,11 @@ public class ReptilianEnemy : MonoBehaviour
     [SerializeField] private float lookAngle = 60f;
     [SerializeField] private GameObject searchIcon;
 
+    [Header("DROP")]
+    [SerializeField] private GameObject dropMeat;
+    [SerializeField, Range(0, 100)] private float dropChange = 30f;
+    [SerializeField] private TipoRecurso dropRecurso;
+
     [Header("Atacs")]
     [SerializeField] private ReptilianAttack meleeAttack;
     [SerializeField] private ReptilianRangedAttack rangedAttack;
@@ -403,8 +408,7 @@ public class ReptilianEnemy : MonoBehaviour
 
         currentHealth -= damage;
 
-        Debug.Log("Reptilià ha rebut " + damage +
-                  " de dany. Vida actual: " + currentHealth);
+       // Debug.Log("Reptilià ha rebut " + damage + " de dany. Vida actual: " + currentHealth);
 
         if (flashCoroutine != null)
             StopCoroutine(flashCoroutine);
@@ -451,7 +455,7 @@ public class ReptilianEnemy : MonoBehaviour
 
         isDead = true;
 
-        Debug.Log("El reptilià ha mort!");
+      //  Debug.Log("El reptilià ha mort!");
 
         StopMovement();
 
@@ -493,9 +497,22 @@ public class ReptilianEnemy : MonoBehaviour
             StopCoroutine(flashCoroutine);
             flashCoroutine = null;
         }
+        //DROP
+        if (Random.Range(0,100f) <= dropChange && dropMeat != null)
+        {
+            GameObject drop = Instantiate(dropMeat, transform.position, Quaternion.identity);
+
+            Debug.Log("DROP DONE");
+        }
+        else
+        {
+            Debug.Log("No hi ha sort DROP!");
+        }
 
         StartCoroutine(DeathFade());
     }
+
+    
 
     // Redueix l'alpha fins que desapareix
     private IEnumerator DeathFade()

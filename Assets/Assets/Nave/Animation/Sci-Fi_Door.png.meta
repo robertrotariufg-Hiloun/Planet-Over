@@ -1,0 +1,1105 @@
+fileFormatVersion: 2
+guid: 10b6903e557025f43a71d5e6e7bcfb31
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6956496882359174113
+    second: Sci-Fi_Door_0
+  - first:
+      213: -5425756562523200461
+    second: Sci-Fi_Door_1
+  - first:
+      213: -5364605766985120599
+    second: Sci-Fi_Door_2
+  - first:
+      213: 7905374412953430185
+    second: Sci-Fi_Door_3
+  - first:
+      213: 7333231088718837258
+    second: Sci-Fi_Door_4
+  - first:
+      213: 558768833879687882
+    second: Sci-Fi_Door_5
+  - first:
+      213: -8545026406373971635
+    second: Sci-Fi_Door_6
+  - first:
+      213: -3049176408873340412
+    second: Sci-Fi_Door_7
+  - first:
+      213: 3457638328811521354
+    second: Sci-Fi_Door_8
+  - first:
+      213: 7352280701291034803
+    second: Sci-Fi_Door_9
+  - first:
+      213: 3792465636079170767
+    second: Sci-Fi_Door_10
+  - first:
+      213: 1347454248632657828
+    second: Sci-Fi_Door_11
+  - first:
+      213: 8975291310160291675
+    second: Sci-Fi_Door_12
+  - first:
+      213: -20064537384717387
+    second: Sci-Fi_Door_13
+  - first:
+      213: 3234070567835089287
+    second: Sci-Fi_Door_14
+  - first:
+      213: -4208949034768879005
+    second: Sci-Fi_Door_15
+  - first:
+      213: -8525063415727921859
+    second: Sci-Fi_Door_16
+  - first:
+      213: -7288326930522758725
+    second: Sci-Fi_Door_17
+  - first:
+      213: 8441110245126892355
+    second: Sci-Fi_Door_18
+  - first:
+      213: -243772738983787481
+    second: Sci-Fi_Door_19
+  - first:
+      213: -7062755230691147538
+    second: Sci-Fi_Door_20
+  - first:
+      213: -8032764642718867563
+    second: Sci-Fi_Door_21
+  - first:
+      213: -1046790021796912731
+    second: Sci-Fi_Door_22
+  - first:
+      213: -8234960085412652082
+    second: Sci-Fi_Door_23
+  - first:
+      213: -2517374752822021563
+    second: Sci-Fi_Door_24
+  - first:
+      213: 7164220774864697338
+    second: Sci-Fi_Door_25
+  - first:
+      213: 7083869799044506323
+    second: Sci-Fi_Door_26
+  - first:
+      213: 2328693246699789090
+    second: Sci-Fi_Door_27
+  - first:
+      213: -3821223705402740543
+    second: Sci-Fi_Door_28
+  - first:
+      213: -5559379803201662714
+    second: Sci-Fi_Door_29
+  - first:
+      213: -7388938354519014587
+    second: Sci-Fi_Door_30
+  - first:
+      213: 8896848436903312769
+    second: Sci-Fi_Door_31
+  - first:
+      213: -4532950811912594661
+    second: Sci-Fi_Door_32
+  - first:
+      213: -7495244385492464476
+    second: Sci-Fi_Door_33
+  - first:
+      213: -2873016608136163306
+    second: Sci-Fi_Door_34
+  - first:
+      213: -3083184436325648684
+    second: Sci-Fi_Door_35
+  - first:
+      213: -54719432393158610
+    second: Sci-Fi_Door_36
+  - first:
+      213: -4655158257771929263
+    second: Sci-Fi_Door_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sci-Fi_Door_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 17
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e38122be017a8060800000000000000
+      internalID: 6956496882359174113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_1
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 47
+        width: 66
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3346f0d3727d3b4b0800000000000000
+      internalID: -5425756562523200461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_2
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 0
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a407d25a771d85b0800000000000000
+      internalID: -5364605766985120599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_3
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 47
+        width: 66
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a82d84e42885bd60800000000000000
+      internalID: 7905374412953430185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_4
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 0
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a06ffe272ded4c560800000000000000
+      internalID: 7333231088718837258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_5
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 47
+        width: 66
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac245fe3b4521c700800000000000000
+      internalID: 558768833879687882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_6
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 0
+        width: 40
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d492fb3c1c7f96980800000000000000
+      internalID: -8545026406373971635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_7
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 47
+        width: 66
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4027a9b16362fa5d0800000000000000
+      internalID: -3049176408873340412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_8
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 0
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a45069e9dbffbff20800000000000000
+      internalID: 3457638328811521354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_9
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 47
+        width: 68
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b87961085c880660800000000000000
+      internalID: 7352280701291034803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_10
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 0
+        width: 31
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4ff55176b81a430800000000000000
+      internalID: 3792465636079170767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_11
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a727d0008e13b210800000000000000
+      internalID: 1347454248632657828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_12
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 47
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5721c9b4e3ae8c70800000000000000
+      internalID: 8975291310160291675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_13
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 47
+        width: 37
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3f998d867b8bff0800000000000000
+      internalID: -20064537384717387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_14
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 0
+        width: 37
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7893b5eeb0ab1ec20800000000000000
+      internalID: 3234070567835089287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_15
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 0
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 362b0e0272fc695c0800000000000000
+      internalID: -4208949034768879005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_16
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 47
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d35ebd9bdf3e0b980800000000000000
+      internalID: -8525063415727921859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_17
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 47
+        width: 37
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb1274b9549aada90800000000000000
+      internalID: -7288326930522758725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_18
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 0
+        width: 37
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34be2b68b09d42570800000000000000
+      internalID: 8441110245126892355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_19
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 47
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72482f64cf1fd9cf0800000000000000
+      internalID: -243772738983787481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_20
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 0
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee04f1ba98d0cfd90800000000000000
+      internalID: -7062755230691147538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_21
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 0
+        width: 37
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f9c6aed13e58090800000000000000
+      internalID: -8032764642718867563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_22
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 47
+        width: 37
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a12f54750e0971f0800000000000000
+      internalID: -1046790021796912731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_23
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 47
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb5579de6b87bd80800000000000000
+      internalID: -8234960085412652082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_24
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 0
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 542b18bfffc701dd0800000000000000
+      internalID: -2517374752822021563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_25
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 0
+        width: 37
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af7b84a46dc6c6360800000000000000
+      internalID: 7164220774864697338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_26
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 47
+        width: 37
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d26a2fdc06fe4260800000000000000
+      internalID: 7083869799044506323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_27
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 47
+        width: 28
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22b54608b2e215020800000000000000
+      internalID: 2328693246699789090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_28
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 0
+        width: 68
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c0fa20294948fac0800000000000000
+      internalID: -3821223705402740543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_29
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 47
+        width: 53
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6011faa168d19d2b0800000000000000
+      internalID: -5559379803201662714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_30
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 0
+        width: 66
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54382aff6b7357990800000000000000
+      internalID: -7388938354519014587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_31
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 47
+        width: 40
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d7c1e0484f77b70800000000000000
+      internalID: 8896848436903312769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_32
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 0
+        width: 66
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b91afc049b711c0800000000000000
+      internalID: -4532950811912594661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_33
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 47
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac0bf161fa8bf790800000000000000
+      internalID: -7495244385492464476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_34
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 0
+        width: 66
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6101f36ed9ef028d0800000000000000
+      internalID: -2873016608136163306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_35
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 47
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d6fbcf27145635d0800000000000000
+      internalID: -3083184436325648684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_36
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 0
+        width: 66
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2015e557f89d3ff0800000000000000
+      internalID: -54719432393158610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sci-Fi_Door_37
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 47
+        width: 17
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15127488a3e856fb0800000000000000
+      internalID: -4655158257771929263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sci-Fi_Door_0: 6956496882359174113
+      Sci-Fi_Door_1: -5425756562523200461
+      Sci-Fi_Door_10: 3792465636079170767
+      Sci-Fi_Door_11: 1347454248632657828
+      Sci-Fi_Door_12: 8975291310160291675
+      Sci-Fi_Door_13: -20064537384717387
+      Sci-Fi_Door_14: 3234070567835089287
+      Sci-Fi_Door_15: -4208949034768879005
+      Sci-Fi_Door_16: -8525063415727921859
+      Sci-Fi_Door_17: -7288326930522758725
+      Sci-Fi_Door_18: 8441110245126892355
+      Sci-Fi_Door_19: -243772738983787481
+      Sci-Fi_Door_2: -5364605766985120599
+      Sci-Fi_Door_20: -7062755230691147538
+      Sci-Fi_Door_21: -8032764642718867563
+      Sci-Fi_Door_22: -1046790021796912731
+      Sci-Fi_Door_23: -8234960085412652082
+      Sci-Fi_Door_24: -2517374752822021563
+      Sci-Fi_Door_25: 7164220774864697338
+      Sci-Fi_Door_26: 7083869799044506323
+      Sci-Fi_Door_27: 2328693246699789090
+      Sci-Fi_Door_28: -3821223705402740543
+      Sci-Fi_Door_29: -5559379803201662714
+      Sci-Fi_Door_3: 7905374412953430185
+      Sci-Fi_Door_30: -7388938354519014587
+      Sci-Fi_Door_31: 8896848436903312769
+      Sci-Fi_Door_32: -4532950811912594661
+      Sci-Fi_Door_33: -7495244385492464476
+      Sci-Fi_Door_34: -2873016608136163306
+      Sci-Fi_Door_35: -3083184436325648684
+      Sci-Fi_Door_36: -54719432393158610
+      Sci-Fi_Door_37: -4655158257771929263
+      Sci-Fi_Door_4: 7333231088718837258
+      Sci-Fi_Door_5: 558768833879687882
+      Sci-Fi_Door_6: -8545026406373971635
+      Sci-Fi_Door_7: -3049176408873340412
+      Sci-Fi_Door_8: 3457638328811521354
+      Sci-Fi_Door_9: 7352280701291034803
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
