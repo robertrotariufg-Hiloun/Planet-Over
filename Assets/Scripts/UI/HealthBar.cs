@@ -9,7 +9,7 @@ public class HealthBar : MonoBehaviour
     [SerializeField] Image fill;
     [SerializeField] Image ghost;
     [SerializeField] RectTransform bar;
-    [SerializeField] TMP_Text hpText;
+    [SerializeField] Text hpText;
 
     [Header("Colores")]
     [SerializeField] Color green = new Color(0.43f, 0.80f, 0.47f);
