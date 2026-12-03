@@ -163,12 +163,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5ea195d2defd5ac4989c283afe74b856, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GestorDialogo
-  texto: {fileID: 0}
+  texto: {fileID: 1977125200}
   fuente: {fileID: 0}
   sonidoLetra: {fileID: 0}
   segundosPorLetra: 0.035
   pausaPuntuacion: 0.25
-  saludoInicial: 
+  saludoInicial: '* Buenas viajero!
+
+
+    * Te gustaria intercambiar algo?'
   alTerminar:
     m_PersistentCalls:
       m_Calls: []
@@ -621,7 +624,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '* Buenas que te trae por aqui?'
+  m_text: '* '
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: dc36b3fdc14f47ebb36fd484a67e268a, type: 2}
   m_sharedMaterial: {fileID: 2140032, guid: dc36b3fdc14f47ebb36fd484a67e268a, type: 2}
@@ -648,8 +651,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 59.2
-  m_fontSizeBase: 59.2
+  m_fontSize: 55
+  m_fontSizeBase: 55
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18

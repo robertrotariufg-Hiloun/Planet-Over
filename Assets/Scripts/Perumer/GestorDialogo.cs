@@ -6,16 +6,22 @@ using UnityEngine.Events;
 public class GestorDialogo : MonoBehaviour
 {
     [Header("Referencias")]
-    [SerializeField] private TMP_Text texto;
-    [SerializeField] private AudioSource fuente;
-    [SerializeField] private AudioClip sonidoLetra;
+    [SerializeField] 
+    private TMP_Text texto;
+    [SerializeField] 
+    private AudioSource fuente;
+    [SerializeField] 
+    private AudioClip sonidoLetra;
 
     [Header("Velocidad")]
-    [SerializeField] private float segundosPorLetra = 0.035f;
-    [SerializeField] private float pausaPuntuacion = 0.25f;
+    [SerializeField] 
+    private float segundosPorLetra = 0.035f;
+    [SerializeField] 
+    private float pausaPuntuacion = 0.25f;
 
     [Header("Prueba")]
-    [SerializeField, TextArea(2, 5)] private string saludoInicial;
+    [SerializeField, TextArea(2, 5)] 
+    private string saludoInicial;
 
     public UnityEvent alTerminar;
     public bool Escribiendo { get; private set; }
