@@ -34,8 +34,8 @@ public class ReptilianEnemy : MonoBehaviour
 
     [Header("DROP")]
     [SerializeField] private GameObject dropMeat;
-    [SerializeField, Range(0, 100)] private float dropChange = 30f;
-    [SerializeField] private TipoRecurso dropRecurso;
+    [SerializeField, Range(0, 100)] private float dropChance = 30f;
+    [SerializeField] private TipoRecurso dropResource;
 
     [Header("Atacs")]
     [SerializeField] private ReptilianAttack meleeAttack;
@@ -498,21 +498,48 @@ public class ReptilianEnemy : MonoBehaviour
             flashCoroutine = null;
         }
         //DROP
-        if (Random.Range(0,100f) <= dropChange && dropMeat != null)
-        {
-            GameObject drop = Instantiate(dropMeat, transform.position, Quaternion.identity);
-
-            Debug.Log("DROP DONE");
-        }
-        else
-        {
-            Debug.Log("No hi ha sort DROP!");
-        }
+        DropResource();
 
         StartCoroutine(DeathFade());
     }
 
-    
+    //NOU ALBERT - Genera un recurs quan mor
+    // Genera un recurs aleatori en morir
+    private void DropResource()
+    {
+        float chance = Random.Range(0f, 100f);
+
+        Debug.Log("Probabilitat obtinguda: " + chance);
+
+       if (dropMeat == null)
+        {
+            Debug.LogWarning("No hi ha prefab de drop assignat!");
+            return;
+        }
+
+        if (chance < dropChance)
+        {
+            GameObject drop = Instantiate(
+                dropMeat,
+                transform.position,
+                Quaternion.identity
+            );
+
+            ResourceDrop resource = drop.GetComponent<ResourceDrop>();
+
+            if (resource != null)
+            {
+                resource.SetResourceType(dropResource);
+                Debug.Log("DROP GENERAT: " + dropResource);
+            }
+        }
+        else
+        {
+            Debug.Log("Aquest enemic no ha deixat cap drop.");
+        }
+    }
+
+
 
     // Redueix l'alpha fins que desapareix
     private IEnumerator DeathFade()
@@ -546,7 +573,7 @@ public class ReptilianEnemy : MonoBehaviour
             yield return null;
         }
 
-        Debug.Log("Reptilià eliminat de l'escena.");
+       // Debug.Log("Reptilià eliminat de l'escena.");
 
         Destroy(gameObject);
     }

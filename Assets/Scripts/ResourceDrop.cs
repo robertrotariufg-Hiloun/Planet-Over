@@ -1,24 +1,37 @@
+
 using UnityEngine;
 
 public class ResourceDrop : MonoBehaviour
 {
     [Header("Recurs")]
     [SerializeField] private TipoRecurso resourceType;
+    [SerializeField] private float pickupDelay = 0.5f;
+    private float spawnTime;
 
     private LevelManager levelManager;
     private bool collected;
 
     public TipoRecurso ResourceType => resourceType;
 
+    //Assigna el recurs des de l'enemic
+    public void SetResourceType(TipoRecurso type)
+    {
+        resourceType = type;
+    }
+
     private void Start()
     {
         levelManager = FindObjectOfType<LevelManager>();
 
+        spawnTime = Time.time;
 
     }
 
     private void OnTriggerEnter2D(Collider2D other)
     {
+        // Evita recollir el recurs immediatament en aparèixer
+        if (Time.time < spawnTime + pickupDelay)
+            return;
 
         if (collected)
             return;
@@ -35,8 +48,9 @@ public class ResourceDrop : MonoBehaviour
         }
 
         collected = true;
-
         levelManager.AddItem(resourceType, 1);
+
+        Debug.Log("RECURS RECOLLIT: " + resourceType + " x1");
 
         Destroy(gameObject);
     }
