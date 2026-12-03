@@ -15,13 +15,13 @@ EditorBuildSettings:
     path: Assets/Scenes/Nave.unity
     guid: bb51b5938f3770b4ca5a1632eb5bcc10
   - enabled: 1
-    path: Assets/Scenes/TransNave.unity
+    path: Assets/Scenes/Trans/TransNave.unity
     guid: 3adcac803d4ab744cbc5aff3aeb33bd7
   - enabled: 1
-    path: Assets/Scenes/TransKeshar.unity
+    path: Assets/Scenes/Trans/TransKeshar.unity
     guid: 966c6f8ede542a14a81cb05fb0abc4db
   - enabled: 1
-    path: Assets/Scenes/TransVysar.unity
+    path: Assets/Scenes/Trans/TransVysar.unity
     guid: 2c57770bfca45b742b8a57d18fc112f0
   - enabled: 1
     path: Assets/Scenes/PerumerNave.unity
