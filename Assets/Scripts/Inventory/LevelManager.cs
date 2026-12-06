@@ -1,3 +1,4 @@
+
 using System.Collections;
 using System.Collections.Generic;
 using TMPro;
@@ -11,19 +12,23 @@ public class LevelManager : MonoBehaviour
     public GameData gameData;
 
     [Header("Temps")]
-    [SerializeField] 
-    private float dayDuration = 300f; // 5 minuts reals
-    [SerializeField] 
+    [SerializeField]
+    private float dayDuration = 300f;
+
+    [SerializeField]
     private int startHour;
-    [SerializeField] 
+
+    [SerializeField]
     private int endHour;
 
     [Header("Interfície")]
-    [SerializeField] 
+    [SerializeField]
     private TMP_Text clockText;
-    [SerializeField] 
+
+    [SerializeField]
     private GameObject endDayPanel;
-    [SerializeField] 
+
+    [SerializeField]
     private Button continueButton;
 
     private float elapsedTime;
@@ -33,18 +38,25 @@ public class LevelManager : MonoBehaviour
     public Text[] textos;
     public GameObject[] imageInventory;
 
-    [Header("UI")]
-    [SerializeField] 
-    private GameObject panelPausa;
-    [SerializeField]
+    [Header("Notificacions de recursos")]
+    [SerializeField] private GameObject notificationPrefab;
+    [SerializeField] private Transform notificationContainer;
 
+    [Header("UI")]
+    [SerializeField]
+    private GameObject panelPausa;
+
+    [SerializeField]
     [FormerlySerializedAs("espadaText")]
     private Text armaText;
-    [SerializeField] 
+
+    [SerializeField]
     private Text armaduraText;
-    [SerializeField] 
+
+    [SerializeField]
     private GameObject panelLoading;
-    [SerializeField] 
+
+    [SerializeField]
     private Animator loading;
 
     [Header("Crafteos")]
@@ -62,16 +74,13 @@ public class LevelManager : MonoBehaviour
         dayEnded = false;
 
         if (endDayPanel != null)
-        {
             endDayPanel.SetActive(false);
-        }
 
         if (continueButton != null)
-        {
             continueButton.onClick.AddListener(ContinueToShip);
-        }
 
         UpdateClock();
+
         Debug.Log("Dia iniciat. Hora: 08:00");
 
         //AudioManager.Instance.PlayMusic(musica);
@@ -82,9 +91,7 @@ public class LevelManager : MonoBehaviour
     void Update()
     {
         if (Input.GetKeyDown(KeyCode.Escape))
-        {
             Pause();
-        }
 
         if (dayEnded)
             return;
@@ -94,17 +101,16 @@ public class LevelManager : MonoBehaviour
         UpdateClock();
 
         if (elapsedTime >= dayDuration)
-        {
             EndDay();
-        }
     }
+
     public void Pause()
     {
         if (panelPausa.activeInHierarchy == false)
         {
             ActualizarStats();
             //AudioManager.Instance.FadeOutMusic(1.5f);
-            panelPausa.SetActive(true);        
+            panelPausa.SetActive(true);
             Time.timeScale = 0;
         }
         else
@@ -114,6 +120,7 @@ public class LevelManager : MonoBehaviour
             Time.timeScale = 1;
         }
     }
+
     public void PlayButton()
     {
         panelLoading.SetActive(true);
@@ -140,7 +147,7 @@ public class LevelManager : MonoBehaviour
     {
         Application.Quit();
     }
-    
+
     public void Reiniciar()
     {
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
@@ -150,7 +157,7 @@ public class LevelManager : MonoBehaviour
     {
         if (armaText == null || armaduraText == null)
         {
-            Debug.LogWarning("LevelManager: faltan armaText o armaduraText en el inspector");
+            Debug.LogWarning("LevelManager: falten armaText o armaduraText en l'inspector");
             return;
         }
 
@@ -161,26 +168,119 @@ public class LevelManager : MonoBehaviour
     private string TextoNivel(Receta actual)
     {
         if (actual == null)
-        {
             return "LVL 0";
-        }
+
         if (actual.siguienteNivel == null)
-        {
             return "MAX LVL";
-        }
+
         return actual.LVL;
     }
 
-    public void AddItem(TipoRecurso tipo, int amount) //suma recursos
+    // Suma recursos i mostra la notificació
+    public void AddItem(TipoRecurso tipo, int amount)
     {
+        Debug.Log("LEVEL MANAGER: AddItem executat! Recurs: " + tipo);
+
+        bool found = false;
+
         for (int i = 0; i < gameData.recursos.Length; i++)
         {
             if (gameData.recursos[i].tipo == tipo)
             {
-                gameData.recursos[i].cantidad = Mathf.Max(0, gameData.recursos[i].cantidad + amount);
+                gameData.recursos[i].cantidad =
+                    Mathf.Max(0, gameData.recursos[i].cantidad + amount);
+
+                found = true;
+                Debug.Log("LEVEL MANAGER: Recurs afegit correctament.");
+                break;
             }
         }
+
+        if (!found)
+        {
+            Debug.LogWarning("No s'ha trobat el recurs: " + tipo);
+            return;
+        }
+
         UpdateUI();
+
+        Debug.Log("LEVEL MANAGER: Cridant ShowPickupNotification...");
+        ShowPickupNotification(tipo, amount);
+    }
+
+    // Crea la notificació amb la icona i el nom del recurs
+    private void ShowPickupNotification(TipoRecurso tipo, int amount)
+    {
+        Debug.Log("NOTIFICACIÓ: Entrant al mètode");
+
+        if (notificationPrefab == null)
+        {
+            Debug.LogError("NOTIFICACIÓ: Prefab NULL!");
+            return;
+        }
+
+        if (notificationContainer == null)
+        {
+            Debug.LogError("NOTIFICACIÓ: Container NULL!");
+            return;
+        }
+
+        Debug.Log("NOTIFICACIÓ: Creant prefab...");
+
+        GameObject notification = Instantiate(notificationPrefab, notificationContainer);
+
+        Debug.Log("NOTIFICACIÓ: Prefab creat: " + notification.name);
+
+        PickupNotificationItem item = notification.GetComponent<PickupNotificationItem>();
+
+        if (item == null)
+        {
+            Debug.LogError("NOTIFICACIÓ: El prefab no té PickupNotificationItem al mateix objecte arrel!");
+            return;
+        }
+
+        foreach (Recursos recurso in gameData.recursos)
+        {
+            if (recurso.tipo == tipo)
+            {
+                item.Setup(recurso.imageObj, "x" + amount + " " + GetResourceName(tipo));
+                Debug.Log("NOTIFICACIÓ: Setup executat correctament");
+                return;
+            }
+        }
+
+        Debug.LogError("NOTIFICACIÓ: No s'ha trobat el recurs a GameData");
+    }
+
+    // Nom visual dels recursos
+    private string GetResourceName(TipoRecurso tipo)
+    {
+        switch (tipo)
+        {
+            case TipoRecurso.PlantaRoja:
+                return "Planta roja";
+
+            case TipoRecurso.FragmentoMetal:
+                return "Fragment de metall";
+
+            case TipoRecurso.Piedra:
+                return "Pedra";
+
+            case TipoRecurso.PlantaAzul:
+                return "Planta blava";
+
+            case TipoRecurso.Fluorita:
+                return "Fluorita";
+
+            case TipoRecurso.Mineral:
+                return "Mineral";
+
+            case TipoRecurso.Comida:
+                return "Carn";
+
+            default:
+                return tipo.ToString();
+        }
     }
 
     public int GetCantidad(TipoRecurso tipo)
@@ -188,10 +288,9 @@ public class LevelManager : MonoBehaviour
         for (int i = 0; i < gameData.recursos.Length; i++)
         {
             if (gameData.recursos[i].tipo == tipo)
-            {
                 return gameData.recursos[i].cantidad;
-            }
         }
+
         return 0;
     }
 
@@ -205,9 +304,7 @@ public class LevelManager : MonoBehaviour
         for (int i = 0; i < gameData.recursos.Length; i++)
         {
             if (i >= imageInventory.Length || i >= textos.Length)
-            {
                 break;
-            }
 
             if (gameData.recursos[i].cantidad <= 0)
             {
@@ -217,9 +314,12 @@ public class LevelManager : MonoBehaviour
             else
             {
                 imageInventory[i].SetActive(true);
-                imageInventory[i].GetComponent<Image>().sprite = gameData.recursos[i].imageObj;
+                imageInventory[i].GetComponent<Image>().sprite =
+                    gameData.recursos[i].imageObj;
+
                 textos[i].gameObject.SetActive(true);
-                textos[i].text = "x" + gameData.recursos[i].cantidad.ToString();
+                textos[i].text =
+                    "x" + gameData.recursos[i].cantidad.ToString();
             }
         }
     }
@@ -235,8 +335,10 @@ public class LevelManager : MonoBehaviour
 
         if (clockText != null)
         {
-            clockText.text = currentHour.ToString("00") + ":" + currentMinute.ToString("00");
-        }      
+            clockText.text =
+                currentHour.ToString("00") + ":" +
+                currentMinute.ToString("00");
+        }
     }
 
     // Finalitza el dia
@@ -250,6 +352,7 @@ public class LevelManager : MonoBehaviour
         endDayPanel.SetActive(true);
 
         Time.timeScale = 0f;
+
         Debug.Log("Dia finalitzat! Hora: 23:00");
         Debug.Log("Esperant que el jugador continuï cap a Nave.");
     }
@@ -261,5 +364,4 @@ public class LevelManager : MonoBehaviour
         Time.timeScale = 1f;
         SceneManager.LoadScene("Nave");
     }
-
 }

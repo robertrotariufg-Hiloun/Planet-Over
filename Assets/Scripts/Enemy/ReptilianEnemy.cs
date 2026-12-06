@@ -509,7 +509,7 @@ public class ReptilianEnemy : MonoBehaviour
     {
         float chance = Random.Range(0f, 100f);
 
-        Debug.Log("Probabilitat obtinguda: " + chance);
+      //  Debug.Log("Probabilitat obtinguda: " + chance);
 
        if (dropMeat == null)
         {

@@ -4290,6 +4290,10 @@ PrefabInstance:
       propertyPath: dropMeat
       value: 
       objectReference: {fileID: 1248874663}
+    - target: {fileID: 1860638855175928014, guid: 6435dc5e438ca34458266a88ce4fcd47, type: 3}
+      propertyPath: maxHealth
+      value: 100
+      objectReference: {fileID: 0}
     - target: {fileID: 5449262302333826133, guid: 6435dc5e438ca34458266a88ce4fcd47, type: 3}
       propertyPath: m_LocalPosition.x
       value: 5.21
