@@ -1,3 +1,4 @@
+
 using System.Collections;
 using UnityEngine;
 
@@ -51,6 +52,9 @@ public class ReptilianEnemy : MonoBehaviour
     [Header("Efecte de dany")]
     [SerializeField] private float flashDuration = 0.1f;
 
+    [Header("Knockback")]
+    [SerializeField] private float knockbackDuration = 0.15f;
+
     [Header("Mort")]
     [SerializeField] private float deathFadeDuration = 1f;
 
@@ -70,6 +74,7 @@ public class ReptilianEnemy : MonoBehaviour
     private float currentHealth;
     private float waitTimer;
     private float lookTimer;
+    private float knockbackTimer;
 
     private bool waiting;
     private bool searching;
@@ -135,6 +140,13 @@ public class ReptilianEnemy : MonoBehaviour
     {
         if (isDead)
             return;
+
+        // Evita que la IA anul·li l'impuls del knockback
+        if (knockbackTimer > 0f)
+        {
+            knockbackTimer -= Time.fixedDeltaTime;
+            return;
+        }
 
         switch (currentState)
         {
@@ -377,11 +389,13 @@ public class ReptilianEnemy : MonoBehaviour
         facingDirection = direction;
         rb.linearVelocity = direction * movementSpeed;
         UpdateVisual(direction);
+        UpdateMovementAnimation();
     }
 
     private void StopMovement()
     {
         rb.linearVelocity = Vector2.zero;
+        UpdateMovementAnimation();
     }
 
     // Actualitza la direcció de l'Animator
@@ -401,6 +415,7 @@ public class ReptilianEnemy : MonoBehaviour
     }
 
     // Rep dany del jugador
+
     public void TakeDamage(float damage)
     {
         if (isDead)
@@ -408,7 +423,21 @@ public class ReptilianEnemy : MonoBehaviour
 
         currentHealth -= damage;
 
-       // Debug.Log("Reptilià ha rebut " + damage + " de dany. Vida actual: " + currentHealth);
+        // Busca el jugador que ha provocat el cop
+        PlayerController attackingPlayer = FindObjectOfType<PlayerController>();
+
+        if (attackingPlayer != null)
+        {
+            Vector2 direction =
+                (Vector2)attackingPlayer.transform.position -
+                (Vector2)transform.position;
+
+            if (direction.sqrMagnitude > 0.001f)
+            {
+                facingDirection = direction.normalized;
+                UpdateVisual(facingDirection);
+            }
+        }
 
         if (flashCoroutine != null)
             StopCoroutine(flashCoroutine);
@@ -419,25 +448,35 @@ public class ReptilianEnemy : MonoBehaviour
             Die();
     }
 
+
     // Rep l'impuls del cop
     public void KnockBack(float force, Vector2 direction)
     {
         if (isDead)
             return;
 
+        knockbackTimer = knockbackDuration;
+
+        rb.linearVelocity = Vector2.zero;
+
         rb.AddForce(
             direction.normalized * force,
             ForceMode2D.Impulse
         );
+
+    //    Debug.Log("REPTILIAN: Knockback rebut! Força: " + force);
     }
 
     // Efecte blanc quan rep un cop
+
     private IEnumerator DamageFlash()
     {
         if (spriteRenderer == null)
             yield break;
 
-        spriteRenderer.color = Color.white;
+      //  Debug.Log("REPTILIAN: Efecte de dany activat");
+
+        spriteRenderer.color = Color.red;
 
         yield return new WaitForSeconds(flashDuration);
 
@@ -447,6 +486,7 @@ public class ReptilianEnemy : MonoBehaviour
         flashCoroutine = null;
     }
 
+
     // Gestiona la mort
     private void Die()
     {
@@ -454,8 +494,6 @@ public class ReptilianEnemy : MonoBehaviour
             return;
 
         isDead = true;
-
-      //  Debug.Log("El reptilià ha mort!");
 
         StopMovement();
 
@@ -497,21 +535,19 @@ public class ReptilianEnemy : MonoBehaviour
             StopCoroutine(flashCoroutine);
             flashCoroutine = null;
         }
-        //DROP
+
+        // DROP
         DropResource();
 
         StartCoroutine(DeathFade());
     }
 
-    //NOU ALBERT - Genera un recurs quan mor
     // Genera un recurs aleatori en morir
     private void DropResource()
     {
         float chance = Random.Range(0f, 100f);
 
-      //  Debug.Log("Probabilitat obtinguda: " + chance);
-
-       if (dropMeat == null)
+        if (dropMeat == null)
         {
             Debug.LogWarning("No hi ha prefab de drop assignat!");
             return;
@@ -538,8 +574,6 @@ public class ReptilianEnemy : MonoBehaviour
             Debug.Log("Aquest enemic no ha deixat cap drop.");
         }
     }
-
-
 
     // Redueix l'alpha fins que desapareix
     private IEnumerator DeathFade()
@@ -572,8 +606,6 @@ public class ReptilianEnemy : MonoBehaviour
 
             yield return null;
         }
-
-       // Debug.Log("Reptilià eliminat de l'escena.");
 
         Destroy(gameObject);
     }
@@ -611,5 +643,14 @@ public class ReptilianEnemy : MonoBehaviour
         Gizmos.color = Color.red;
         Gizmos.DrawRay(transform.position, left * detectionRadius);
         Gizmos.DrawRay(transform.position, right * detectionRadius);
+    }
+
+    private void UpdateMovementAnimation()
+    {
+        if (animator == null)
+            return;
+
+        bool isMoving = rb.linearVelocity.sqrMagnitude > 0.01f;
+        animator.SetBool("Moving", isMoving);
     }
 }

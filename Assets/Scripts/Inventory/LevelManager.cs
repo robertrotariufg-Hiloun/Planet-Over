@@ -364,4 +364,24 @@ public class LevelManager : MonoBehaviour
         Time.timeScale = 1f;
         SceneManager.LoadScene("Nave");
     }
+
+
+    public string GetTimeString()
+    {
+        float progress = Mathf.Clamp01(elapsedTime / dayDuration);
+
+        float totalMinutes = (endHour - startHour) * 60f * progress;
+
+        int currentHour = startHour + Mathf.FloorToInt(totalMinutes / 60f);
+        int currentMinute = Mathf.FloorToInt(totalMinutes % 60f);
+
+        return currentHour.ToString("00") + ":" +
+               currentMinute.ToString("00");
+    }
+
+    public float GetTimeNormalized()
+    {
+        return Mathf.Clamp01(elapsedTime / dayDuration);
+    }
+
 }
