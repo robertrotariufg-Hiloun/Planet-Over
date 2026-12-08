@@ -1,50 +1,80 @@
+
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class VentanalController : MonoBehaviour
 {
-    [SerializeField] private GameObject promptCanvas;   
-    [SerializeField] private string sceneToLoad;        
+    [Header("Configuració")]
+    [SerializeField] private GameObject promptCanvas;
+    [SerializeField] private string sceneToLoad;
     [SerializeField] private KeyCode interactKey = KeyCode.E;
-
+    [SerializeField] private bool isEscapePoint = false;
 
     private bool playerInside;
+    private bool interactionUsed;
+    private LevelManager levelManager;
 
     private void Start()
     {
+        if (promptCanvas != null)
             promptCanvas.SetActive(false);
+
+        levelManager = FindObjectOfType<LevelManager>();
     }
 
     private void Update()
     {
-        if (Input.GetKeyDown(interactKey) && playerInside == true)
+        if (!playerInside || interactionUsed)
+            return;
+
+        if (Input.GetKeyDown(interactKey))
         {
-            SceneFader.LoadScene(sceneToLoad);
-            playerInside = true;
+            if (isEscapePoint)
+            {
+                if (levelManager == null)
+                    levelManager = FindObjectOfType<LevelManager>();
+
+                if (levelManager != null)
+                {
+                    interactionUsed = true;
+
+                  //  Debug.Log("ESCAPADA: Jugador ha arribat a la nau!");
+
+                    levelManager.HandleSuccessfulEscape();
+                }
+                else
+                {
+                 //   Debug.LogError("No s'ha trobat LevelManager!");
+                }
+            }
+            else
+            {
+                interactionUsed = true;
+                SceneFader.LoadScene(sceneToLoad);
+            }
         }
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-
-        if (collision.tag == "Player")
+        if (collision.CompareTag("Player"))
         {
             playerInside = true;
-            promptCanvas.SetActive(true);
+
+            if (promptCanvas != null)
+                promptCanvas.SetActive(true);
         }
-
-
     }
-
 
     private void OnTriggerExit2D(Collider2D other)
     {
-        if (other.tag == "Player")
+        if (other.CompareTag("Player"))
         {
-
             playerInside = false;
-            promptCanvas.SetActive(false);
-        }
+            interactionUsed = false;
 
+            if (promptCanvas != null)
+                promptCanvas.SetActive(false);
+        }
     }
 }

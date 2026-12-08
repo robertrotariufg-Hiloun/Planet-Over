@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using UnityEngine.UI;
 using System.Collections;
@@ -6,13 +7,13 @@ using Mono.Cecil;
 public class PlayerController : MonoBehaviour
 {
     [Header("Movimiento")]
-    [SerializeField] 
+    [SerializeField]
     private float speed;
 
     [Header("Vida")]
     public float maxLife;
     public float currentLife;
-    public bool isDead = false; 
+    public bool isDead = false;
 
     [Header("Ataque")]
     public float baseDamage;
@@ -50,8 +51,6 @@ public class PlayerController : MonoBehaviour
     private LevelManager levelManager;
     public bool knockback;
 
-
-
     private void Start()
     {
         damage = baseDamage;
@@ -66,17 +65,12 @@ public class PlayerController : MonoBehaviour
     private void Update()
     {
         if (isDead == true)
-        {
-            return; 
-        }
-
-        if (currentLife <=0)
-        {
             return;
-        }
 
-        //Movimiento 
+        if (currentLife <= 0)
+            return;
 
+        // Movimiento
         movement.x = Input.GetAxisRaw("Horizontal");
         movement.y = Input.GetAxisRaw("Vertical");
 
@@ -84,20 +78,15 @@ public class PlayerController : MonoBehaviour
         bool arriba = movement.x == 0 && movement.y > 0;
         bool abajo = movement.x == 0 && movement.y < 0;
 
-        animator.SetBool("Run", lados);     
-        animator.SetBool("RunUp", arriba);  
+        animator.SetBool("Run", lados);
+        animator.SetBool("RunUp", arriba);
         animator.SetBool("RunDown", abajo);
-        
+
         // Flip para los lados
-        
         if (movement.x < 0)
-        {
             transform.eulerAngles = new Vector3(0, 180, 0);
-        }
         else if (movement.x > 0)
-        {
             transform.eulerAngles = Vector3.zero;
-        }
 
         Attack();
     }
@@ -105,35 +94,28 @@ public class PlayerController : MonoBehaviour
     private void FixedUpdate()
     {
         if (knockback == true)
-        {
-            return;  
-        }
+            return;
 
         rb.linearVelocity = movement.normalized * speed;
     }
 
-    // ATAQUE //
-
+    // ATAQUE
     private void Attack()
     {
         if (currentLife <= 0)
-        {
             return;
-        }
 
         if (Input.GetMouseButtonDown(1))
         {
             //AudioManager.Instance.PlaySFX(attackSound);
-            weapon.Attack();      
+            weapon.Attack();
         }
     }
 
     public void KnockBack(float _knockbackForce, Vector2 _direct)
     {
-        if (isDead == true)     
-        {
+        if (isDead == true)
             return;
-        }
 
         knockback = true;
         rb.AddForce(_direct * _knockbackForce);
@@ -147,20 +129,16 @@ public class PlayerController : MonoBehaviour
 
     public void TakeDamage(float damageTaken)
     {
-        if (isDead == true)    
-        {
+        if (isDead == true)
             return;
-        }
 
         currentLife -= damageTaken;
         UpdateLife();
 
         if (currentLife <= 0)
-        {
             Die();
-        }
 
-        animator.SetTrigger("Hit");        
+        animator.SetTrigger("Hit");
     }
 
     private void Die()
@@ -171,7 +149,19 @@ public class PlayerController : MonoBehaviour
         //AudioManager.Instance.PlaySFX(deathSFX);
 
         animator.SetTrigger("Death");
-        enabled = false; 
+
+        if (levelManager != null)
+        {
+            levelManager.HandleExpeditionFailure();
+        }
+        else
+        {
+            Debug.LogWarning(
+                "PlayerController: No s'ha trobat LevelManager en morir!"
+            );
+        }
+
+        enabled = false;
     }
 
     public void UpdateLife()
@@ -180,8 +170,6 @@ public class PlayerController : MonoBehaviour
         //lifeText.text = "LIFE: " + currentLife + " / " + maxLife;
 
         if (healthBar != null)
-        {
             healthBar.UpdateBar(currentLife, maxLife);
-        }
     }
 }

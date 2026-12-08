@@ -1,6 +1,7 @@
 
 using System.Collections;
 using System.Collections.Generic;
+using System.Text;
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -12,27 +13,26 @@ public class LevelManager : MonoBehaviour
     public GameData gameData;
 
     [Header("Temps")]
-    [SerializeField]
-    private float dayDuration = 300f;
-
-    [SerializeField]
-    private int startHour;
-
-    [SerializeField]
-    private int endHour;
+    [SerializeField] private float dayDuration = 300f;
+    [SerializeField] private int startHour = 8;
+    [SerializeField] private int endHour = 23;
 
     [Header("Interfície")]
-    [SerializeField]
-    private TMP_Text clockText;
+    [SerializeField] private TMP_Text clockText;
+    [SerializeField] private GameObject endDayPanel;
+    [SerializeField] private Button continueButton;
+    [SerializeField] private TMP_Text expeditionSummaryText;
+    [SerializeField] private TMP_Text timeExpiredText;
 
-    [SerializeField]
-    private GameObject endDayPanel;
+    [Header("Escenes")]
+    [SerializeField] private string shipSceneName = "Nave";
 
-    [SerializeField]
-    private Button continueButton;
-
-    private float elapsedTime;
-    private bool dayEnded;
+    // Estat persistent entre escenes.
+    private static float elapsedTime;
+    private static bool sessionInitialized;
+    private static bool timeExpired;
+    private static bool expeditionResolved;
+    private static int[] resourcesCollected;
 
     [Header("Inventario (esquina)")]
     public Text[] textos;
@@ -43,59 +43,75 @@ public class LevelManager : MonoBehaviour
     [SerializeField] private Transform notificationContainer;
 
     [Header("UI")]
-    [SerializeField]
-    private GameObject panelPausa;
+    [SerializeField] private GameObject panelPausa;
 
     [SerializeField]
     [FormerlySerializedAs("espadaText")]
     private Text armaText;
 
-    [SerializeField]
-    private Text armaduraText;
-
-    [SerializeField]
-    private GameObject panelLoading;
-
-    [SerializeField]
-    private Animator loading;
+    [SerializeField] private Text armaduraText;
+    [SerializeField] private GameObject panelLoading;
+    [SerializeField] private Animator loading;
 
     [Header("Crafteos")]
     public List<Receta> todosObjetos;
 
-    [Header("Niveles (última mejora crafteada)")]
+    [Header("Niveles")]
     public Receta armaActual;
     public Receta armaduraActual;
 
     [SerializeField] private AudioClip musica;
 
-    void Start()
+    private bool IsShipScene
     {
-        elapsedTime = 0f;
-        dayEnded = false;
+        get { return SceneManager.GetActiveScene().name == shipSceneName; }
+    }
+
+    private void Start()
+    {
+        // Inicialitzar l'expedició només una vegada.
+        if (!sessionInitialized)
+        {
+            elapsedTime = 0f;
+            timeExpired = false;
+            expeditionResolved = false;
+
+            if (gameData != null && gameData.recursos != null)
+                resourcesCollected = new int[gameData.recursos.Length];
+
+            sessionInitialized = true;
+
+            Debug.Log("Nova expedició iniciada.");
+        }
 
         if (endDayPanel != null)
             endDayPanel.SetActive(false);
 
+        if (timeExpiredText != null)
+            timeExpiredText.gameObject.SetActive(timeExpired);
+
         if (continueButton != null)
+        {
+            continueButton.onClick.RemoveListener(ContinueToShip);
             continueButton.onClick.AddListener(ContinueToShip);
+        }
 
         UpdateClock();
-
-        Debug.Log("Dia iniciat. Hora: 08:00");
-
-        //AudioManager.Instance.PlayMusic(musica);
         UpdateUI();
         ActualizarStats();
     }
 
-    void Update()
+    private void Update()
     {
         if (Input.GetKeyDown(KeyCode.Escape))
             Pause();
 
-        if (dayEnded)
+        // A la nau no passa el temps.
+        // Tampoc quan s'ha acabat o resolt l'expedició.
+        if (IsShipScene || timeExpired || expeditionResolved)
             return;
 
+        // També s'atura durant diàlegs amb Time.timeScale = 0.
         elapsedTime += Time.deltaTime;
 
         UpdateClock();
@@ -106,23 +122,27 @@ public class LevelManager : MonoBehaviour
 
     public void Pause()
     {
-        if (panelPausa.activeInHierarchy == false)
+        if (panelPausa == null)
+            return;
+
+        if (!panelPausa.activeInHierarchy)
         {
             ActualizarStats();
-            //AudioManager.Instance.FadeOutMusic(1.5f);
             panelPausa.SetActive(true);
-            Time.timeScale = 0;
+            Time.timeScale = 0f;
         }
         else
         {
-            //AudioManager.Instance.SetMusicVolume(0.4f);
             panelPausa.SetActive(false);
-            Time.timeScale = 1;
+            Time.timeScale = 1f;
         }
     }
 
     public void PlayButton()
     {
+        if (panelLoading == null || loading == null)
+            return;
+
         panelLoading.SetActive(true);
         loading.SetBool("Load", true);
         StartCoroutine(Loading());
@@ -130,17 +150,15 @@ public class LevelManager : MonoBehaviour
 
     private IEnumerator Loading()
     {
-        yield return new WaitForSeconds(3f);
+        yield return new WaitForSecondsRealtime(3f);
         SceneManager.LoadScene(1);
-        yield return new WaitForSeconds(1f);
-        panelLoading.SetActive(false);
     }
 
     public void MainMenuButton()
     {
-        //AudioManager.instance.StopMusic();
+        ResetExpedition();
+        Time.timeScale = 1f;
         SceneManager.LoadScene(0);
-        Time.timeScale = 1;
     }
 
     public void Exit()
@@ -150,16 +168,15 @@ public class LevelManager : MonoBehaviour
 
     public void Reiniciar()
     {
+        ResetExpedition();
+        Time.timeScale = 1f;
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 
     public void ActualizarStats()
     {
         if (armaText == null || armaduraText == null)
-        {
-            Debug.LogWarning("LevelManager: falten armaText o armaduraText en l'inspector");
             return;
-        }
 
         armaText.text = TextoNivel(armaActual);
         armaduraText.text = TextoNivel(armaduraActual);
@@ -176,10 +193,13 @@ public class LevelManager : MonoBehaviour
         return actual.LVL;
     }
 
-    // Suma recursos i mostra la notificació
+    // Recollir recursos.
     public void AddItem(TipoRecurso tipo, int amount)
     {
         Debug.Log("LEVEL MANAGER: AddItem executat! Recurs: " + tipo);
+
+        if (gameData == null || gameData.recursos == null)
+            return;
 
         bool found = false;
 
@@ -190,8 +210,13 @@ public class LevelManager : MonoBehaviour
                 gameData.recursos[i].cantidad =
                     Mathf.Max(0, gameData.recursos[i].cantidad + amount);
 
+                if (amount > 0 && resourcesCollected != null &&
+                    i < resourcesCollected.Length)
+                {
+                    resourcesCollected[i] += amount;
+                }
+
                 found = true;
-                Debug.Log("LEVEL MANAGER: Recurs afegit correctament.");
                 break;
             }
         }
@@ -203,39 +228,26 @@ public class LevelManager : MonoBehaviour
         }
 
         UpdateUI();
-
-        Debug.Log("LEVEL MANAGER: Cridant ShowPickupNotification...");
         ShowPickupNotification(tipo, amount);
     }
 
-    // Crea la notificació amb la icona i el nom del recurs
     private void ShowPickupNotification(TipoRecurso tipo, int amount)
     {
-        Debug.Log("NOTIFICACIÓ: Entrant al mètode");
-
-        if (notificationPrefab == null)
+        if (notificationPrefab == null || notificationContainer == null)
         {
-            Debug.LogError("NOTIFICACIÓ: Prefab NULL!");
+            Debug.LogWarning("Falten les referències de notificacions.");
             return;
         }
 
-        if (notificationContainer == null)
-        {
-            Debug.LogError("NOTIFICACIÓ: Container NULL!");
-            return;
-        }
+        GameObject notification =
+            Instantiate(notificationPrefab, notificationContainer);
 
-        Debug.Log("NOTIFICACIÓ: Creant prefab...");
-
-        GameObject notification = Instantiate(notificationPrefab, notificationContainer);
-
-        Debug.Log("NOTIFICACIÓ: Prefab creat: " + notification.name);
-
-        PickupNotificationItem item = notification.GetComponent<PickupNotificationItem>();
+        PickupNotificationItem item =
+            notification.GetComponent<PickupNotificationItem>();
 
         if (item == null)
         {
-            Debug.LogError("NOTIFICACIÓ: El prefab no té PickupNotificationItem al mateix objecte arrel!");
+            Debug.LogError("El prefab no té PickupNotificationItem!");
             return;
         }
 
@@ -243,48 +255,35 @@ public class LevelManager : MonoBehaviour
         {
             if (recurso.tipo == tipo)
             {
-                item.Setup(recurso.imageObj, "x" + amount + " " + GetResourceName(tipo));
-                Debug.Log("NOTIFICACIÓ: Setup executat correctament");
+                item.Setup(
+                    recurso.imageObj,
+                    "x" + amount + " " + GetResourceName(tipo)
+                );
                 return;
             }
         }
-
-        Debug.LogError("NOTIFICACIÓ: No s'ha trobat el recurs a GameData");
     }
 
-    // Nom visual dels recursos
     private string GetResourceName(TipoRecurso tipo)
     {
         switch (tipo)
         {
-            case TipoRecurso.PlantaRoja:
-                return "Planta roja";
-
-            case TipoRecurso.FragmentoMetal:
-                return "Fragment de metall";
-
-            case TipoRecurso.Piedra:
-                return "Pedra";
-
-            case TipoRecurso.PlantaAzul:
-                return "Planta blava";
-
-            case TipoRecurso.Fluorita:
-                return "Fluorita";
-
-            case TipoRecurso.Mineral:
-                return "Mineral";
-
-            case TipoRecurso.Comida:
-                return "Carn";
-
-            default:
-                return tipo.ToString();
+            case TipoRecurso.PlantaRoja: return "Planta roja";
+            case TipoRecurso.FragmentoMetal: return "Fragment de metall";
+            case TipoRecurso.Piedra: return "Pedra";
+            case TipoRecurso.PlantaAzul: return "Planta blava";
+            case TipoRecurso.Fluorita: return "Fluorita";
+            case TipoRecurso.Mineral: return "Mineral";
+            case TipoRecurso.Comida: return "Carn";
+            default: return tipo.ToString();
         }
     }
 
     public int GetCantidad(TipoRecurso tipo)
     {
+        if (gameData == null || gameData.recursos == null)
+            return 0;
+
         for (int i = 0; i < gameData.recursos.Length; i++)
         {
             if (gameData.recursos[i].tipo == tipo)
@@ -301,10 +300,17 @@ public class LevelManager : MonoBehaviour
 
     public void UpdateUI()
     {
+        if (gameData == null || gameData.recursos == null ||
+            textos == null || imageInventory == null)
+            return;
+
         for (int i = 0; i < gameData.recursos.Length; i++)
         {
             if (i >= imageInventory.Length || i >= textos.Length)
                 break;
+
+            if (imageInventory[i] == null || textos[i] == null)
+                continue;
 
             if (gameData.recursos[i].cantidad <= 0)
             {
@@ -318,58 +324,138 @@ public class LevelManager : MonoBehaviour
                     gameData.recursos[i].imageObj;
 
                 textos[i].gameObject.SetActive(true);
-                textos[i].text =
-                    "x" + gameData.recursos[i].cantidad.ToString();
+                textos[i].text = "x" + gameData.recursos[i].cantidad;
             }
         }
     }
 
-    // Actualitza el rellotge digital
+    // Rellotge.
     private void UpdateClock()
     {
-        float progress = Mathf.Clamp01(elapsedTime / dayDuration);
-        float totalGameMinutes = (endHour - startHour) * 60f * progress;
+        if (clockText == null)
+            return;
 
-        int currentHour = startHour + Mathf.FloorToInt(totalGameMinutes / 60f);
-        int currentMinute = Mathf.FloorToInt(totalGameMinutes % 60f);
-
-        if (clockText != null)
-        {
-            clockText.text =
-                currentHour.ToString("00") + ":" +
-                currentMinute.ToString("00");
-        }
+        clockText.text = GetTimeString();
     }
 
-    // Finalitza el dia
+    // Quan s'acaba el temps, finalitza l'expedició.
     private void EndDay()
     {
-        dayEnded = true;
+        if (timeExpired || expeditionResolved)
+            return;
+
+        timeExpired = true;
         elapsedTime = dayDuration;
 
         UpdateClock();
 
-        endDayPanel.SetActive(true);
+        Debug.Log("S'ha acabat el temps! Expedicio finalitzada.");
+
+        HandleExpeditionFailure();
+    }
+
+    // Escapada correcta.
+    public void HandleSuccessfulEscape()
+    {
+        if (expeditionResolved)
+            return;
+
+        expeditionResolved = true;
+        ShowExpeditionSummary(true);
+    }
+
+    // Mort del jugador o temps esgotat.
+    public void HandleExpeditionFailure()
+    {
+        if (expeditionResolved)
+            return;
+
+        expeditionResolved = true;
+        ShowExpeditionSummary(false);
+    }
+
+    // Resum: recollit - perdut = conservat.
+    private void ShowExpeditionSummary(bool escaped)
+    {
+        if (gameData == null || gameData.recursos == null)
+            return;
+
+        StringBuilder summary = new StringBuilder();
+
+        summary.AppendLine(
+            escaped ? "EXPEDICIÓ COMPLETADA" : "EXPEDICIÓ FALLIDA"
+        );
+
+        summary.AppendLine();
+
+        bool hasResources = false;
+
+        for (int i = 0; i < gameData.recursos.Length; i++)
+        {
+            if (resourcesCollected == null ||
+                i >= resourcesCollected.Length)
+                break;
+
+            int collected = resourcesCollected[i];
+
+            if (collected <= 0)
+                continue;
+
+            hasResources = true;
+
+            // Es perd la meitat, arrodonint cap amunt.
+            int lost = escaped ? 0 : Mathf.CeilToInt(collected / 2f);
+            int retained = collected - lost;
+
+            if (lost > 0)
+            {
+                gameData.recursos[i].cantidad =
+                    Mathf.Max(0, gameData.recursos[i].cantidad - lost);
+            }
+
+            string resourceLine =
+                GetResourceName(gameData.recursos[i].tipo) + ": " +
+                collected + " - " +
+                "<color=#FF5555>" + lost + "</color> = " +
+                "<color=#55DD77>" + retained + "</color>";
+
+            summary.AppendLine(resourceLine);
+        }
+
+        if (!hasResources)
+            summary.AppendLine("Cap recurs recollit.");
+
+        if (expeditionSummaryText != null)
+        {
+            expeditionSummaryText.richText = true;
+            expeditionSummaryText.text = summary.ToString();
+        }
+
+        UpdateUI();
+
+        if (timeExpiredText != null)
+            timeExpiredText.gameObject.SetActive(false);
+
+        if (endDayPanel != null)
+            endDayPanel.SetActive(true);
 
         Time.timeScale = 0f;
 
-        Debug.Log("Dia finalitzat! Hora: 23:00");
-        Debug.Log("Esperant que el jugador continuï cap a Nave.");
+        Debug.Log(summary.ToString());
     }
 
-    // Carrega la nau quan premem el botó
+    // CONTINUAR sempre torna a la nau amb fade.
     public void ContinueToShip()
     {
-        Debug.Log("Carregant escena Nave...");
-        Time.timeScale = 1f;
-        SceneManager.LoadScene("Nave");
-    }
+        Debug.Log("Tornant a la nau...");
 
+        Time.timeScale = 1f;
+        SceneFader.LoadScene(shipSceneName);
+    }
 
     public string GetTimeString()
     {
         float progress = Mathf.Clamp01(elapsedTime / dayDuration);
-
         float totalMinutes = (endHour - startHour) * 60f * progress;
 
         int currentHour = startHour + Mathf.FloorToInt(totalMinutes / 60f);
@@ -384,4 +470,12 @@ public class LevelManager : MonoBehaviour
         return Mathf.Clamp01(elapsedTime / dayDuration);
     }
 
+    public static void ResetExpedition()
+    {
+        elapsedTime = 0f;
+        timeExpired = false;
+        expeditionResolved = false;
+        resourcesCollected = null;
+        sessionInitialized = false;
+    }
 }
