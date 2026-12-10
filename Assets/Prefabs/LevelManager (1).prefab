@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4230964962682698647
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3993920843527559544}
+  - component: {fileID: 3641769362145670133}
+  m_Layer: 0
+  m_Name: LevelManager (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3993920843527559544
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4230964962682698647}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3.69787, y: 1.55807, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3641769362145670133
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4230964962682698647}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4534978ca51886342a8846c8c7febabc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LevelManager
+  gameData:
+    inventarioUsuario: []
+    recursos:
+    - tipo: 6
+      cantidad: 0
+      imageObj: {fileID: 21300000, guid: 6f5ff47363fdd084ab717b05820c5032, type: 3}
+    - tipo: 0
+      cantidad: 0
+      imageObj: {fileID: -5719676257119185490, guid: 2675385262d1d4448bc41760f29589de, type: 3}
+    - tipo: 1
+      cantidad: 0
+      imageObj: {fileID: 7349539032573704472, guid: c157cbc16edb28548b9346a5fa5edad2, type: 3}
+    - tipo: 2
+      cantidad: 0
+      imageObj: {fileID: 8399011212269539787, guid: f4a35bd979fb83d4b991bdb51f3a44c3, type: 3}
+    - tipo: 3
+      cantidad: 0
+      imageObj: {fileID: 132767616574251543, guid: d3c9dd75cacb2ba4380ee817756bbd6a, type: 3}
+    - tipo: 4
+      cantidad: 0
+      imageObj: {fileID: 7327669571901305930, guid: a618de6ce84ee4b4fa8e81adc1d55c56, type: 3}
+    - tipo: 5
+      cantidad: 0
+      imageObj: {fileID: -4906049897235517617, guid: a30f6ceafaceb4047a9b4cd1948a9887, type: 3}
+  dayDuration: 10000
+  startHour: 8
+  endHour: 23
+  clockText: {fileID: 0}
+  endDayPanel: {fileID: 0}
+  continueButton: {fileID: 0}
+  expeditionSummaryText: {fileID: 0}
+  timeExpiredText: {fileID: 0}
+  shipSceneName: Nave
+  textos: []
+  imageInventory: []
+  notificationPrefab: {fileID: 4351851025435223459, guid: 2b066d3da307c254ab4603f484d342a3, type: 3}
+  notificationContainer: {fileID: 0}
+  panelPausa: {fileID: 0}
+  armaText: {fileID: 0}
+  armaduraText: {fileID: 0}
+  panelLoading: {fileID: 0}
+  loading: {fileID: 0}
+  todosObjetos: []
+  armaActual: {fileID: 0}
+  armaduraActual: {fileID: 0}
+  musica: {fileID: 0}

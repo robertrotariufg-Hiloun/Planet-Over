@@ -11,6 +11,7 @@ public class WeaponController : MonoBehaviour
     private PlayerController player;
 
     private HashSet<ReptilianEnemy> enemiesHit = new HashSet<ReptilianEnemy>();
+    private HashSet<MineralController> mineralsHit = new HashSet<MineralController>();
 
     private void Start()
     {
@@ -18,17 +19,13 @@ public class WeaponController : MonoBehaviour
         levelManager = FindObjectOfType<LevelManager>();
         player = GetComponentInParent<PlayerController>();
 
-        if (player == null)
-            Debug.LogError("WeaponController: No s'ha trobat PlayerController!");
-
-        if (animator == null)
-            Debug.LogError("WeaponController: No s'ha trobat Animator!");
     }
 
     public void Attack()
     {
         // Permet tornar a fer mal en un nou atac
         enemiesHit.Clear();
+        mineralsHit.Clear();
 
         if (animator != null)
             animator.SetTrigger("Attack");
@@ -37,11 +34,13 @@ public class WeaponController : MonoBehaviour
     private void OnTriggerEnter2D(Collider2D collision)
     {
         DetectEnemy(collision);
+        DetectMineral(collision);
     }
 
     private void OnTriggerStay2D(Collider2D collision)
     {
         DetectEnemy(collision);
+        DetectMineral(collision);
     }
 
     private void DetectEnemy(Collider2D collision)
@@ -70,5 +69,27 @@ public class WeaponController : MonoBehaviour
             (reptilian.transform.position - transform.position).normalized;
 
         reptilian.KnockBack(knockBackForce, knockbackDirection);
+    }
+
+    private void DetectMineral(Collider2D collision)
+    {
+        if (player == null)
+            return;
+
+        MineralController mineral =
+            collision.GetComponentInParent<MineralController>();
+
+        if (mineral == null)
+            return;
+
+        // Evita fer mal més d'una vegada durant el mateix atac
+        if (mineralsHit.Contains(mineral))
+            return;
+
+        mineralsHit.Add(mineral);
+
+        Debug.Log("PLAYER: Picant mineral! Dany: " + player.damage);
+
+        mineral.TakeDamage(player.damage);
     }
 }
