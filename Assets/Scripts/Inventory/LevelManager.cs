@@ -24,6 +24,16 @@ public class LevelManager : MonoBehaviour
     [SerializeField] private TMP_Text expeditionSummaryText;
     [SerializeField] private TMP_Text timeExpiredText;
 
+    [Header("Fade")]
+    [SerializeField] 
+    private Image fadeImage;                        
+    [SerializeField] 
+    private float redFadeDuration = 1f;               
+    [SerializeField] 
+    private float blackFadeDuration = 1f;           
+    [SerializeField] 
+    private Color deathColor = new Color(0.6f, 0f, 0f, 1f); 
+
     [Header("Escenes")]
     [SerializeField] private string shipSceneName = "Nave";
 
@@ -70,6 +80,11 @@ public class LevelManager : MonoBehaviour
 
     private void Start()
     {
+        if (fadeImage != null)
+        {
+            fadeImage.color = Color.clear;
+        }
+
         // Inicialitzar l'expedició només una vegada.
         if (!sessionInitialized)
         {
@@ -358,21 +373,71 @@ public class LevelManager : MonoBehaviour
     // Escapada correcta.
     public void HandleSuccessfulEscape()
     {
+        Debug.Log("FADE: HandleSuccessfulEscape");
         if (expeditionResolved)
             return;
 
         expeditionResolved = true;
-        ShowExpeditionSummary(true);
+        StartCoroutine(FadeToSummary(false, true));  
     }
 
     // Mort del jugador o temps esgotat.
     public void HandleExpeditionFailure()
     {
+        Debug.Log("FADE: HandleExpeditionFailure");
         if (expeditionResolved)
+        {
             return;
+        }   
 
         expeditionResolved = true;
-        ShowExpeditionSummary(false);
+        StartCoroutine(FadeToSummary(false, false));
+    }
+
+    public void HandlePlayerDeath()
+    {
+        Debug.Log("FADE: HandlePlayerDeath");
+        if (expeditionResolved)
+        {
+            return;
+        }
+
+        expeditionResolved = true;
+        StartCoroutine(FadeToSummary(true, false));
+    }
+
+    private IEnumerator FadeToSummary(bool playerDied, bool escaped)
+    {
+        if (fadeImage != null)
+        {
+            if (playerDied)
+            {
+                Color redTransparent = new Color(deathColor.r, deathColor.g, deathColor.b, 0f);
+                yield return Fade(redTransparent, deathColor, redFadeDuration);
+
+                yield return Fade(deathColor, Color.black, blackFadeDuration);
+            }
+            else
+            {
+                yield return Fade(Color.clear, Color.black, blackFadeDuration);
+            }
+        }
+
+        ShowExpeditionSummary(escaped);
+    }
+
+    private IEnumerator Fade(Color from, Color to, float duration)
+    {
+        float time = 0f;
+
+        while (time < duration)
+        {
+            time += Time.unscaledDeltaTime;
+            fadeImage.color = Color.Lerp(from, to, time / duration);
+            yield return null;   
+        }
+
+        fadeImage.color = to;
     }
 
     // Resum: recollit - perdut = conservat.

@@ -40,6 +40,7 @@ public class InventarioUI : MonoBehaviour
 
     private SlotCrafteo seleccionado;
     private CraftingManager craftingManager;
+    private bool enZonaCrafteo;
 
     void Start()
     {
@@ -61,20 +62,50 @@ public class InventarioUI : MonoBehaviour
 
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.F))
+        if (enZonaCrafteo == true && Input.GetKeyDown(KeyCode.E))
         {
-            if (animator.GetBool("Closed") == false && fondoNegro.GetBool("Closed") == false)
+            if (EstaAbierto() == true)
             {
-                animator.SetBool("Closed", true);
-                fondoNegro.SetBool("Closed", true);
-                StartCoroutine(TiempoClose());
+                Cerrar();
             }
             else
             {
-                StopAllCoroutines();
-                animator.SetBool("Closed", false);
-                fondoNegro.SetBool("Closed", false);
+                Abrir();
             }
+        }
+    }
+
+    private bool EstaAbierto()
+    {
+        return animator.GetBool("Closed") == false;
+    }
+
+    private void Abrir()
+    {
+        StopAllCoroutines();
+        animator.SetBool("Closed", false);
+        fondoNegro.SetBool("Closed", false);
+    }
+
+    private void Cerrar()
+    {
+        animator.SetBool("Closed", true);
+        fondoNegro.SetBool("Closed", true);
+        StartCoroutine(TiempoClose());
+    }
+
+    public void EntrarZonaCrafteo()
+    {
+        enZonaCrafteo = true;
+    }
+
+    public void SalirZonaCrafteo()
+    {
+        enZonaCrafteo = false;
+
+        if (EstaAbierto() == true)
+        {
+            Cerrar();
         }
     }
 
@@ -83,6 +114,7 @@ public class InventarioUI : MonoBehaviour
         yield return new WaitForSeconds(2f);
         panelCrafteo.SetActive(false);
     }
+
     public void MostrarInfo(SlotCrafteo slot)
     {
         Receta receta = slot.recetaActual;

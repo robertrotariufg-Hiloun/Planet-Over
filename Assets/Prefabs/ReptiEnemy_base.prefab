@@ -374,14 +374,15 @@ MonoBehaviour:
   lookAngle: 60
   searchIcon: {fileID: 3027643545994871785}
   dropMeat: {fileID: 3435128382672993805, guid: 524fa50fc3fb1cc44bf25761cce5bb63, type: 3}
-  dropChance: 67.3
+  dropChance: 88.2
   dropResource: 6
   meleeAttack: {fileID: 2924091218284777160}
   rangedAttack: {fileID: 0}
   visual: {fileID: 5890627391216754902}
   animator: {fileID: 8526648743799786583}
-  maxHealth: 1
+  maxHealth: 1000
   flashDuration: 0.1
+  knockbackDuration: 0.15
   deathFadeDuration: 1
 --- !u!114 &2924091218284777160
 MonoBehaviour:
@@ -450,9 +451,9 @@ GameObject:
   - component: {fileID: 5890627391216754902}
   - component: {fileID: 6468265004636583036}
   - component: {fileID: 8526648743799786583}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Repti_base
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -522,7 +523,7 @@ SpriteRenderer:
   m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4385305443569548311, guid: a45cb7942830d794f85fce86822b10c0, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.6301887, g: 0.6301887, b: 0.6301887, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0

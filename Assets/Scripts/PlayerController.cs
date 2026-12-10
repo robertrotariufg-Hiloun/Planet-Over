@@ -51,6 +51,7 @@ public class PlayerController : MonoBehaviour
     private WeaponController weapon;
     private LevelManager levelManager;
     public bool knockback;
+    private InventarioUI inventario;
 
     private void Start()
     {
@@ -59,6 +60,7 @@ public class PlayerController : MonoBehaviour
         animator = GetComponentInChildren<Animator>();
         levelManager = FindObjectOfType<LevelManager>();
         weapon = GetComponentInChildren<WeaponController>();
+        inventario = FindObjectOfType<InventarioUI>();
 
         UpdateLife();
     }
@@ -146,9 +148,7 @@ public class PlayerController : MonoBehaviour
     {
         isDead = true;
         rb.linearVelocity = Vector2.zero;
-
         //AudioManager.Instance.PlaySFX(deathSFX);
-
         animator.SetTrigger("Death");
 
         if (levelManager != null)
@@ -163,6 +163,7 @@ public class PlayerController : MonoBehaviour
         }
 
         enabled = false;
+        levelManager.HandlePlayerDeath();
     }
 
     public void UpdateLife()
@@ -172,5 +173,21 @@ public class PlayerController : MonoBehaviour
 
         if (healthBar != null)
             healthBar.UpdateBar(currentLife, maxLife);
+    }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Crafteo") && inventario != null)
+        {
+            inventario.EntrarZonaCrafteo();
+        }
+    }
+
+    private void OnTriggerExit2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Crafteo") && inventario != null)
+        {
+            inventario.SalirZonaCrafteo();
+        }
     }
 }
