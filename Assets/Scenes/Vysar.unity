@@ -54274,22 +54274,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7394036234487472505, guid: b9bd6d2b14d3a5a4da57d4132c89dadc, type: 3}
-      propertyPath: m_Controller
-      value: 
-      objectReference: {fileID: 9100000, guid: 50c80966244337f408f898afd6be6767, type: 2}
-    - target: {fileID: 8587606884932875887, guid: b9bd6d2b14d3a5a4da57d4132c89dadc, type: 3}
-      propertyPath: m_Name
-      value: Pico
-      objectReference: {fileID: 0}
-    - target: {fileID: 8602922850049000525, guid: b9bd6d2b14d3a5a4da57d4132c89dadc, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4326710733521462145, guid: 6eed91677ed735b46b76117e55863dfe, type: 3}
-    - target: {fileID: 8602922850049000525, guid: b9bd6d2b14d3a5a4da57d4132c89dadc, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

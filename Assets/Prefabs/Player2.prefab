@@ -232,6 +232,7 @@ MonoBehaviour:
   isDead: 0
   baseDamage: 20
   damage: 20
+  damage_2: 1
   healthBar: {fileID: 0}
   knockback: 0
 --- !u!1 &8587606884932875887
