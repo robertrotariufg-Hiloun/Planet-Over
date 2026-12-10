@@ -451,6 +451,7 @@ public class LevelManager : MonoBehaviour
 
         Time.timeScale = 1f;
         SceneFader.LoadScene(shipSceneName);
+        sessionInitialized = false;
     }
 
     public string GetTimeString()
