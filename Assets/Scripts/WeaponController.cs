@@ -90,6 +90,6 @@ public class WeaponController : MonoBehaviour
 
         Debug.Log("PLAYER: Picant mineral! Dany: " + player.damage);
 
-        mineral.TakeDamage(player.damage);
+        mineral.TakeDamage(player.damage_2);
     }
 }
