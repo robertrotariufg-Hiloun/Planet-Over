@@ -14,7 +14,7 @@ public class ClockUI : MonoBehaviour
     [SerializeField] private float endAngle = -90f;
 
     [Header("Dia")]
-    [SerializeField] private int currentDay = 1;
+    [SerializeField] public int currentDay = 1;
 
     private void Start()
     {

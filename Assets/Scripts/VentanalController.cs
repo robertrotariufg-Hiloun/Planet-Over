@@ -27,6 +27,8 @@ public class VentanalController : MonoBehaviour
         if (!playerInside || interactionUsed)
             return;
 
+        if (levelManager.expeditionDone) return;
+
         if (Input.GetKeyDown(interactKey))
         {
             if (isEscapePoint)
@@ -57,6 +59,9 @@ public class VentanalController : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
+        if (levelManager.expeditionDone)
+            return;
+
         if (collision.CompareTag("Player"))
         {
             playerInside = true;
