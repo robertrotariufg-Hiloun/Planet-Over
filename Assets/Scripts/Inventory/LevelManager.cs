@@ -59,6 +59,7 @@ public class LevelManager : MonoBehaviour
     [Header("Niveles")]
     public Receta armaActual;
     public Receta armaduraActual;
+    [SerializeField] public bool expeditionDone;
 
     [SerializeField] private AudioClip musica;
 
@@ -451,6 +452,7 @@ public class LevelManager : MonoBehaviour
 
         Time.timeScale = 1f;
         SceneFader.LoadScene(shipSceneName);
+        sessionInitialized = false;
     }
 
     public string GetTimeString()
@@ -478,4 +480,7 @@ public class LevelManager : MonoBehaviour
         resourcesCollected = null;
         sessionInitialized = false;
     }
+
+
+
 }

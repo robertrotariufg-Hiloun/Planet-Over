@@ -116,7 +116,7 @@ public class TiendaMercader : MonoBehaviour
         if (string.IsNullOrEmpty(escenaNave))
             Debug.LogWarning("Falta el nombre de la escena de la nave.", this);
         else
-            SceneManager.LoadScene(escenaNave);
+            SceneFader.LoadScene(escenaNave);
     }
 
     private IEnumerator EsperarFinTexto()
