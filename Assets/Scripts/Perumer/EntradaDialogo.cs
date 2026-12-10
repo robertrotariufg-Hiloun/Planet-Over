@@ -3,9 +3,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 #endif
 
-/// <summary>
-/// Lee teclado y ratón funcione el proyecto con el Input System nuevo o con el antiguo.
-/// </summary>
+
 public static class EntradaDialogo
 {
     /// <summary>Enter, Z o Espacio.</summary>
