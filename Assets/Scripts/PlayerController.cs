@@ -18,6 +18,7 @@ public class PlayerController : MonoBehaviour
     [Header("Ataque")]
     public float baseDamage;
     public float damage;
+    public float damage_2 = 1f;
 
     /*[Header("Disparo")]               
     public GameObject bulletPrefab;
