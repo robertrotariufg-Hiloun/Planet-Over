@@ -152,4 +152,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ResourceDrop
   resourceType: 5
-  pickupDelay: 1
+  pickupDelay: 0
