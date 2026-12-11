@@ -3,6 +3,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using System.Collections;
 using Mono.Cecil;
+using System;
 
 public class PlayerController : MonoBehaviour
 {
@@ -20,24 +21,36 @@ public class PlayerController : MonoBehaviour
     public float damage;
     public float damage_2 = 1f;
 
-    /*[Header("Disparo")]               
-    public GameObject bulletPrefab;
-    public Transform firePoint;   
-    public float fireRate = 0.3f;  
-    private float fireTime;*/
+    [Header("Hambre")]
+    public float maxHunger = 100f;
+    public float currentHunger = 100f;
+    [SerializeField] private float hungerPS = 0.5f; // Poer Segundo
+    [SerializeField] private float hungerPA = 2f;// Por ataque
+    [SerializeField] private float hungerRestore = 30f;
+    [SerializeField] private float hungerDamage = 5f;
+    [SerializeField] private float hungerDamageCD = 2f;
+    [SerializeField] private HungerBar hungerBar;
+    private float starvationtimer;
 
-    /*[Header("Stats")]
-    [SerializeField] 
-    private float espadaNivel;
-    private float armaduraNivel;*/
 
-    /*[Header("Audio")]
-    [SerializeField] 
-    private AudioClip attackSound;
-    [SerializeField] 
-    private AudioClip deathSound;*/
+        /*[Header("Disparo")]               
+        public GameObject bulletPrefab;
+        public Transform firePoint;   
+        public float fireRate = 0.3f;  
+        private float fireTime;*/
 
-    [Header("UI Stats")]
+        /*[Header("Stats")]
+        [SerializeField] 
+        private float espadaNivel;
+        private float armaduraNivel;*/
+
+        /*[Header("Audio")]
+        [SerializeField] 
+        private AudioClip attackSound;
+        [SerializeField] 
+        private AudioClip deathSound;*/
+
+        [Header("UI Stats")]
     [SerializeField] private HealthBar healthBar;
 
     /*
@@ -60,9 +73,11 @@ public class PlayerController : MonoBehaviour
         animator = GetComponentInChildren<Animator>();
         levelManager = FindObjectOfType<LevelManager>();
         weapon = GetComponentInChildren<WeaponController>();
-        inventario = FindObjectOfType<InventarioUI>();
 
         UpdateLife();
+        hungerBar.UpdateBar(currentHunger, maxHunger);
+        inventario = FindObjectOfType<InventarioUI>();
+
     }
 
     private void Update()
@@ -92,6 +107,12 @@ public class PlayerController : MonoBehaviour
             transform.eulerAngles = Vector3.zero;
 
         Attack();
+
+        if (Input.GetKeyDown(KeyCode.Q)) UsePotion();
+
+        if (Input.GetKeyDown(KeyCode.F)) Eat();
+
+        ActualizarHunger();
     }
 
     private void FixedUpdate()
@@ -113,6 +134,38 @@ public class PlayerController : MonoBehaviour
             //AudioManager.Instance.PlaySFX(attackSound);
             weapon.Attack();
         }
+    }
+
+    private void ActualizarHunger()
+    {
+        GastarHunger(hungerPS * Time.deltaTime);
+        if(currentHunger > 0)
+        {
+            starvationtimer = 0f;
+            return;
+        }
+        starvationtimer += Time.deltaTime;
+
+        if(starvationtimer >= hungerDamageCD)
+        {
+            starvationtimer = 0f;
+            TakeDamage(hungerDamage);
+        }
+
+        
+    }
+    private void GastarHunger(float _value)
+    {
+        currentHunger = Mathf.Max(0f, currentHunger - _value);
+        hungerBar.UpdateBar(currentHunger, maxHunger);
+    }
+    private void Eat()
+    {
+
+    }
+    private void UsePotion()
+    {
+
     }
 
     public void KnockBack(float _knockbackForce, Vector2 _direct)
