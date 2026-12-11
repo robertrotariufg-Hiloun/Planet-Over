@@ -2179,6 +2179,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1621138954708557025}
+  - component: {fileID: 2134697165721926937}
   m_Layer: 0
   m_Name: Player_Hunger_BG
   m_TagString: Untagged
@@ -2202,6 +2203,24 @@ Transform:
   - {fileID: 6539720696574494027}
   m_Father: {fileID: 250056918539763642}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2134697165721926937
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8301756717465606319}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91b05034e2415d0429a76a670b44f396, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HungerBar
+  fill: {fileID: 6733911422454343915}
+  bar: {fileID: 6539720696574494027}
+  hungerText: {fileID: 1843815464435231190}
+  normal: {r: 0.95, g: 0.62, b: 0.25, a: 1}
+  low: {r: 0.88, g: 0.3, b: 0.3, a: 1}
+  lowThreshold: 0.25
 --- !u!1 &8338845317278916377
 GameObject:
   m_ObjectHideFlags: 0

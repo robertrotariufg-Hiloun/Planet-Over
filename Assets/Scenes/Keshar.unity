@@ -65799,12 +65799,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelManager
   gameData:
-    inventarioUsuario: []
+    inventarioUsuario:
+    - {fileID: 11400000, guid: 11e6671d1673d9342b26ab59c8159683, type: 2}
     recursos:
     - tipo: 6
-      cantidad: 0
+      cantidad: 20
       imageObj: {fileID: 21300000, guid: 6f5ff47363fdd084ab717b05820c5032, type: 3}
-  dayDuration: 10
+    - tipo: 7
+      cantidad: 20
+      imageObj: {fileID: 21300000, guid: 6f5ff47363fdd084ab717b05820c5032, type: 3}
+  dayDuration: 120
   startHour: 8
   endHour: 23
   clockText: {fileID: 892581220}
@@ -76769,6 +76773,17 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1865813226 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2134697165721926937, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+  m_PrefabInstance: {fileID: 2029075557}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91b05034e2415d0429a76a670b44f396, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HungerBar
 --- !u!1 &1887094436
 GameObject:
   m_ObjectHideFlags: 0
@@ -77666,6 +77681,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3219295957039604380, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: m_RaycastTarget
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4481819304948175542, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_AnchoredPosition.x
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5751867782786612873, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
@@ -78941,6 +78960,10 @@ PrefabInstance:
       propertyPath: healthBar
       value: 
       objectReference: {fileID: 1023060759}
+    - target: {fileID: 5124436356220674524, guid: 4d280bf1bad829c4397d1a4b1c699b4a, type: 3}
+      propertyPath: hungerBar
+      value: 
+      objectReference: {fileID: 1865813226}
     - target: {fileID: 5124436356220674524, guid: 4d280bf1bad829c4397d1a4b1c699b4a, type: 3}
       propertyPath: currentLife
       value: 10
