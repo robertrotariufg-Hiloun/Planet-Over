@@ -10,8 +10,8 @@ public class ClockUI : MonoBehaviour
     [SerializeField] private TMP_Text timeText;
 
     [Header("Configuració de l'agulla")]
-    [SerializeField] private float startAngle = 90f;
-    [SerializeField] private float endAngle = -90f;
+    [SerializeField] private float startAngle = 0f;
+    [SerializeField] private float endAngle = -142f;
 
     [Header("Dia")]
     [SerializeField] public int currentDay = 1;

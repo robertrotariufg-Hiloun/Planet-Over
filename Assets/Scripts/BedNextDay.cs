@@ -1,3 +1,4 @@
+
 using UnityEngine;
 
 public class BedNextDay : MonoBehaviour
@@ -9,55 +10,54 @@ public class BedNextDay : MonoBehaviour
 
     private bool playerInside;
     private bool interactionUsed;
-    private LevelManager levelManager;
+
+    private void Start()
+    {
+        if (promptCanvas != null)
+            promptCanvas.SetActive(false);
+    }
 
     private void Update()
     {
-        if (!playerInside || interactionUsed)
+        if (!playerInside || interactionUsed ||
+            !Input.GetKeyDown(interactKey))
             return;
 
-        if (Input.GetKeyDown(interactKey))
+        GameManager manager = GameManager.Instance;
+
+        if (manager == null)
         {
-
-                if (levelManager == null)
-                    levelManager = FindObjectOfType<LevelManager>();
-
-                if (levelManager != null)
-                {
-                    interactionUsed = true;
-
-                    //  Debug.Log("ESCAPADA: Jugador ha arribat a la nau!");
-
-                }
-
-            else
-            {
-                interactionUsed = true;
-                SceneFader.LoadScene(sceneToLoad);
-            }
+            Debug.LogError("BedNextDay: no existeix GameManager.");
+            return;
         }
+
+        interactionUsed = true;
+        manager.SleepNextDay();
+
+        if (!string.IsNullOrEmpty(sceneToLoad))
+            SceneFader.LoadScene(sceneToLoad);
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.CompareTag("Player"))
-        {
-            playerInside = true;
+        if (!collision.CompareTag("Player"))
+            return;
 
-            if (promptCanvas != null)
-                promptCanvas.SetActive(true);
-        }
+        playerInside = true;
+
+        if (promptCanvas != null)
+            promptCanvas.SetActive(true);
     }
 
     private void OnTriggerExit2D(Collider2D other)
     {
-        if (other.CompareTag("Player"))
-        {
-            playerInside = false;
-            interactionUsed = false;
+        if (!other.CompareTag("Player"))
+            return;
 
-            if (promptCanvas != null)
-                promptCanvas.SetActive(false);
-        }
+        playerInside = false;
+        interactionUsed = false;
+
+        if (promptCanvas != null)
+            promptCanvas.SetActive(false);
     }
 }
