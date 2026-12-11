@@ -161,11 +161,20 @@ public class PlayerController : MonoBehaviour
     }
     private void Eat()
     {
-
+        if (currentHunger >= maxHunger) return;
+        if (!levelManager.ConsumeItem(TipoRecurso.Comida, 1)) return;
     }
     private void UsePotion()
     {
+        if (currentLife >= maxLife) return;
 
+        Receta pocion = levelManager.PotionFinder();
+
+        if (pocion == null) return;
+
+        levelManager.ItemRemover(pocion);
+        currentLife = Mathf.Min(currentLife + pocion.lifeBonus, maxLife);
+        UpdateLife();
     }
 
     public void KnockBack(float _knockbackForce, Vector2 _direct)

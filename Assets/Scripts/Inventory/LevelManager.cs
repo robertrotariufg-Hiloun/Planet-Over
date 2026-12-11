@@ -2,6 +2,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using System.Text;
+using System.Xml.Serialization;
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -544,6 +545,30 @@ public class LevelManager : MonoBehaviour
         expeditionResolved = false;
         resourcesCollected = null;
         sessionInitialized = false;
+    }
+
+    public Receta PotionFinder()
+    {
+        return gameData.inventarioUsuario.Find(r => r.tipo == TipoCrafteo.Curacion);
+    }
+
+    public void ItemRemover(Receta _receta)
+    {
+        gameData.inventarioUsuario.Remove(_receta);
+
+    }
+    public bool ConsumeItem(TipoRecurso _type, int _amount)
+    {
+        for (int i = 0; i < gameData.recursos.Length; i++)
+        {
+            if (gameData.recursos[i].tipo != _type) continue;
+            if (gameData.recursos[i].cantidad < _amount) return false;
+
+            gameData.recursos[i].cantidad -= _amount;
+            UpdateUI();
+            return true;
+        }
+        return false;
     }
 
 
