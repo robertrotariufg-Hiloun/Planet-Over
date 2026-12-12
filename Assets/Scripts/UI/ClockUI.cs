@@ -25,6 +25,7 @@ public class ClockUI : MonoBehaviour
             Debug.LogError("ClockUI: No s'ha trobat LevelManager!");
 
         UpdateClockUI();
+
     }
 
     private void Update()
@@ -37,9 +38,10 @@ public class ClockUI : MonoBehaviour
 
     private void UpdateClockUI()
     {
+
         // Actualitza el text del dia
         if (dayText != null)
-            dayText.text = "Dia " + currentDay;
+            dayText.text = "Dia " + levelManager.GetCurrentDay();
 
         // Actualitza l'hora
         if (timeText != null)

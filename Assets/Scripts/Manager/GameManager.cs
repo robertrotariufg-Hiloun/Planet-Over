@@ -7,6 +7,12 @@ public class GameManager : MonoBehaviour
 {
     public static GameManager Instance { get; private set; }
 
+    [Header("TEST")]
+    public bool startsExpedition = true;
+
+    private bool timerConfigured = false;
+
+
     public GameData Data { get; private set; }
     public int CurrentDay { get; private set; } = 1;
     public float ElapsedTime { get; private set; }
@@ -74,15 +80,22 @@ public class GameManager : MonoBehaviour
 
     public void ConfigureExpeditionTimer(float duration)
     {
-        if (duration > 0f)
+        if (!timerConfigured && duration > 0f)
+        {
             DayDuration = duration;
+            timerConfigured = true;
+
+            Debug.Log("Durada del dia configurada: " + DayDuration);
+        }
     }
 
     public float DayDuration { get; private set; } = 300f;
 
     public void BeginExpedition()
     {
-        if (ExpeditionDone || ExpeditionActive)
+        // No permetem una altra expedició si ja n'hi ha una activa,
+        // si ja s'ha completat el dia o si s'ha resolt i falta tornar a la nau.
+        if (ExpeditionDone || ExpeditionActive || resolvedThisExpedition)
             return;
 
         ExpeditionActive = true;
@@ -132,6 +145,8 @@ public class GameManager : MonoBehaviour
         }
 
         Debug.LogWarning("GameManager: no s'ha trobat el recurs " + type);
+
+ 
     }
 
     public int GetResourceAmount(TipoRecurso type)
@@ -165,7 +180,6 @@ public class GameManager : MonoBehaviour
 
         resolvedThisExpedition = true;
         ExpeditionActive = false;
-        ExpeditionDone = true;
 
         if (!escaped && Data != null &&
             Data.recursos != null && resourcesCollected != null)
@@ -184,6 +198,22 @@ public class GameManager : MonoBehaviour
         }
     }
 
+    // Es crida quan el jugador prem CONTINUAR al EndDayPanel.
+    // En aquest moment queda bloquejada una nova expedició fins que dormi.
+    public void ConfirmExpeditionReturned()
+    {
+        if (!resolvedThisExpedition)
+            return;
+
+        ExpeditionDone = true;
+
+        // Posem el temps al final del dia.
+        ElapsedTime = DayDuration;
+
+       
+
+    }
+
     public void SleepNextDay()
     {
         CurrentDay++;
@@ -196,6 +226,8 @@ public class GameManager : MonoBehaviour
             resourcesCollected = new int[Data.recursos.Length];
 
         Debug.Log("Comença el dia " + CurrentDay + ". Hora: 08:00");
+        // DEBUG PLANET OVER - DESPRÉS DE DORMIR
+        DebugInventory("JUGADOR DESPERTAT - NOU DIA");
     }
 
     public string GetTimeString(int startHour, int endHour)
@@ -246,5 +278,41 @@ public class GameManager : MonoBehaviour
 
         if (Data != null && Data.recursos != null)
             resourcesCollected = new int[Data.recursos.Length];
+    }
+
+    public void FinishExpeditionDay()
+    {
+        ElapsedTime = DayDuration;
+        Debug.Log("GM ID: " + GetInstanceID() +
+          " | Temps guardat: " + ElapsedTime +
+          " | Dia: " + CurrentDay);
+    }
+
+    // ======================================================
+    // DEBUG PLANET OVER - MOSTRAR INVENTARI
+    // ES POT ELIMINAR DESPRÉS DE LES PROVES
+    // ======================================================
+
+    public void DebugInventory(string context)
+    {
+       /* Debug.Log("==========================================");
+        Debug.Log("[DEBUG PLANET OVER] " + context);
+        Debug.Log("[DEBUG] GAME MANAGER ID: " + GetInstanceID());
+        Debug.Log("[DEBUG] DIA: " + CurrentDay);
+        Debug.Log("[DEBUG] TEMPS: " + ElapsedTime);
+        Debug.Log("[DEBUG] EXPEDICIÓ ACTIVA: " + ExpeditionActive);
+        Debug.Log("[DEBUG] EXPEDICIÓ COMPLETADA: " + ExpeditionDone);
+
+        if (Data != null && Data.recursos != null)
+        {
+            Debug.Log("[DEBUG] ===== INVENTARI ACTUAL =====");
+
+            foreach (Recursos recurs in Data.recursos)
+            {
+                Debug.Log("[DEBUG] " + recurs.tipo + ": " + recurs.cantidad);
+            }
+        }
+
+        Debug.Log("========== FINAL DEBUG PLANET OVER =========="); */
     }
 }

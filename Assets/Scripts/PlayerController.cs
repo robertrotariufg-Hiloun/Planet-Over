@@ -112,7 +112,16 @@ public class PlayerController : MonoBehaviour
 
         if (Input.GetKeyDown(KeyCode.F)) Eat();
 
-        ActualizarHunger();
+        if (GameManager.Instance != null && GameManager.Instance.ExpeditionActive)
+        {
+            ActualizarHunger();
+        }
+        else
+        {
+            currentHunger = maxHunger;
+            starvationtimer = 0f;
+            hungerBar.UpdateBar(currentHunger, maxHunger);
+        }
     }
 
     private void FixedUpdate()

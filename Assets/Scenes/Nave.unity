@@ -20502,9 +20502,12 @@ MonoBehaviour:
     - tipo: 4
       cantidad: 1
       imageObj: {fileID: 7327669571901305930, guid: a618de6ce84ee4b4fa8e81adc1d55c56, type: 3}
+    - tipo: 6
+      cantidad: 1
+      imageObj: {fileID: 21300000, guid: 6f5ff47363fdd084ab717b05820c5032, type: 3}
   dayDuration: 300
-  startHour: 0
-  endHour: 0
+  startHour: 8
+  endHour: 23
   clockText: {fileID: 0}
   endDayPanel: {fileID: 0}
   continueButton: {fileID: 0}
@@ -20552,7 +20555,6 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 11e6671d1673d9342b26ab59c8159683, type: 2}
   armaActual: {fileID: 11400000, guid: 432fade17d3e86a4db391ffe429db906, type: 2}
   armaduraActual: {fileID: 11400000, guid: eeaed14a571d6024cb24891a50eb54d2, type: 2}
-  expeditionDone: 0
   musica: {fileID: 0}
 --- !u!4 &316856850
 Transform:
@@ -20754,7 +20756,7 @@ PrefabInstance:
     - target: {fileID: 1534806549200355997, guid: 8d1544dae173f4e4993ad3770f31e94a, type: 3}
       propertyPath: hungerBar
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 706568627}
     - target: {fileID: 4367008595134414136, guid: 8d1544dae173f4e4993ad3770f31e94a, type: 3}
       propertyPath: m_Name
       value: Player1
@@ -23346,6 +23348,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8297735676118682454, guid: 8d1544dae173f4e4993ad3770f31e94a, type: 3}
   m_PrefabInstance: {fileID: 386393427}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &706568627 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2134697165721926937, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+  m_PrefabInstance: {fileID: 4663475920057462322}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91b05034e2415d0429a76a670b44f396, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HungerBar
 --- !u!1 &723095396
 GameObject:
   m_ObjectHideFlags: 0
@@ -33587,6 +33600,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 44805cccfd2621d489ad011725a0886e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  startsExpedition: 1
 --- !u!4 &1495135784
 Transform:
   m_ObjectHideFlags: 0
@@ -34186,6 +34200,7 @@ MonoBehaviour:
   sceneToLoad: Planetas
   interactKey: 101
   isEscapePoint: 0
+  disableAfterExpedition: 1
 --- !u!1 &1866406848
 GameObject:
   m_ObjectHideFlags: 0
@@ -34569,7 +34584,6 @@ MonoBehaviour:
   todosObjetos: []
   armaActual: {fileID: 0}
   armaduraActual: {fileID: 0}
-  expeditionDone: 0
   musica: {fileID: 0}
 --- !u!4 &1909260296
 Transform:
@@ -35254,6 +35268,7 @@ MonoBehaviour:
   promptCanvas: {fileID: 913019299}
   sceneToLoad: Nave
   interactKey: 101
+  lifeRecovery: 10
 --- !u!61 &2120609007
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -35614,8 +35629,12 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5751867782786612873, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8708959552697161021, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: levelManager
+      value: 
+      objectReference: {fileID: 316856849}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

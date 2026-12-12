@@ -1256,6 +1256,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetaSeleccion
   escenaDestino: TransKeshar
+  startsExpedition: 1
 --- !u!1 &1161797086
 GameObject:
   m_ObjectHideFlags: 0
@@ -2230,6 +2231,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetaSeleccion
   escenaDestino: Selvara
+  startsExpedition: 1
 --- !u!1 &1927369613
 GameObject:
   m_ObjectHideFlags: 0
@@ -2282,6 +2284,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetaSeleccion
   escenaDestino: TransNave
+  startsExpedition: 0
 --- !u!114 &1927369616
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2596,6 +2599,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetaSeleccion
   escenaDestino: TransVysar
+  startsExpedition: 1
 --- !u!1 &2131463335
 GameObject:
   m_ObjectHideFlags: 0

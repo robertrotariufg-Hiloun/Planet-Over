@@ -1,4 +1,3 @@
-
 using UnityEngine;
 
 public class BedNextDay : MonoBehaviour
@@ -7,6 +6,9 @@ public class BedNextDay : MonoBehaviour
     [SerializeField] private GameObject promptCanvas;
     [SerializeField] private string sceneToLoad;
     [SerializeField] private KeyCode interactKey = KeyCode.E;
+
+    [Header("Recuperació en dormir")]
+    [SerializeField] private float lifeRecovery = 10f;
 
     private bool playerInside;
     private bool interactionUsed;
@@ -29,6 +31,23 @@ public class BedNextDay : MonoBehaviour
         {
             Debug.LogError("BedNextDay: no existeix GameManager.");
             return;
+        }
+
+        PlayerController player = FindObjectOfType<PlayerController>();
+
+        if (player != null && !player.isDead)
+        {
+            player.currentLife = Mathf.Min(
+                player.currentLife + lifeRecovery,
+                player.maxLife
+            );
+
+            player.UpdateLife();
+            Debug.Log("Has recuperat " + lifeRecovery + " punts de vida dormint.");
+        }
+        else
+        {
+            Debug.LogWarning("BedNextDay: no s'ha trobat cap jugador viu per recuperar vida.");
         }
 
         interactionUsed = true;

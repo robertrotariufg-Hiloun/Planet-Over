@@ -6,6 +6,7 @@ using UnityEngine.UI;
 public class PlanetaSeleccion : MonoBehaviour
 {
     [SerializeField] private string escenaDestino;
+    [SerializeField] public bool startsExpedition = true;
 
     private void Awake()
     {
@@ -21,6 +22,11 @@ public class PlanetaSeleccion : MonoBehaviour
         else
         {
             SceneFader.LoadScene(escenaDestino);
+        }
+
+        if (startsExpedition && GameManager.Instance.startsExpedition)
+        {
+            GameManager.Instance.BeginExpedition();
         }
     }
 }
