@@ -21,15 +21,11 @@ AnimationClip:
   - serializedVersion: 2
     curve:
     - time: 0
-      value: {fileID: 8187704432771833766, guid: a45cb7942830d794f85fce86822b10c0, type: 3}
-    - time: 0
-      value: {fileID: 8314830525537237496, guid: a45cb7942830d794f85fce86822b10c0, type: 3}
+      value: {fileID: 2763022840352951189, guid: d2cbcfb17dc398f48a9444408d43514e, type: 3}
     - time: 0.21666667
-      value: {fileID: 8187704432771833766, guid: a45cb7942830d794f85fce86822b10c0, type: 3}
+      value: {fileID: 2133290548842727359, guid: d2cbcfb17dc398f48a9444408d43514e, type: 3}
     - time: 0.45
-      value: {fileID: 5565487124140940241, guid: a45cb7942830d794f85fce86822b10c0, type: 3}
-    - time: 0.6666667
-      value: {fileID: 8187704432771833766, guid: a45cb7942830d794f85fce86822b10c0, type: 3}
+      value: {fileID: 7219764202366338930, guid: d2cbcfb17dc398f48a9444408d43514e, type: 3}
     attribute: m_Sprite
     path: 
     classID: 212
@@ -52,17 +48,15 @@ AnimationClip:
       isIntCurve: 0
       isSerializeReferenceCurve: 0
     pptrCurveMapping:
-    - {fileID: 8187704432771833766, guid: a45cb7942830d794f85fce86822b10c0, type: 3}
-    - {fileID: 8314830525537237496, guid: a45cb7942830d794f85fce86822b10c0, type: 3}
-    - {fileID: 8187704432771833766, guid: a45cb7942830d794f85fce86822b10c0, type: 3}
-    - {fileID: 5565487124140940241, guid: a45cb7942830d794f85fce86822b10c0, type: 3}
-    - {fileID: 8187704432771833766, guid: a45cb7942830d794f85fce86822b10c0, type: 3}
+    - {fileID: 2763022840352951189, guid: d2cbcfb17dc398f48a9444408d43514e, type: 3}
+    - {fileID: 2133290548842727359, guid: d2cbcfb17dc398f48a9444408d43514e, type: 3}
+    - {fileID: 7219764202366338930, guid: d2cbcfb17dc398f48a9444408d43514e, type: 3}
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}
     m_AdditiveReferencePoseTime: 0
     m_StartTime: 0
-    m_StopTime: 0.68333334
+    m_StopTime: 0.46666667
     m_OrientationOffsetY: 0
     m_Level: 0
     m_CycleOffset: 0
