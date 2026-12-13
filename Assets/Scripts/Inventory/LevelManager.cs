@@ -1,4 +1,3 @@
-
 using System.Collections;
 using System.Collections.Generic;
 using System.Text;
@@ -14,17 +13,17 @@ public class LevelManager : MonoBehaviour
     public GameData gameData;
 
     [Header("Temps")]
-    [SerializeField] 
+    [SerializeField]
     private float dayDuration = 300f;
-    [SerializeField] 
+    [SerializeField]
     private int startHour = 8;
-    [SerializeField] 
+    [SerializeField]
     private int endHour = 23;
 
     [Header("Interfície")]
-    [SerializeField] 
+    [SerializeField]
     private TMP_Text clockText;
-    [SerializeField] 
+    [SerializeField]
     private GameObject endDayPanel;
     [SerializeField] private Button continueButton;
     [SerializeField] private TMP_Text expeditionSummaryText;
@@ -50,9 +49,9 @@ public class LevelManager : MonoBehaviour
     public Text[] textos;
     public GameObject[] imageInventory;
     [Header("Consumibles")]
-    [SerializeField] 
+    [SerializeField]
     private TMP_Text comidaText;
-    [SerializeField] 
+    [SerializeField]
     private TMP_Text curativosText;
 
     [Header("Notificacions de recursos")]
@@ -307,7 +306,7 @@ public class LevelManager : MonoBehaviour
 
     public void UpdateUI()
     {
-        UpdateConsumiblesUI();     
+        UpdateConsumiblesUI();
 
         if (gameData == null || gameData.recursos == null ||
             textos == null || imageInventory == null)
