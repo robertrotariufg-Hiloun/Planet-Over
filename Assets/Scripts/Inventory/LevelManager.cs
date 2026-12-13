@@ -14,13 +14,18 @@ public class LevelManager : MonoBehaviour
     public GameData gameData;
 
     [Header("Temps")]
-    [SerializeField] private float dayDuration = 300f;
-    [SerializeField] private int startHour = 8;
-    [SerializeField] private int endHour = 23;
+    [SerializeField] 
+    private float dayDuration = 300f;
+    [SerializeField] 
+    private int startHour = 8;
+    [SerializeField] 
+    private int endHour = 23;
 
     [Header("Interfície")]
-    [SerializeField] private TMP_Text clockText;
-    [SerializeField] private GameObject endDayPanel;
+    [SerializeField] 
+    private TMP_Text clockText;
+    [SerializeField] 
+    private GameObject endDayPanel;
     [SerializeField] private Button continueButton;
     [SerializeField] private TMP_Text expeditionSummaryText;
     [SerializeField] private TMP_Text timeExpiredText;
@@ -44,6 +49,11 @@ public class LevelManager : MonoBehaviour
     [Header("Inventario (esquina)")]
     public Text[] textos;
     public GameObject[] imageInventory;
+    [Header("Consumibles")]
+    [SerializeField] 
+    private TMP_Text comidaText;
+    [SerializeField] 
+    private TMP_Text curativosText;
 
     [Header("Notificacions de recursos")]
     [SerializeField] private GameObject notificationPrefab;
@@ -292,10 +302,13 @@ public class LevelManager : MonoBehaviour
     public void AddItemInventario(int itemIndex)
     {
         gameData.inventarioUsuario.Add(todosObjetos[itemIndex]);
+        UpdateUI();
     }
 
     public void UpdateUI()
     {
+        UpdateConsumiblesUI();     
+
         if (gameData == null || gameData.recursos == null ||
             textos == null || imageInventory == null)
             return;
@@ -505,8 +518,9 @@ public class LevelManager : MonoBehaviour
     public void ItemRemover(Receta _receta)
     {
         gameData.inventarioUsuario.Remove(_receta);
-
+        UpdateUI();
     }
+
     public bool ConsumeItem(TipoRecurso _type, int _amount)
     {
         for (int i = 0; i < gameData.recursos.Length; i++)
@@ -526,4 +540,36 @@ public class LevelManager : MonoBehaviour
         return gameManager != null ? gameManager.CurrentDay : 1;
     }
 
+    // CONSUMIBLES //
+
+    public int GetPotionCount()
+    {
+        if (gameData == null || gameData.inventarioUsuario == null)
+        {
+            return 0;
+        }
+
+        int count = 0;
+        foreach (Receta receta in gameData.inventarioUsuario)
+        {
+            if (receta.tipo == TipoCrafteo.Curacion)
+            {
+                count++;
+            }
+        }
+        return count;
+    }
+
+    private void UpdateConsumiblesUI()
+    {
+        if (comidaText != null)
+        {
+            comidaText.text = "x" + GetCantidad(TipoRecurso.Comida);
+        }
+
+        if (curativosText != null)
+        {
+            curativosText.text = "x" + GetPotionCount();
+        }
+    }
 }

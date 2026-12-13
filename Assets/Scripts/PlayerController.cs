@@ -23,39 +23,22 @@ public class PlayerController : MonoBehaviour
     [Header("Hambre")]
     public float maxHunger = 100f;
     public float currentHunger = 100f;
-    [SerializeField] private float hungerPS = 0.5f; // Poer Segundo
-    [SerializeField] private float hungerPA = 2f;// Por ataque
-    [SerializeField] private float hungerRestore = 30f;
-    [SerializeField] private float hungerDamage = 5f;
-    [SerializeField] private float hungerDamageCD = 2f;
-    [SerializeField] private HungerBar hungerBar;
+    [SerializeField] 
+    private float hungerPS = 0.5f;      // Por segundo
+    [SerializeField] 
+    private float hungerPA = 2f;        // Por ataque
+    [SerializeField] 
+    private float hungerRestore = 30f;
+    [SerializeField] 
+    private float hungerDamage = 5f;
+    [SerializeField] 
+    private float hungerDamageCD = 2f;
+    [SerializeField] 
+    private HungerBar hungerBar;
     private float starvationtimer;
 
-
-        /*[Header("Disparo")]               
-        public GameObject bulletPrefab;
-        public Transform firePoint;   
-        public float fireRate = 0.3f;  
-        private float fireTime;*/
-
-        /*[Header("Stats")]
-        [SerializeField] 
-        private float espadaNivel;
-        private float armaduraNivel;*/
-
-        /*[Header("Audio")]
-        [SerializeField] 
-        private AudioClip attackSound;
-        [SerializeField] 
-        private AudioClip deathSound;*/
-
-        [Header("UI Stats")]
+    [Header("UI Stats")]
     [SerializeField] private HealthBar healthBar;
-
-    /*
-    [SerializeField] private Text lifeText;
-    [SerializeField] private Image lifeBar;
-    */
 
     private Rigidbody2D rb;
     private Animator animator;
@@ -72,20 +55,23 @@ public class PlayerController : MonoBehaviour
         animator = GetComponentInChildren<Animator>();
         levelManager = FindObjectOfType<LevelManager>();
         weapon = GetComponentInChildren<WeaponController>();
+        inventario = FindObjectOfType<InventarioUI>();
 
         UpdateLife();
         hungerBar.UpdateBar(currentHunger, maxHunger);
-        inventario = FindObjectOfType<InventarioUI>();
-
     }
 
     private void Update()
     {
         if (isDead == true)
+        {
             return;
+        }
 
         if (currentLife <= 0)
+        {
             return;
+        }
 
         // Movimiento
         movement.x = Input.GetAxisRaw("Horizontal");
@@ -101,16 +87,29 @@ public class PlayerController : MonoBehaviour
 
         // Flip para los lados
         if (movement.x < 0)
+        {
             transform.eulerAngles = new Vector3(0, 180, 0);
+        }
         else if (movement.x > 0)
+        {
             transform.eulerAngles = Vector3.zero;
+        }
 
         Attack();
 
-        if (Input.GetKeyDown(KeyCode.Q)) UsePotion();
+        // Q = curarse
+        if (Input.GetKeyDown(KeyCode.Q))
+        {
+            UsePotion();
+        }
 
-        if (Input.GetKeyDown(KeyCode.F)) Eat();
+        // E = comer                                     
+        if (Input.GetKeyDown(KeyCode.E))
+        {
+            Eat();
+        }
 
+        // Hambre
         if (GameManager.Instance != null && GameManager.Instance.ExpeditionActive)
         {
             ActualizarHunger();
@@ -126,16 +125,21 @@ public class PlayerController : MonoBehaviour
     private void FixedUpdate()
     {
         if (knockback == true)
+        {
             return;
+        }
 
         rb.linearVelocity = movement.normalized * speed;
     }
 
-    // ATAQUE
+    // ATAQUE //
+
     private void Attack()
     {
         if (currentLife <= 0)
+        {
             return;
+        }
 
         if (Input.GetMouseButtonDown(1))
         {
@@ -144,58 +148,79 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+    // HAMBRE //
+
     private void ActualizarHunger()
     {
         GastarHunger(hungerPS * Time.deltaTime);
-        if(currentHunger > 0)
+
+        if (currentHunger > 0)
         {
             starvationtimer = 0f;
             return;
         }
+
         starvationtimer += Time.deltaTime;
 
-        if(starvationtimer >= hungerDamageCD)
+        if (starvationtimer >= hungerDamageCD)
         {
             starvationtimer = 0f;
             TakeDamage(hungerDamage);
         }
-
-        
     }
+
     private void GastarHunger(float _value)
     {
-        Debug.Log("Estoy emallado");
-        currentHunger = Mathf.Max(0f, currentHunger - _value);
+        currentHunger = Mathf.Max(0f, currentHunger - _value);     
         hungerBar.UpdateBar(currentHunger, maxHunger);
     }
+
+    // COMER Y CURARSE //
+
     private void Eat()
     {
-        Debug.Log("Estoy comiendo");
-        if (currentHunger >= maxHunger) return;
-        if (!levelManager.ConsumeItem(TipoRecurso.Comida, 1)) return;
+        if (currentHunger >= maxHunger)
+        {
+            return;
+        }
+
+        if (levelManager.ConsumeItem(TipoRecurso.Comida, 1) == false)
+        {
+            return;
+        }
 
         currentHunger = Mathf.Min(currentHunger + hungerRestore, maxHunger);
         starvationtimer = 0f;
         hungerBar.Eat(currentHunger, maxHunger);
     }
+
     private void UsePotion()
     {
-        Debug.Log("Estoy usando una poción");
-        if (currentLife >= maxLife) return;
+        if (currentLife >= maxLife)
+        {
+            return;
+        }
 
         Receta pocion = levelManager.PotionFinder();
 
-        if (pocion == null) return;
+        if (pocion == null)
+        {
+            return;
+        }
 
         levelManager.ItemRemover(pocion);
         currentLife = Mathf.Min(currentLife + pocion.lifeBonus, maxLife);
         UpdateLife();
     }
 
+    // DAÑO //
+
     public void KnockBack(float _knockbackForce, Vector2 _direct)
     {
         if (isDead == true)
+        {
             return;
+        }
 
         knockback = true;
         rb.AddForce(_direct * _knockbackForce);
@@ -210,15 +235,21 @@ public class PlayerController : MonoBehaviour
     public void TakeDamage(float damageTaken)
     {
         if (isDead == true)
+        {
             return;
+        }
 
         currentLife -= damageTaken;
         UpdateLife();
 
         if (currentLife <= 0)
+        {
             Die();
-
-        animator.SetTrigger("Hit");
+        }
+        else
+        {
+            animator.SetTrigger("Hit");       
+        }
     }
 
     private void Die()
@@ -236,20 +267,19 @@ public class PlayerController : MonoBehaviour
         }
         else
         {
-            Debug.LogWarning(
-                "PlayerController: No s'ha trobat LevelManager en morir!"
-            );
+            Debug.LogWarning("PlayerController: No s'ha trobat LevelManager en morir!");
         }
     }
 
     public void UpdateLife()
     {
-        //lifeBar.fillAmount = currentLife / maxLife;
-        //lifeText.text = "LIFE: " + currentLife + " / " + maxLife;
-
         if (healthBar != null)
+        {
             healthBar.UpdateBar(currentLife, maxLife);
+        }
     }
+
+    // ZONA DE CRAFTEO //
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
