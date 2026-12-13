@@ -1289,7 +1289,7 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 436528102132032234}
-  - {fileID: 1621138954708557025}
+  - {fileID: 6539720696574494027}
   - {fileID: 1864862506796558051}
   - {fileID: 8921054563759009929}
   - {fileID: 2643521545161109298}
@@ -2170,57 +2170,6 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!1 &8301756717465606319
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1621138954708557025}
-  - component: {fileID: 2134697165721926937}
-  m_Layer: 0
-  m_Name: Player_Hunger_BG
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1621138954708557025
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8301756717465606319}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -435.91064, y: -390.79004, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 6539720696574494027}
-  m_Father: {fileID: 250056918539763642}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &2134697165721926937
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8301756717465606319}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 91b05034e2415d0429a76a670b44f396, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HungerBar
-  fill: {fileID: 6733911422454343915}
-  bar: {fileID: 6539720696574494027}
-  hungerText: {fileID: 1843815464435231190}
-  normal: {r: 0.95, g: 0.62, b: 0.25, a: 1}
-  low: {r: 0.88, g: 0.3, b: 0.3, a: 1}
-  lowThreshold: 0.25
 --- !u!1 &8338845317278916377
 GameObject:
   m_ObjectHideFlags: 0
@@ -2368,11 +2317,11 @@ RectTransform:
   - {fileID: 8652377737977058599}
   - {fileID: 4930053380665638840}
   - {fileID: 2405599755938370685}
-  m_Father: {fileID: 1621138954708557025}
+  m_Father: {fileID: 250056918539763642}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: -246.88934, y: -135.2}
+  m_AnchoredPosition: {x: 277.20007, y: 14.009949}
   m_SizeDelta: {x: 300, y: 65}
   m_Pivot: {x: 0, y: 0}
 --- !u!222 &3986909927200900825

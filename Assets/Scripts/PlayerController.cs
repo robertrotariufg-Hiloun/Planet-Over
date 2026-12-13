@@ -2,7 +2,6 @@
 using UnityEngine;
 using UnityEngine.UI;
 using System.Collections;
-using Mono.Cecil;
 using System;
 
 public class PlayerController : MonoBehaviour
@@ -165,16 +164,23 @@ public class PlayerController : MonoBehaviour
     }
     private void GastarHunger(float _value)
     {
+        Debug.Log("Estoy emallado");
         currentHunger = Mathf.Max(0f, currentHunger - _value);
         hungerBar.UpdateBar(currentHunger, maxHunger);
     }
     private void Eat()
     {
+        Debug.Log("Estoy comiendo");
         if (currentHunger >= maxHunger) return;
         if (!levelManager.ConsumeItem(TipoRecurso.Comida, 1)) return;
+
+        currentHunger = Mathf.Min(currentHunger + hungerRestore, maxHunger);
+        starvationtimer = 0f;
+        hungerBar.Eat(currentHunger, maxHunger);
     }
     private void UsePotion()
     {
+        Debug.Log("Estoy usando una poción");
         if (currentLife >= maxLife) return;
 
         Receta pocion = levelManager.PotionFinder();
@@ -222,9 +228,11 @@ public class PlayerController : MonoBehaviour
         //AudioManager.Instance.PlaySFX(deathSFX);
         animator.SetTrigger("Death");
 
+        enabled = false;
+
         if (levelManager != null)
         {
-            levelManager.HandleExpeditionFailure();
+            levelManager.HandlePlayerDeath();
         }
         else
         {
@@ -232,9 +240,6 @@ public class PlayerController : MonoBehaviour
                 "PlayerController: No s'ha trobat LevelManager en morir!"
             );
         }
-
-        enabled = false;
-        levelManager.HandlePlayerDeath();
     }
 
     public void UpdateLife()
