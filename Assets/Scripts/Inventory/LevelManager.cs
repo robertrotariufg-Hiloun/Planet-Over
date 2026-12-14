@@ -571,4 +571,10 @@ public class LevelManager : MonoBehaviour
             curativosText.text = "x" + GetPotionCount();
         }
     }
+
+    public void AddRecetaInventario(Receta receta)
+    {
+        gameData.inventarioUsuario.Add(receta);
+        UpdateUI();    
+    }
 }

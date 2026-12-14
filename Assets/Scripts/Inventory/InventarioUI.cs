@@ -183,7 +183,8 @@ public class InventarioUI : MonoBehaviour
             RefrescarSlot(seleccionado);
             MostrarInfo(seleccionado);
         }
-        else if (receta.tipo == TipoCrafteo.MejoraArma || receta.tipo == TipoCrafteo.MejoraArmadura)
+        else if (receta.tipo == TipoCrafteo.MejoraArma || receta.tipo == TipoCrafteo.MejoraArmadura
+                 || receta.tipo == TipoCrafteo.VidaMaxima)
         {
             nombreBoton.text = "MAX LVL";
             craftButton.interactable = false;

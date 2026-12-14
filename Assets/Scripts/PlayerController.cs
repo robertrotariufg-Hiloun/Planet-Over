@@ -14,6 +14,8 @@ public class PlayerController : MonoBehaviour
     public float maxLife;
     public float currentLife;
     public bool isDead = false;
+    [SerializeField] 
+    private Text vidaText;
 
     [Header("Ataque")]
     public float baseDamage;
@@ -276,6 +278,10 @@ public class PlayerController : MonoBehaviour
         if (healthBar != null)
         {
             healthBar.UpdateBar(currentLife, maxLife);
+        }
+        if (vidaText != null)
+        {
+            vidaText.text = currentLife + "/" + maxLife;     
         }
     }
 

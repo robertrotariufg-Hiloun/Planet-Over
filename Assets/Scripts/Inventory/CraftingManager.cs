@@ -12,6 +12,11 @@ public class CraftingManager : MonoBehaviour
     [SerializeField]
     private AudioClip error;
 
+    void Start()
+    {
+        player = FindObjectOfType<PlayerController>();
+    }
+
     public bool Craft(Receta receta)
     {
         if (TieneRecursos(receta) == false)
@@ -29,17 +34,15 @@ public class CraftingManager : MonoBehaviour
             case TipoCrafteo.MejoraArma:
                 player.baseDamage += receta.damageBonus;
                 player.damage = player.baseDamage;
-                //player.UpdateDamage();
                 levelManager.armaActual = receta;
                 break;
 
             case TipoCrafteo.MejoraArmadura:
-                //player.armadura += receta.armorBonus;
                 levelManager.armaduraActual = receta;
                 break;
 
             case TipoCrafteo.Curacion:
-                //player.HealLife(receta.lifeBonus);
+                levelManager.AddRecetaInventario(receta);     
                 break;
 
             case TipoCrafteo.VidaMaxima:
@@ -53,7 +56,6 @@ public class CraftingManager : MonoBehaviour
         return true;
     }
 
-    //REVISAR
     private bool TieneRecursos(Receta receta)
     {
         return levelManager.GetCantidad(TipoRecurso.PlantaRoja) >= receta.redPlant
@@ -66,11 +68,11 @@ public class CraftingManager : MonoBehaviour
 
     private void RestarRecursos(Receta receta)
     {
-        levelManager.AddItem(TipoRecurso.PlantaRoja, -receta.redPlant);
-        levelManager.AddItem(TipoRecurso.PlantaAzul, -receta.bluePlant);
-        levelManager.AddItem(TipoRecurso.FragmentoMetal, -receta.metal);
-        levelManager.AddItem(TipoRecurso.Piedra, -receta.stone);
-        levelManager.AddItem(TipoRecurso.Fluorita, -receta.fluorita);
-        levelManager.AddItem(TipoRecurso.Mineral, -receta.sugilita);
+        levelManager.ConsumeItem(TipoRecurso.PlantaRoja, receta.redPlant);
+        levelManager.ConsumeItem(TipoRecurso.PlantaAzul, receta.bluePlant);
+        levelManager.ConsumeItem(TipoRecurso.FragmentoMetal, receta.metal);
+        levelManager.ConsumeItem(TipoRecurso.Piedra, receta.stone);
+        levelManager.ConsumeItem(TipoRecurso.Fluorita, receta.fluorita);
+        levelManager.ConsumeItem(TipoRecurso.Mineral, receta.sugilita);
     }
 }
