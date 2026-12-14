@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class Orbita : MonoBehaviour
+public class PlanetsRotate : MonoBehaviour
 {
     [Header("Órbita")]
     public Transform centro;            // el astro del medio
