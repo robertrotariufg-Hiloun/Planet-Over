@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: af78c0ae9954cd84a9bc22a73b14a6e8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3043803021134555877
+    second: decoracion_hoja_0
+  - first:
+      213: -6844132573834651407
+    second: decoracion_hoja_1
+  - first:
+      213: 907555133459148990
+    second: decoracion_hoja_2
+  - first:
+      213: 8431063752984560966
+    second: decoracion_hoja_3
+  - first:
+      213: 1228666274332996592
+    second: decoracion_hoja_4
+  - first:
+      213: -7530503614874190633
+    second: decoracion_hoja_5
+  - first:
+      213: 6276438370420212878
+    second: decoracion_hoja_6
+  - first:
+      213: -7093347544997868420
+    second: decoracion_hoja_7
+  - first:
+      213: 1216159095631371479
+    second: decoracion_hoja_8
+  - first:
+      213: -1221535529495253518
+    second: decoracion_hoja_9
+  - first:
+      213: 6878322334143874340
+    second: decoracion_hoja_10
+  - first:
+      213: 6179129040205863346
+    second: decoracion_hoja_11
+  - first:
+      213: -2415555462653260432
+    second: decoracion_hoja_12
+  - first:
+      213: 2305895584871907142
+    second: decoracion_hoja_13
+  - first:
+      213: -8566183035325258839
+    second: decoracion_hoja_14
+  - first:
+      213: -4168790027868879484
+    second: decoracion_hoja_15
+  - first:
+      213: -563215415551092100
+    second: decoracion_hoja_16
+  - first:
+      213: -6830791192282436881
+    second: decoracion_hoja_17
+  - first:
+      213: -2966597897806257534
+    second: decoracion_hoja_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 30
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: decoracion_hoja_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 111
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b15930f674d32c5d0800000000000000
+      internalID: -3043803021134555877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_hoja_1
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 95
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f8d7e49fa1c401a0800000000000000
+      internalID: -6844132573834651407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_hoja_2
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 117
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb03aefd598489c00800000000000000
+      internalID: 907555133459148990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_hoja_3
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 119
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 645015b40d7210570800000000000000
+      internalID: 8431063752984560966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_hoja_4
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 107
+        width: 64
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f3fe1d77791d0110800000000000000
+      internalID: 1228666274332996592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_hoja_5
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 127
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dcf0af4cd64e7790800000000000000
+      internalID: -7530503614874190633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_hoja_6
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 119
+        width: 42
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e844783a1736a1750800000000000000
+      internalID: 6276438370420212878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_hoja_7
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 135
+        width: 98
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c43007dfd5f8d90800000000000000
+      internalID: -7093347544997868420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_hoja_8
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 51
+        width: 14
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dcd775014aa0e010800000000000000
+      internalID: 1216159095631371479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_hoja_9
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 132
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fdaaeb68eb3c0fe0800000000000000
+      internalID: -1221535529495253518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_hoja_10
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 132
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 425084158b5b47f50800000000000000
+      internalID: 6878322334143874340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_hoja_11
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 125
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b955c6af1da0c550800000000000000
+      internalID: 6179129040205863346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_hoja_12
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 27
+        width: 38
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d4c49da193a7ed0800000000000000
+      internalID: -2415555462653260432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_hoja_13
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 7
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f7e6931df200020800000000000000
+      internalID: 2305895584871907142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_hoja_14
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 31
+        width: 98
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3e57a3aedce1980800000000000000
+      internalID: -8566183035325258839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_hoja_15
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 12
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4854fad8e8b7526c0800000000000000
+      internalID: -4168790027868879484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_hoja_16
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 31
+        width: 49
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a9d08409e0f28f0800000000000000
+      internalID: -563215415551092100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_hoja_17
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 24
+        width: 49
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea63290a972431a0800000000000000
+      internalID: -6830791192282436881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_hoja_18
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 17
+        width: 49
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28266ddfde684d6d0800000000000000
+      internalID: -2966597897806257534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      decoracion_hoja_0: -3043803021134555877
+      decoracion_hoja_1: -6844132573834651407
+      decoracion_hoja_10: 6878322334143874340
+      decoracion_hoja_11: 6179129040205863346
+      decoracion_hoja_12: -2415555462653260432
+      decoracion_hoja_13: 2305895584871907142
+      decoracion_hoja_14: -8566183035325258839
+      decoracion_hoja_15: -4168790027868879484
+      decoracion_hoja_16: -563215415551092100
+      decoracion_hoja_17: -6830791192282436881
+      decoracion_hoja_18: -2966597897806257534
+      decoracion_hoja_2: 907555133459148990
+      decoracion_hoja_3: 8431063752984560966
+      decoracion_hoja_4: 1228666274332996592
+      decoracion_hoja_5: -7530503614874190633
+      decoracion_hoja_6: 6276438370420212878
+      decoracion_hoja_7: -7093347544997868420
+      decoracion_hoja_8: 1216159095631371479
+      decoracion_hoja_9: -1221535529495253518
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

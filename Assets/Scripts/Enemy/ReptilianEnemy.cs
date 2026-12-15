@@ -61,6 +61,7 @@ public class ReptilianEnemy : MonoBehaviour
     private Rigidbody2D rb;
     private SpriteRenderer spriteRenderer;
     private Transform player;
+    private PlayerController playerController;
     private EnemyState currentState;
 
     private Vector2 facingDirection = Vector2.down;
@@ -114,12 +115,21 @@ public class ReptilianEnemy : MonoBehaviour
             : EnemyState.Idle;
 
         UpdateVisual(facingDirection);
+
+        playerController = FindObjectOfType<PlayerController>();
     }
 
     private void Update()
     {
         if (isDead)
             return;
+
+        if (PlayerMuerto())
+        {
+            player = null;
+            HideSearchIcon();
+            return;
+        }
 
         if (canAttack)
         {
@@ -140,6 +150,12 @@ public class ReptilianEnemy : MonoBehaviour
     {
         if (isDead)
             return;
+
+        if (PlayerMuerto())
+        {
+            StopMovement();
+            return;
+        }
 
         // Evita que la IA anul·li l'impuls del knockback
         if (knockbackTimer > 0f)
@@ -613,6 +629,11 @@ public class ReptilianEnemy : MonoBehaviour
     private bool HasPatrolPoints()
     {
         return patrolPoints != null && patrolPoints.Length > 0;
+    }
+
+    private bool PlayerMuerto()
+    {
+        return playerController != null && playerController.isDead;
     }
 
     private void ShowSearchIcon()
