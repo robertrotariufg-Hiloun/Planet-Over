@@ -49,10 +49,8 @@ public class LevelManager : MonoBehaviour
     public Text[] textos;
     public GameObject[] imageInventory;
     [Header("Consumibles")]
-    [SerializeField]
-    private TMP_Text comidaText;
-    [SerializeField]
-    private TMP_Text curativosText;
+    private Text comidaText;
+    private Text curativosText;
 
     [Header("Notificacions de recursos")]
     [SerializeField] 
@@ -573,6 +571,8 @@ public class LevelManager : MonoBehaviour
 
     private void UpdateConsumiblesUI()
     {
+        BuscarTextosConsumibles();
+
         if (comidaText != null)
         {
             comidaText.text = "x" + GetCantidad(TipoRecurso.Comida);
@@ -581,6 +581,26 @@ public class LevelManager : MonoBehaviour
         if (curativosText != null)
         {
             curativosText.text = "x" + GetPotionCount();
+        }
+    }
+    private void BuscarTextosConsumibles()
+    {
+        if (comidaText == null)
+        {
+            GameObject obj = GameObject.Find("ComidaText");
+            if (obj != null)
+            {
+                comidaText = obj.GetComponent<Text>();
+            }
+        }
+
+        if (curativosText == null)
+        {
+            GameObject obj = GameObject.Find("CurativosText");
+            if (obj != null)
+            {
+                curativosText = obj.GetComponent<Text>();
+            }
         }
     }
 
