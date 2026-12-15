@@ -881,7 +881,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 131}
-  m_SizeDelta: {x: 104, y: 104}
+  m_SizeDelta: {x: 200, y: 104}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!114 &625374589
 MonoBehaviour:
@@ -996,6 +996,7 @@ GameObject:
   - component: {fileID: 844505817}
   - component: {fileID: 844505819}
   - component: {fileID: 844505820}
+  - component: {fileID: 844505821}
   m_Layer: 5
   m_Name: PanelPlaneta
   m_TagString: Untagged
@@ -1101,6 +1102,18 @@ MonoBehaviour:
   separacionLineas: 4
   alturaBarrido: 16
   velocidadBarrido: 60
+--- !u!225 &844505821
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 844505815}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &944138199
 GameObject:
   m_ObjectHideFlags: 0
@@ -1629,6 +1642,7 @@ GameObject:
   - component: {fileID: 1097822791}
   - component: {fileID: 1097822790}
   - component: {fileID: 1097822793}
+  - component: {fileID: 1097822794}
   m_Layer: 5
   m_Name: KesharButton
   m_TagString: Untagged
@@ -1751,6 +1765,25 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlanetaSeleccion
   escenaDestino: TransKeshar
   startsExpedition: 1
+--- !u!114 &1097822794
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1097822788}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7994a5f3c0f6b9a4991b8edd209424aa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlanetaHover
+  panel: {fileID: 844505819}
+  nombre: Keshar
+  funcion: Comida y Recusos
+  descripcion: Un planeta desertico repleto de enemigos, que ofrece comida y productos
+    organicos.
+  imagen: {fileID: 981030714153922226, guid: 9310d54c9a0992244bb206cd7e02ae59, type: 3}
+  orbita: {fileID: 11585943}
 --- !u!1 &1161797086
 GameObject:
   m_ObjectHideFlags: 0
@@ -1979,6 +2012,7 @@ GameObject:
   - component: {fileID: 1206841374}
   - component: {fileID: 1206841376}
   - component: {fileID: 1206841377}
+  - component: {fileID: 1206841378}
   m_Layer: 5
   m_Name: 'SelvaraIMG '
   m_TagString: Untagged
@@ -2083,6 +2117,25 @@ MonoBehaviour:
   antihorario: 1
   girarSobreSiMismo: 0
   velocidadRotacionPropia: 12
+--- !u!114 &1206841378
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1206841372}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7994a5f3c0f6b9a4991b8edd209424aa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlanetaHover
+  panel: {fileID: 844505819}
+  nombre: Selvara
+  funcion: Objetivo final
+  descripcion: El planeta mas similar a la Tierra en cuanto vida, el objetivo final
+    de nuestros tripulantes.
+  imagen: {fileID: 805053068534659854, guid: 6a967e1e1b6274929ae762c0441f0041, type: 3}
+  orbita: {fileID: 1206841377}
 --- !u!1 &1227897438
 GameObject:
   m_ObjectHideFlags: 0
@@ -2136,7 +2189,7 @@ GameObject:
   - component: {fileID: 1297862329}
   - component: {fileID: 1297862328}
   m_Layer: 5
-  m_Name: Ring2
+  m_Name: RingSelvara
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2690,7 +2743,7 @@ GameObject:
   - component: {fileID: 1692124935}
   - component: {fileID: 1692124934}
   m_Layer: 5
-  m_Name: Ring3
+  m_Name: RingVysar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2801,51 +2854,6 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -125.14219, y: 381.07983, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1714092151
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1714092153}
-  - component: {fileID: 1714092152}
-  m_Layer: 0
-  m_Name: AudioManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1714092152
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1714092151}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 09987492ff7b67f4aac1facb3cccf053, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::AudioManager
-  SFXPrefab: {fileID: 3664772780480252, guid: 6ac1c9ff05ecaf5429e08770ef003841, type: 3}
---- !u!4 &1714092153
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1714092151}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 920.0214, y: 307.55917, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3136,6 +3144,7 @@ GameObject:
   - component: {fileID: 1927369617}
   - component: {fileID: 1927369616}
   - component: {fileID: 1927369615}
+  - component: {fileID: 1927369619}
   m_Layer: 5
   m_Name: NaveButton
   m_TagString: Untagged
@@ -3258,6 +3267,24 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1927369613}
   m_CullTransparentMesh: 1
+--- !u!114 &1927369619
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1927369613}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7994a5f3c0f6b9a4991b8edd209424aa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlanetaHover
+  panel: {fileID: 844505819}
+  nombre: Nave Perumer
+  funcion: Intercambio de recursos
+  descripcion: Nave de la especie Perumer que ofrece intercambio de recursos.
+  imagen: {fileID: -4496031981160662615, guid: d0e38b0a656d59344ba7a1c32eaaf64d, type: 3}
+  orbita: {fileID: 0}
 --- !u!1 &1997927615
 GameObject:
   m_ObjectHideFlags: 0
@@ -3271,7 +3298,7 @@ GameObject:
   - component: {fileID: 1997927617}
   - component: {fileID: 1997927619}
   m_Layer: 5
-  m_Name: Ring1
+  m_Name: RingKeshar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3433,6 +3460,7 @@ GameObject:
   - component: {fileID: 2109929730}
   - component: {fileID: 2109929729}
   - component: {fileID: 2109929732}
+  - component: {fileID: 2109929733}
   m_Layer: 5
   m_Name: VysarButton
   m_TagString: Untagged
@@ -3555,6 +3583,24 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlanetaSeleccion
   escenaDestino: TransVysar
   startsExpedition: 1
+--- !u!114 &2109929733
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2109929727}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7994a5f3c0f6b9a4991b8edd209424aa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlanetaHover
+  panel: {fileID: 844505819}
+  nombre: Vysar
+  funcion: Minerales y Recursos
+  descripcion: Planeta helado que ofrece, minerales unicos y recursos para mejoras.
+  imagen: {fileID: -9045887291610901525, guid: 2f87f85571f2b4e008055dc01367d6f1, type: 3}
+  orbita: {fileID: 1161797091}
 --- !u!1 &2131463335
 GameObject:
   m_ObjectHideFlags: 0
@@ -3661,4 +3707,3 @@ SceneRoots:
   - {fileID: 991055546}
   - {fileID: 809984403}
   - {fileID: 1507043704}
-  - {fileID: 1714092153}

@@ -5,8 +5,10 @@ using UnityEngine.UI;
 [RequireComponent(typeof(Button))]
 public class PlanetaSeleccion : MonoBehaviour
 {
-    [SerializeField] private string escenaDestino;
-    [SerializeField] public bool startsExpedition = true;
+    [SerializeField] 
+    private string escenaDestino;
+    [SerializeField] 
+    public bool startsExpedition = true;
 
     private void Awake()
     {
@@ -17,7 +19,7 @@ public class PlanetaSeleccion : MonoBehaviour
     {
         if (string.IsNullOrEmpty(escenaDestino))
         {
-            Debug.LogWarning($"{name}: falta la escena de destino.", this);
+           
         }
         else
         {

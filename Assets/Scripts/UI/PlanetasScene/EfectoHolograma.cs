@@ -12,7 +12,7 @@ public class EfectoHolograma : MonoBehaviour
 
     [Header("Líneas de escaneo")]
     [SerializeField]
-    private float separacionLineas = 4f;  // píxeles entre una línea y la siguiente
+    private float separacionLineas = 4f;  
 
     [Header("Franja de luz")]
     [SerializeField]
