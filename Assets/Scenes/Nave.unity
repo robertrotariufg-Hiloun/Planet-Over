@@ -20583,8 +20583,6 @@ MonoBehaviour:
   - {fileID: 723095396}
   - {fileID: 680196976}
   - {fileID: 692427512}
-  comidaText: {fileID: 0}
-  curativosText: {fileID: 0}
   notificationPrefab: {fileID: 0}
   notificationContainer: {fileID: 0}
   panelPausa: {fileID: 0}
@@ -20800,10 +20798,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 1534806549200355997, guid: 8d1544dae173f4e4993ad3770f31e94a, type: 3}
-      propertyPath: hungerBar
-      value: 
-      objectReference: {fileID: 0}
     - target: {fileID: 4367008595134414136, guid: 8d1544dae173f4e4993ad3770f31e94a, type: 3}
       propertyPath: m_Name
       value: Player1
@@ -34719,8 +34713,6 @@ MonoBehaviour:
   shipSceneName: Nave
   textos: []
   imageInventory: []
-  comidaText: {fileID: 0}
-  curativosText: {fileID: 0}
   notificationPrefab: {fileID: 0}
   notificationContainer: {fileID: 0}
   panelPausa: {fileID: 0}

@@ -49,25 +49,29 @@ public class LevelManager : MonoBehaviour
     public Text[] textos;
     public GameObject[] imageInventory;
     [Header("Consumibles")]
-    [SerializeField]
-    private TMP_Text comidaText;
-    [SerializeField]
-    private TMP_Text curativosText;
+    private Text comidaText;
+    private Text curativosText;
 
     [Header("Notificacions de recursos")]
-    [SerializeField] private GameObject notificationPrefab;
-    [SerializeField] private Transform notificationContainer;
+    [SerializeField] 
+    private GameObject notificationPrefab;
+    [SerializeField] 
+    private Transform notificationContainer;
 
     [Header("UI")]
-    [SerializeField] private GameObject panelPausa;
+    [SerializeField] 
+    private GameObject panelPausa;
 
     [SerializeField]
     [FormerlySerializedAs("espadaText")]
     private Text armaText;
 
-    [SerializeField] private Text armaduraText;
-    [SerializeField] private GameObject panelLoading;
-    [SerializeField] private Animator loading;
+    [SerializeField] 
+    private Text armaduraText;
+    [SerializeField] 
+    private GameObject panelLoading;
+    [SerializeField] 
+    private Animator loading;
 
     [Header("Crafteos")]
     public List<Receta> todosObjetos;
@@ -103,6 +107,12 @@ public class LevelManager : MonoBehaviour
 
     private void Start()
     {
+        if (gameManager != null)
+        {
+            armaActual = gameManager.ArmaActual;
+            armaduraActual = gameManager.ArmaduraActual;
+        }
+
         if (fadeImage != null)
         {
             fadeImage.color = Color.clear;
@@ -561,6 +571,8 @@ public class LevelManager : MonoBehaviour
 
     private void UpdateConsumiblesUI()
     {
+        BuscarTextosConsumibles();
+
         if (comidaText != null)
         {
             comidaText.text = "x" + GetCantidad(TipoRecurso.Comida);
@@ -569,6 +581,26 @@ public class LevelManager : MonoBehaviour
         if (curativosText != null)
         {
             curativosText.text = "x" + GetPotionCount();
+        }
+    }
+    private void BuscarTextosConsumibles()
+    {
+        if (comidaText == null)
+        {
+            GameObject obj = GameObject.Find("ComidaText");
+            if (obj != null)
+            {
+                comidaText = obj.GetComponent<Text>();
+            }
+        }
+
+        if (curativosText == null)
+        {
+            GameObject obj = GameObject.Find("CurativosText");
+            if (obj != null)
+            {
+                curativosText = obj.GetComponent<Text>();
+            }
         }
     }
 
