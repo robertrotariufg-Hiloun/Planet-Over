@@ -380,7 +380,7 @@ MonoBehaviour:
   rangedAttack: {fileID: 0}
   visual: {fileID: 5890627391216754902}
   animator: {fileID: 8526648743799786583}
-  maxHealth: 1000
+  maxHealth: 100
   flashDuration: 0.1
   knockbackDuration: 0.15
   deathFadeDuration: 1

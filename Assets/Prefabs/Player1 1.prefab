@@ -46,7 +46,7 @@ GameObject:
   - component: {fileID: 3517836401037906691}
   - component: {fileID: 8195147644782170192}
   - component: {fileID: 5124436356220674524}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Player1 1
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -230,10 +230,21 @@ MonoBehaviour:
   maxLife: 100
   currentLife: 100
   isDead: 0
+  vidaText: {fileID: 0}
   baseDamage: 20
   damage: 20
-  lifeText: {fileID: 0}
-  lifeBar: {fileID: 0}
+  damage_2: 1
+  weaponPivot: {fileID: 5289614276110051117}
+  turnSpeed: 900
+  maxHunger: 100
+  currentHunger: 20
+  hungerPS: 1
+  hungerPA: 2
+  hungerRestore: 30
+  hungerDamage: 5
+  hungerDamageCD: 2
+  hungerBar: {fileID: 0}
+  healthBar: {fileID: 0}
   knockback: 0
 --- !u!1 &3669411940279606210
 GameObject:
@@ -409,4 +420,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4be56982e5e46774b975da378d3ffa7d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WeaponController
-  knockBackForce: 200
+  knockBackForce: 10

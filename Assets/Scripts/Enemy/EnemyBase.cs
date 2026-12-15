@@ -26,7 +26,7 @@ public class EnemyBase : MonoBehaviour
 
     public bool playerDetected;
     public bool isDead = false;
-    public Transform player;
+    private Transform player;
     private PlayerController playerController;   
     public Rigidbody2D rb;
     public Animator animator;
@@ -38,6 +38,12 @@ public class EnemyBase : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         animator = GetComponentInChildren<Animator>();
         levelManager = GameObject.Find("LevelManager").GetComponent<LevelManager>();
+
+        playerController = FindObjectOfType<PlayerController>();
+        if (playerController != null)
+        {
+            player = playerController.transform;
+        }
     }
 
     public void Update()
@@ -122,8 +128,6 @@ public class EnemyBase : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Player"))
         {
-            player = collision.transform;
-            playerController = collision.GetComponent<PlayerController>();
             Invoke("StartMoving", animator.GetCurrentAnimatorStateInfo(0).length);
         }
     }

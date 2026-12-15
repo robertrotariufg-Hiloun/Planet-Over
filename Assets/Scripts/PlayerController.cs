@@ -135,6 +135,14 @@ public class PlayerController : MonoBehaviour
             starvationtimer = 0f;
             hungerBar.UpdateBar(currentHunger, maxHunger);
         }
+    }
+
+    private void LateUpdate()
+    {
+        if (isDead == true || currentLife <= 0)
+        {
+            return;
+        }
 
         Attack();
         RotateWeapon();

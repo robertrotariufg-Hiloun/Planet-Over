@@ -260,7 +260,7 @@ MonoBehaviour:
   rangedAttack: {fileID: 603278929790940382}
   visual: {fileID: 1002021934083910789}
   animator: {fileID: 5145409975076518896}
-  maxHealth: 3
+  maxHealth: 100
   flashDuration: 0.1
   knockbackDuration: 0.15
   deathFadeDuration: 1
@@ -388,7 +388,7 @@ Animator:
   m_GameObject: {fileID: 6335806513050627087}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: b57b1bd2be387de42b8ec328df955d77, type: 2}
+  m_Controller: {fileID: 9100000, guid: b6eef41fe4673dc419cecf91da02d3a6, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0

@@ -12,6 +12,7 @@ public class WeaponController : MonoBehaviour
 
     private HashSet<ReptilianEnemy> enemiesHit = new HashSet<ReptilianEnemy>();
     private HashSet<MineralController> mineralsHit = new HashSet<MineralController>();
+    private HashSet<EnemyBase> enemyBaseHit = new HashSet<EnemyBase>();
 
     private void Start()
     {
@@ -26,6 +27,7 @@ public class WeaponController : MonoBehaviour
         // Permet tornar a fer mal en un nou atac
         enemiesHit.Clear();
         mineralsHit.Clear();
+        enemyBaseHit.Clear();
 
         if (animator != null)
             animator.SetTrigger("Attack");
@@ -34,12 +36,14 @@ public class WeaponController : MonoBehaviour
     private void OnTriggerEnter2D(Collider2D collision)
     {
         DetectEnemy(collision);
+        DetectEnemyBase(collision);
         DetectMineral(collision);
     }
 
     private void OnTriggerStay2D(Collider2D collision)
     {
         DetectEnemy(collision);
+        DetectEnemyBase(collision);
         DetectMineral(collision);
     }
 
@@ -69,6 +73,39 @@ public class WeaponController : MonoBehaviour
             (reptilian.transform.position - transform.position).normalized;
 
         reptilian.KnockBack(knockBackForce, knockbackDirection);
+    }
+
+    private void DetectEnemyBase(Collider2D collision)
+    {
+        if (player == null)
+        {
+            return;
+        }
+
+        if (collision.isTrigger)
+        {
+            return;
+        }
+            
+        EnemyBase enemy = collision.GetComponentInParent<EnemyBase>();
+
+        if (enemy == null)
+        {
+            return;
+        }
+
+        if (enemyBaseHit.Contains(enemy))
+        {
+            return;
+        }
+
+        enemyBaseHit.Add(enemy);
+        enemy.TakeDamage(player.damage);
+
+        Vector2 knockbackDirection =
+            (enemy.transform.position - transform.position).normalized;
+
+        enemy.KnockBack(knockBackForce, knockbackDirection);
     }
 
     private void DetectMineral(Collider2D collision)
