@@ -51,6 +51,11 @@ public class CraftingManager : MonoBehaviour
                 break;
         }
 
+        if (GameManager.Instance != null)
+        {
+            GameManager.Instance.SaveCraft(receta);
+        }
+
         levelManager.ActualizarStats();
         errorText.SetActive(false);
         return true;

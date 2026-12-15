@@ -19,6 +19,12 @@ public class GameManager : MonoBehaviour
     public bool ExpeditionDone { get; private set; }
     public bool ExpeditionActive { get; private set; }
 
+    // Crafteo
+    public Receta ArmaActual { get; private set; }
+    public Receta ArmaduraActual { get; private set; }
+    public float ExtraDamage { get; private set; }
+    public float ExtraMaxLife { get; private set; }
+
     private int[] resourcesCollected;
     private readonly HashSet<string> collectedWorldObjects =
         new HashSet<string>();
@@ -209,9 +215,6 @@ public class GameManager : MonoBehaviour
 
         // Posem el temps al final del dia.
         ElapsedTime = DayDuration;
-
-       
-
     }
 
     public void SleepNextDay()
@@ -278,6 +281,11 @@ public class GameManager : MonoBehaviour
 
         if (Data != null && Data.recursos != null)
             resourcesCollected = new int[Data.recursos.Length];
+
+        ArmaActual = null;
+        ArmaduraActual = null;
+        ExtraDamage = 0f;
+        ExtraMaxLife = 0f;
     }
 
     public void FinishExpeditionDay()
@@ -286,6 +294,25 @@ public class GameManager : MonoBehaviour
         Debug.Log("GM ID: " + GetInstanceID() +
           " | Temps guardat: " + ElapsedTime +
           " | Dia: " + CurrentDay);
+    }
+
+    public void SaveCraft(Receta receta)
+    {
+        switch (receta.tipo)
+        {
+            case TipoCrafteo.MejoraArma:
+                ArmaActual = receta;
+                ExtraDamage += receta.damageBonus;
+                break;
+
+            case TipoCrafteo.MejoraArmadura:
+                ArmaduraActual = receta;
+                break;
+
+            case TipoCrafteo.VidaMaxima:
+                ExtraMaxLife += receta.lifeBonus;
+                break;
+        }
     }
 
     // ======================================================

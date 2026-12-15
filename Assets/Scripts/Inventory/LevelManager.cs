@@ -55,19 +55,25 @@ public class LevelManager : MonoBehaviour
     private TMP_Text curativosText;
 
     [Header("Notificacions de recursos")]
-    [SerializeField] private GameObject notificationPrefab;
-    [SerializeField] private Transform notificationContainer;
+    [SerializeField] 
+    private GameObject notificationPrefab;
+    [SerializeField] 
+    private Transform notificationContainer;
 
     [Header("UI")]
-    [SerializeField] private GameObject panelPausa;
+    [SerializeField] 
+    private GameObject panelPausa;
 
     [SerializeField]
     [FormerlySerializedAs("espadaText")]
     private Text armaText;
 
-    [SerializeField] private Text armaduraText;
-    [SerializeField] private GameObject panelLoading;
-    [SerializeField] private Animator loading;
+    [SerializeField] 
+    private Text armaduraText;
+    [SerializeField] 
+    private GameObject panelLoading;
+    [SerializeField] 
+    private Animator loading;
 
     [Header("Crafteos")]
     public List<Receta> todosObjetos;
@@ -103,6 +109,12 @@ public class LevelManager : MonoBehaviour
 
     private void Start()
     {
+        if (gameManager != null)
+        {
+            armaActual = gameManager.ArmaActual;
+            armaduraActual = gameManager.ArmaduraActual;
+        }
+
         if (fadeImage != null)
         {
             fadeImage.color = Color.clear;

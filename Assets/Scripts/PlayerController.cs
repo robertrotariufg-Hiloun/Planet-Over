@@ -52,6 +52,11 @@ public class PlayerController : MonoBehaviour
 
     private void Start()
     {
+        if (GameManager.Instance != null)
+        {
+            baseDamage += GameManager.Instance.ExtraDamage;
+            maxLife += GameManager.Instance.ExtraMaxLife;
+        }
         damage = baseDamage;
         rb = GetComponent<Rigidbody2D>();
         animator = GetComponentInChildren<Animator>();

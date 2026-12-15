@@ -54,6 +54,8 @@ public class InventarioUI : MonoBehaviour
         curacion.boton.onClick.AddListener(delegate { MostrarInfo(curacion); });
         vidaMaxima.boton.onClick.AddListener(delegate { MostrarInfo(vidaMaxima); });
 
+        CargarProgreso();
+
         RefrescarSlot(arma);
         RefrescarSlot(armadura);
         RefrescarSlot(curacion);
@@ -200,6 +202,43 @@ public class InventarioUI : MonoBehaviour
         if (slot.etiqueta != null)
         {
             slot.etiqueta.text = slot.recetaActual.itemName;
+        }
+    }
+
+    private void CargarProgreso()
+    {
+        GameManager gm = GameManager.Instance;
+        if (gm == null)
+        {
+            return;
+        }
+
+        if (gm.ArmaActual != null)
+        {
+            AvanzarSlot(arma, gm.ArmaActual);
+        }
+
+        if (gm.ArmaduraActual != null)
+        {
+            AvanzarSlot(armadura, gm.ArmaduraActual);
+        }
+
+        if (gm.ExtraMaxLife > 0)
+        {
+            vidaMaxima.boton.interactable = false;
+        }
+    }
+
+    private void AvanzarSlot(SlotCrafteo slot, Receta crafteada)
+    {
+        if (crafteada.siguienteNivel != null)
+        {
+            slot.recetaActual = crafteada.siguienteNivel;
+        }
+        else
+        {
+            slot.recetaActual = crafteada;
+            slot.boton.interactable = false;
         }
     }
 }
