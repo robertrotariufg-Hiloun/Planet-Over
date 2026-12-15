@@ -79049,7 +79049,7 @@ PrefabInstance:
       objectReference: {fileID: 559498550}
     - target: {fileID: 5124436356220674524, guid: 4d280bf1bad829c4397d1a4b1c699b4a, type: 3}
       propertyPath: currentLife
-      value: 10
+      value: 100
       objectReference: {fileID: 0}
     - target: {fileID: 5124436356220674524, guid: 4d280bf1bad829c4397d1a4b1c699b4a, type: 3}
       propertyPath: currentHunger
