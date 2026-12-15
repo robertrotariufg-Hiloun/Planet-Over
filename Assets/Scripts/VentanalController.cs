@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -9,6 +8,7 @@ public class VentanalController : MonoBehaviour
     [SerializeField] private string sceneToLoad;
     [SerializeField] private KeyCode interactKey = KeyCode.E;
     [SerializeField] private bool isEscapePoint = false;
+    [SerializeField] private bool disableAfterExpedition = false;
 
     private bool playerInside;
     private bool interactionUsed;
@@ -27,7 +27,15 @@ public class VentanalController : MonoBehaviour
         if (!playerInside || interactionUsed)
             return;
 
-        if (levelManager.expeditionDone) return;
+        // Només bloqueja aquest ventanal si s'ha completat una expedició.
+        if (disableAfterExpedition && GameManager.Instance != null &&
+            GameManager.Instance.ExpeditionDone)
+        {
+            if (promptCanvas != null)
+                promptCanvas.SetActive(false);
+
+            return;
+        }
 
         if (Input.GetKeyDown(interactKey))
         {
@@ -39,18 +47,21 @@ public class VentanalController : MonoBehaviour
                 if (levelManager != null)
                 {
                     interactionUsed = true;
-
-                  //  Debug.Log("ESCAPADA: Jugador ha arribat a la nau!");
-
                     levelManager.HandleSuccessfulEscape();
                 }
                 else
                 {
-                 //   Debug.LogError("No s'ha trobat LevelManager!");
+                    Debug.LogError("No s'ha trobat LevelManager!");
                 }
             }
             else
             {
+                if (string.IsNullOrEmpty(sceneToLoad))
+                {
+                    Debug.LogWarning(name + ": falta indicar l'escena de destí.", this);
+                    return;
+                }
+
                 interactionUsed = true;
                 SceneFader.LoadScene(sceneToLoad);
             }
@@ -59,13 +70,21 @@ public class VentanalController : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (levelManager.expeditionDone)
+        if (!collision.CompareTag("Player"))
             return;
 
-        if (collision.CompareTag("Player"))
-        {
-            playerInside = true;
+        playerInside = true;
 
+        bool expeditionAlreadyDone =
+            GameManager.Instance != null && GameManager.Instance.ExpeditionDone;
+
+        if (disableAfterExpedition && expeditionAlreadyDone)
+        {
+            if (promptCanvas != null)
+                promptCanvas.SetActive(false);
+        }
+        else
+        {
             if (promptCanvas != null)
                 promptCanvas.SetActive(true);
         }

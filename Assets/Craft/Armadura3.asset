@@ -19,7 +19,7 @@ MonoBehaviour:
   objectImage: {fileID: 0}
   itemName: 'ARMOR LVL3 '
   description: Mejora la armadura.
-  LVL: LVL 2
+  LVL: LVL 3
   redPlant: 0
   bluePlant: 0
   metal: 0

@@ -10,7 +10,9 @@ public enum TipoRecurso
     PlantaAzul,
     Fluorita,
     Mineral,
-    Comida
+    Comida,
+    
+    Pocion
 }
 
 [Serializable]

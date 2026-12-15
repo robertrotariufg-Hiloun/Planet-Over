@@ -15,8 +15,8 @@ MonoBehaviour:
   tipo: 2
   damageBonus: 0
   armorBonus: 0
-  lifeBonus: 50
-  objectImage: {fileID: 0}
+  lifeBonus: 65
+  objectImage: {fileID: 21300000, guid: 106a6151a8f2b144b85a5e4748ffc0e1, type: 3}
   itemName: LIFE POTION
   description: Recupera +50 de vida.
   LVL: 

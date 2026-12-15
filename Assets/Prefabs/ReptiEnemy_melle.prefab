@@ -230,6 +230,7 @@ MonoBehaviour:
   animator: {fileID: 1451451244680750564}
   maxHealth: 100
   flashDuration: 0.1
+  knockbackDuration: 0.15
   deathFadeDuration: 1
 --- !u!114 &2660085039038738163
 MonoBehaviour:
@@ -370,7 +371,7 @@ SpriteRenderer:
   m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4385305443569548311, guid: a45cb7942830d794f85fce86822b10c0, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.6999999, g: 0.8601336, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0

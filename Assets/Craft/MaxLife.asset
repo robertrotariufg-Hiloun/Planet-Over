@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 27d75fa3192792444b8dd8dff4674b3d, type: 3}
   m_Name: MaxLife
   m_EditorClassIdentifier: Assembly-CSharp::Receta
-  tipo: 2
+  tipo: 3
   damageBonus: 0
   armorBonus: 0
-  lifeBonus: 100
+  lifeBonus: 50
   objectImage: {fileID: 0}
   itemName: MAX LIFE
   description: "Vida m\xE1xima. "

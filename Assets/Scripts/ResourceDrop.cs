@@ -5,6 +5,7 @@ public class ResourceDrop : MonoBehaviour
 {
     [Header("Recurs")]
     [SerializeField] private TipoRecurso resourceType;
+    [SerializeField] private int quanty = 1;
     [SerializeField] private float pickupDelay = 0.5f;
     private float spawnTime;
 
@@ -48,9 +49,9 @@ public class ResourceDrop : MonoBehaviour
         }
 
         collected = true;
-        levelManager.AddItem(resourceType, 1);
+        levelManager.AddItem(resourceType, quanty);
 
-        Debug.Log("RECURS RECOLLIT: " + resourceType + " x1");
+        Debug.Log("RECURS RECOLLIT: " + resourceType + " x" + quanty);
 
         Destroy(gameObject);
     }
