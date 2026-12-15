@@ -20916,7 +20916,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ebb7a8d50b1543647bca53c2c35e120e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MusicaEscena
-  musica: {fileID: 8300000, guid: f0537c47ced084246afe8ebf45fad813, type: 3}
+  musica: {fileID: 8300000, guid: 6b815503f48f34421b730f5d32fc833a, type: 3}
   volumen: 0.2
   pararMusicaSiNoHay: 0
 --- !u!4 &425551380
