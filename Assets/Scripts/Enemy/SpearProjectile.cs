@@ -24,6 +24,8 @@ public class SpearProjectile : MonoBehaviour
     public void Launch(Vector2 direction, float speed)
     {
         rb.linearVelocity = direction.normalized * speed;
+
+        Destroy(gameObject, destroyDelay);
     }
 
     private void OnTriggerEnter2D(Collider2D other)
