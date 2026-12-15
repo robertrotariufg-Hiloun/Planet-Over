@@ -34,7 +34,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 7342161094333808022}
+  - {fileID: 3739450010288306826}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &4506213541010676227
@@ -198,11 +198,54 @@ MonoBehaviour:
   maxLife: 100
   currentLife: 100
   isDead: 0
+  vidaText: {fileID: 0}
   baseDamage: 15
   damage: 15
-  lifeText: {fileID: 0}
-  lifeBar: {fileID: 0}
+  damage_2: 1
+  weaponPivot: {fileID: 3739450010288306826}
+  turnSpeed: 900
+  maxHunger: 100
+  currentHunger: 100
+  hungerPS: 0.5
+  hungerPA: 2
+  hungerRestore: 30
+  hungerDamage: 5
+  hungerDamageCD: 2
+  hungerBar: {fileID: 0}
+  healthBar: {fileID: 0}
   knockback: 0
+--- !u!1 &9007056287525623501
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3739450010288306826}
+  m_Layer: 0
+  m_Name: Brazo
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3739450010288306826
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9007056287525623501}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7342161094333808022}
+  m_Father: {fileID: 8297735676118682454}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &9127481731921465226
 GameObject:
   m_ObjectHideFlags: 0
@@ -232,11 +275,11 @@ Transform:
   m_GameObject: {fileID: 9127481731921465226}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.63, y: -0.04000002, z: 0}
+  m_LocalPosition: {x: 0.65, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 8297735676118682454}
+  m_Father: {fileID: 3739450010288306826}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &4852870879893535780
 SpriteRenderer:

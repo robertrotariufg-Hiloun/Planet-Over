@@ -14,7 +14,7 @@ public class PlayerController : MonoBehaviour
     public float maxLife;
     public float currentLife;
     public bool isDead = false;
-    [SerializeField] 
+    [SerializeField]
     private Text vidaText;
 
     [Header("Ataque")]
@@ -22,20 +22,26 @@ public class PlayerController : MonoBehaviour
     public float damage;
     public float damage_2 = 1f;
 
+    [Header("Arma")]
+    [SerializeField]
+    private Transform weaponPivot;
+    [SerializeField]
+    private float turnSpeed = 900f;
+
     [Header("Hambre")]
     public float maxHunger = 100f;
     public float currentHunger = 100f;
-    [SerializeField] 
+    [SerializeField]
     private float hungerPS = 0.5f;      // Por segundo
-    [SerializeField] 
+    [SerializeField]
     private float hungerPA = 2f;        // Por ataque
-    [SerializeField] 
+    [SerializeField]
     private float hungerRestore = 30f;
-    [SerializeField] 
+    [SerializeField]
     private float hungerDamage = 5f;
-    [SerializeField] 
+    [SerializeField]
     private float hungerDamageCD = 2f;
-    [SerializeField] 
+    [SerializeField]
     private HungerBar hungerBar;
     private float starvationtimer;
 
@@ -50,6 +56,11 @@ public class PlayerController : MonoBehaviour
     public bool knockback;
     private InventarioUI inventario;
 
+    private Camera mainCamera;
+    private float targetAngle;
+    private float currentAngle;
+    private bool pendingAttack;
+
     private void Start()
     {
         if (GameManager.Instance != null)
@@ -63,6 +74,7 @@ public class PlayerController : MonoBehaviour
         levelManager = FindObjectOfType<LevelManager>();
         weapon = GetComponentInChildren<WeaponController>();
         inventario = FindObjectOfType<InventarioUI>();
+        mainCamera = Camera.main;
 
         UpdateLife();
         hungerBar.UpdateBar(currentHunger, maxHunger);
@@ -93,16 +105,12 @@ public class PlayerController : MonoBehaviour
         animator.SetBool("RunDown", abajo);
 
         // Flip para los lados
-        if (movement.x < 0)
-        {
-            transform.eulerAngles = new Vector3(0, 180, 0);
-        }
-        else if (movement.x > 0)
-        {
-            transform.eulerAngles = Vector3.zero;
-        }
+        Face(movement.x);
 
-        Attack();
+        if (movement != Vector2.zero)
+        {
+            targetAngle = GetAngle(movement);
+        }
 
         // Q = curarse
         if (Input.GetKeyDown(KeyCode.Q))
@@ -127,6 +135,9 @@ public class PlayerController : MonoBehaviour
             starvationtimer = 0f;
             hungerBar.UpdateBar(currentHunger, maxHunger);
         }
+
+        Attack();
+        RotateWeapon();
     }
 
     private void FixedUpdate()
@@ -148,10 +159,78 @@ public class PlayerController : MonoBehaviour
             return;
         }
 
-        if (Input.GetMouseButtonDown(1))
+        if (Input.GetMouseButtonDown(1) && pendingAttack == false)
         {
             //AudioManager.Instance.PlaySFX(attackSound);
+
+            if (movement != Vector2.zero)
+            {
+                weapon.Attack();
+            }
+            else
+            {
+                Vector2 clickDirection = GetClickDirection();
+                targetAngle = GetAngle(clickDirection);
+                Face(clickDirection.x);
+                pendingAttack = true;
+            }
+        }
+    }
+
+    // ARMA //
+
+    private void RotateWeapon()
+    {
+        currentAngle = Mathf.MoveTowardsAngle(currentAngle, targetAngle, turnSpeed * Time.deltaTime);
+        weaponPivot.rotation = Quaternion.Euler(0, 0, currentAngle);
+
+        if (Mathf.Abs(Mathf.DeltaAngle(0, currentAngle)) > 90)
+        {
+            weaponPivot.localScale = new Vector3(1, -1, 1);
+        }
+        else
+        {
+            weaponPivot.localScale = Vector3.one;
+        }
+
+        if (pendingAttack == true && Mathf.Abs(Mathf.DeltaAngle(currentAngle, targetAngle)) < 1f)
+        {
             weapon.Attack();
+            pendingAttack = false;
+        }
+    }
+
+    private Vector2 GetClickDirection()
+    {
+        Vector3 mousePosition = mainCamera.ScreenToWorldPoint(Input.mousePosition);
+        Vector2 direction = mousePosition - transform.position;
+
+        if (Mathf.Abs(direction.x) >= Mathf.Abs(direction.y))
+        {
+            return new Vector2(Mathf.Sign(direction.x), 0);
+        }
+        else
+        {
+            return new Vector2(0, Mathf.Sign(direction.y));
+        }
+    }
+
+    // Pasa una dirección a grados
+    private float GetAngle(Vector2 direction)
+    {
+        return Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
+    }
+
+    // Flip del sprite
+    private void Face(float x)
+    {
+        if (x < 0)
+        {
+            transform.eulerAngles = new Vector3(0, 180, 0);
+        }
+        else if (x > 0)
+        {
+            transform.eulerAngles = Vector3.zero;
         }
     }
 
@@ -178,7 +257,7 @@ public class PlayerController : MonoBehaviour
 
     private void GastarHunger(float _value)
     {
-        currentHunger = Mathf.Max(0f, currentHunger - _value);     
+        currentHunger = Mathf.Max(0f, currentHunger - _value);
         hungerBar.UpdateBar(currentHunger, maxHunger);
     }
 
@@ -255,7 +334,7 @@ public class PlayerController : MonoBehaviour
         }
         else
         {
-            animator.SetTrigger("Hit");       
+            animator.SetTrigger("Hit");
         }
     }
 
@@ -286,7 +365,7 @@ public class PlayerController : MonoBehaviour
         }
         if (vidaText != null)
         {
-            vidaText.text = currentLife + "/" + maxLife;     
+            vidaText.text = currentLife + "/" + maxLife;
         }
     }
 
