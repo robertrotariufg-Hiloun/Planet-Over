@@ -78432,7 +78432,7 @@ PrefabInstance:
     - {fileID: 9117761983880998072, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 250056918539763642, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
-      insertIndex: -1
+      insertIndex: 6
       addedObject: {fileID: 1587381694}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
