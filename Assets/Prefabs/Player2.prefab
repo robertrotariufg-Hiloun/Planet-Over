@@ -230,9 +230,20 @@ MonoBehaviour:
   maxLife: 100
   currentLife: 100
   isDead: 0
+  vidaText: {fileID: 0}
   baseDamage: 20
   damage: 20
   damage_2: 1
+  weaponPivot: {fileID: 9127211180772377228}
+  turnSpeed: 900
+  maxHunger: 100
+  currentHunger: 100
+  hungerPS: 0.5
+  hungerPA: 2
+  hungerRestore: 30
+  hungerDamage: 5
+  hungerDamageCD: 2
+  hungerBar: {fileID: 0}
   healthBar: {fileID: 0}
   knockback: 0
 --- !u!1 &8587606884932875887

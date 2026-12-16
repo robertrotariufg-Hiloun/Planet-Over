@@ -25,6 +25,11 @@ public class GameManager : MonoBehaviour
     public float ExtraDamage { get; private set; }
     public float ExtraMaxLife { get; private set; }
 
+    public bool HasPlayerStats { get; private set; }
+    public float PlayerLife { get; private set; }
+    public float PlayerHunger { get; private set; }
+    public bool IsPlayer2 { get; private set; }
+
     private int[] resourcesCollected;
     private readonly HashSet<string> collectedWorldObjects =
         new HashSet<string>();
@@ -286,6 +291,8 @@ public class GameManager : MonoBehaviour
         ArmaduraActual = null;
         ExtraDamage = 0f;
         ExtraMaxLife = 0f;
+        HasPlayerStats = false;
+        IsPlayer2 = false;
     }
 
     public void FinishExpeditionDay()
@@ -313,6 +320,18 @@ public class GameManager : MonoBehaviour
                 ExtraMaxLife += receta.lifeBonus;
                 break;
         }
+    }
+
+    public void SavePlayerStats(float life, float hunger)
+    {
+        PlayerLife = life;
+        PlayerHunger = hunger;
+        HasPlayerStats = true;
+    }
+
+    public void SetCurrentCharacter(bool player2)
+    {
+        IsPlayer2 = player2;
     }
 
     // ======================================================

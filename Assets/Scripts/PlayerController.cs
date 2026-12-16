@@ -21,6 +21,10 @@ public class PlayerController : MonoBehaviour
     public float baseDamage;
     public float damage;
     public float damage_2 = 1f;
+    [SerializeField]
+    private bool canAttack = true;
+    [SerializeField]
+    private bool isPlayer2;
 
     [Header("Arma")]
     [SerializeField]
@@ -65,6 +69,11 @@ public class PlayerController : MonoBehaviour
     {
         if (GameManager.Instance != null)
         {
+            GameManager.Instance.SetCurrentCharacter(isPlayer2);
+        }
+
+        if (GameManager.Instance != null)
+        {
             baseDamage += GameManager.Instance.ExtraDamage;
             maxLife += GameManager.Instance.ExtraMaxLife;
         }
@@ -76,6 +85,7 @@ public class PlayerController : MonoBehaviour
         inventario = FindObjectOfType<InventarioUI>();
         mainCamera = Camera.main;
 
+        LoadStats();
         UpdateLife();
         hungerBar.UpdateBar(currentHunger, maxHunger);
     }
@@ -131,15 +141,18 @@ public class PlayerController : MonoBehaviour
         }
         else
         {
-            currentHunger = maxHunger;
             starvationtimer = 0f;
-            hungerBar.UpdateBar(currentHunger, maxHunger);
         }
     }
 
     private void LateUpdate()
     {
         if (isDead == true || currentLife <= 0)
+        {
+            return;
+        }
+
+        if (canAttack == false)
         {
             return;
         }
@@ -392,6 +405,32 @@ public class PlayerController : MonoBehaviour
         if (collision.CompareTag("Crafteo") && inventario != null)
         {
             inventario.SalirZonaCrafteo();
+        }
+    }
+
+    private void LoadStats()
+    {
+        if (GameManager.Instance == null || GameManager.Instance.HasPlayerStats == false)
+        {
+            return;     
+        }
+
+        if (GameManager.Instance.PlayerLife <= 0)
+        {
+            currentLife = maxLife;
+            currentHunger = maxHunger;
+            return;
+        }
+
+        currentLife = Mathf.Min(GameManager.Instance.PlayerLife, maxLife);
+        currentHunger = GameManager.Instance.PlayerHunger;
+    }
+
+    private void OnDestroy()
+    {
+        if (GameManager.Instance != null)
+        {
+            GameManager.Instance.SavePlayerStats(currentLife, currentHunger);
         }
     }
 }

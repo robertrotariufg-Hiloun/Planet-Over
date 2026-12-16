@@ -66202,86 +66202,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 134658117}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &583563830
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 583563832}
-  - component: {fileID: 583563833}
-  m_Layer: 0
-  m_Name: LevelManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!4 &583563832
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 583563830}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 10.84212, y: -0.3605101, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 2141438240}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &583563833
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 583563830}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4534978ca51886342a8846c8c7febabc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LevelManager
-  gameData:
-    inventarioUsuario:
-    - {fileID: 11400000, guid: 11e6671d1673d9342b26ab59c8159683, type: 2}
-    recursos:
-    - tipo: 6
-      cantidad: 20
-      imageObj: {fileID: 21300000, guid: 6f5ff47363fdd084ab717b05820c5032, type: 3}
-    - tipo: 7
-      cantidad: 20
-      imageObj: {fileID: 21300000, guid: 6f5ff47363fdd084ab717b05820c5032, type: 3}
-  dayDuration: 120
-  startHour: 8
-  endHour: 23
-  clockText: {fileID: 892581220}
-  endDayPanel: {fileID: 858754113}
-  continueButton: {fileID: 1790759873}
-  expeditionSummaryText: {fileID: 467111977}
-  timeExpiredText: {fileID: 1232809228}
-  fadeImage: {fileID: 0}
-  redFadeDuration: 1
-  blackFadeDuration: 1
-  deathColor: {r: 0.6, g: 0, b: 0, a: 1}
-  shipSceneName: Nave
-  textos: []
-  imageInventory: []
-  notificationPrefab: {fileID: 4351851025435223459, guid: 2b066d3da307c254ab4603f484d342a3, type: 3}
-  notificationContainer: {fileID: 7203465093181341517}
-  panelPausa: {fileID: 0}
-  armaText: {fileID: 0}
-  armaduraText: {fileID: 0}
-  panelLoading: {fileID: 0}
-  loading: {fileID: 0}
-  todosObjetos: []
-  armaActual: {fileID: 0}
-  armaduraActual: {fileID: 0}
-  musica: {fileID: 0}
 --- !u!1 &620277187
 GameObject:
   m_ObjectHideFlags: 0
@@ -67757,17 +67677,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!114 &892581220 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 7990521957217412280, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
-  m_PrefabInstance: {fileID: 2029075557}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!1 &905386899
 GameObject:
   m_ObjectHideFlags: 0
@@ -78430,10 +78339,10 @@ PrefabInstance:
     - target: {fileID: 1769430221111811415, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 583563830}
+      objectReference: {fileID: 0}
     - target: {fileID: 5751867782786612873, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: m_Name
-      value: Canvas (1)
+      value: 'Canvas '
       objectReference: {fileID: 0}
     - target: {fileID: 8708959552697161021, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: levelManager
@@ -79386,7 +79295,6 @@ Transform:
   m_Children:
   - {fileID: 7555592523838714504}
   - {fileID: 290565835}
-  - {fileID: 583563832}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2141801189
