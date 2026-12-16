@@ -24603,81 +24603,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &175246403
+--- !u!1 &175246403 stripped
 GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
+  m_CorrespondingSourceObject: {fileID: 2935944921735944811, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+  m_PrefabInstance: {fileID: 4663475920057462322}
   m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 175246404}
-  - component: {fileID: 175246406}
-  - component: {fileID: 175246405}
-  m_Layer: 5
-  m_Name: Player2Imagen
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!224 &175246404
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 175246403}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 576957328}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 25, y: 24.400024}
-  m_SizeDelta: {x: 250, y: 250}
-  m_Pivot: {x: 0, y: 0}
---- !u!114 &175246405
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 175246403}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: -7144137867583962975, guid: 11ad034a7c267ec448bb8813c6f9fdbe, type: 3}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
---- !u!222 &175246406
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 175246403}
-  m_CullTransparentMesh: 1
 --- !u!1 &213497580
 GameObject:
   m_ObjectHideFlags: 0
@@ -26297,11 +26227,6 @@ Transform:
   - {fileID: 2099290547}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!224 &576957328 stripped
-RectTransform:
-  m_CorrespondingSourceObject: {fileID: 250056918539763642, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
-  m_PrefabInstance: {fileID: 4663475920057462322}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &577982732
 GameObject:
   m_ObjectHideFlags: 0
@@ -40321,17 +40246,9 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 3539040854668737364, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 5751867782786612873, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: m_Name
       value: CanvasPlayer
-      objectReference: {fileID: 0}
-    - target: {fileID: 5751867782786612873, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
-      propertyPath: m_IsActive
-      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8708959552697161021, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: levelManager
@@ -40339,10 +40256,7 @@ PrefabInstance:
       objectReference: {fileID: 316856849}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 250056918539763642, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
-      insertIndex: 3
-      addedObject: {fileID: 175246404}
+    m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
 --- !u!114 &4663475920057462323 stripped

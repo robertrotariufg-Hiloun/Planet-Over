@@ -129,7 +129,7 @@ public class PlayerController : MonoBehaviour
         }
 
         // E = comer                                     
-        if (Input.GetKeyDown(KeyCode.E))
+        if (Input.GetKeyDown(KeyCode.F))
         {
             Eat();
         }
