@@ -95,6 +95,7 @@ public class VisorObjeto : MonoBehaviour, IPointerEnterHandler, IPointerExitHand
 
     public void OnPointerEnter(PointerEventData datos)
     {
+        Debug.Log("Raton encima de " + name);   // PRUEBA
         // Resaltado solo si no hay animacion ni esta ya hecha
         if (animando || yaHecho) return;
         if (spriteResaltado != null) Poner(spriteResaltado);
@@ -108,6 +109,7 @@ public class VisorObjeto : MonoBehaviour, IPointerEnterHandler, IPointerExitHand
 
     public void OnPointerClick(PointerEventData datos)
     {
+        Debug.Log("Click en " + name);          // PRUEBA
         if (!estaAbierto) return;
 
         // Si gira en bucle, otro click lo para
