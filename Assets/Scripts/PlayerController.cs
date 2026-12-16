@@ -223,7 +223,7 @@ public class PlayerController : MonoBehaviour
         }
     }
 
-    // Pasa una dirección a grados
+    // Pasa una direcciï¿½n a grados
     private float GetAngle(Vector2 direction)
     {
         return Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
@@ -307,7 +307,7 @@ public class PlayerController : MonoBehaviour
         UpdateLife();
     }
 
-    // DAÑO //
+    // DAï¿½O //
 
     public void KnockBack(float _knockbackForce, Vector2 _direct)
     {
