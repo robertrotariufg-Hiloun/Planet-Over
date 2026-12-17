@@ -14,7 +14,6 @@ public class PlayerController : MonoBehaviour
     public float maxLife;
     public float currentLife;
     public bool isDead = false;
-    [SerializeField]
     private Text vidaText;
 
     [Header("Ataque")]
@@ -384,6 +383,16 @@ public class PlayerController : MonoBehaviour
         {
             healthBar.UpdateBar(currentLife, maxLife);
         }
+
+        if (vidaText == null)
+        {
+            GameObject obj = GameObject.Find("MaxLife");
+            if (obj != null)
+            {
+                vidaText = obj.GetComponent<Text>();
+            }
+        }
+
         if (vidaText != null)
         {
             vidaText.text = currentLife + "/" + maxLife;

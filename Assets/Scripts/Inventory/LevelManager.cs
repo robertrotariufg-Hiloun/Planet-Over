@@ -62,12 +62,9 @@ public class LevelManager : MonoBehaviour
     [SerializeField] 
     private GameObject panelPausa;
 
-    [SerializeField]
-    [FormerlySerializedAs("espadaText")]
     private Text armaText;
-
-    [SerializeField] 
     private Text armaduraText;
+
     [SerializeField] 
     private GameObject panelLoading;
     [SerializeField] 
@@ -212,6 +209,8 @@ public class LevelManager : MonoBehaviour
 
     public void ActualizarStats()
     {
+        BuscarTextosStats();
+
         if (armaText == null || armaduraText == null)
             return;
 
@@ -600,6 +599,27 @@ public class LevelManager : MonoBehaviour
             if (obj != null)
             {
                 curativosText = obj.GetComponent<Text>();
+            }
+        }
+    }
+
+    private void BuscarTextosStats()
+    {
+        if (armaText == null)
+        {
+            GameObject obj = GameObject.Find("EspadaLVL");
+            if (obj != null)
+            {
+                armaText = obj.GetComponent<Text>();
+            }
+        }
+
+        if (armaduraText == null)
+        {
+            GameObject obj = GameObject.Find("ArmaduraLVL");
+            if (obj != null)
+            {
+                armaduraText = obj.GetComponent<Text>();
             }
         }
     }
