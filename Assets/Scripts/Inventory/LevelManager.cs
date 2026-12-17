@@ -215,14 +215,14 @@ public class LevelManager : MonoBehaviour
         if (armaText == null || armaduraText == null)
             return;
 
-        armaText.text = TextoNivel(armaActual, "LVL 1");        
-        armaduraText.text = TextoNivel(armaduraActual, "LVL 0");
+        armaText.text = TextoNivel(armaActual);
+        armaduraText.text = TextoNivel(armaduraActual);
     }
 
-    private string TextoNivel(Receta actual, string textoInicial)
+    private string TextoNivel(Receta actual)
     {
         if (actual == null)
-            return textoInicial;
+            return "LVL 0";
 
         if (actual.siguienteNivel == null)
             return "MAX LVL";
