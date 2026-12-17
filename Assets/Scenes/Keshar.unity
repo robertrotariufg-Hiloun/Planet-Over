@@ -78415,13 +78415,53 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 1821875701556919675, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 378.63864
+      objectReference: {fileID: 0}
+    - target: {fileID: 5470399537501965453, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5751867782786612873, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: m_Name
       value: 'Canvas '
       objectReference: {fileID: 0}
+    - target: {fileID: 7475981739246540603, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 614.552
+      objectReference: {fileID: 0}
+    - target: {fileID: 7475981739246540603, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 385.198
+      objectReference: {fileID: 0}
+    - target: {fileID: 7475981739246540603, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -0.000014305115
+      objectReference: {fileID: 0}
+    - target: {fileID: 7475981739246540603, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 210.01859
+      objectReference: {fileID: 0}
     - target: {fileID: 8338845317278916377, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8431656495731434108, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_text
+      value: 'PANEL FINAL AQUI SURT ELS QUE HAS ACONSGUIT  O EL QUE PERDS '
+      objectReference: {fileID: 0}
+    - target: {fileID: 8431656495731434108, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_margin.w
+      value: -157.32787
+      objectReference: {fileID: 0}
+    - target: {fileID: 8431656495731434108, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_margin.y
+      value: 0.7716675
+      objectReference: {fileID: 0}
+    - target: {fileID: 8431656495731434108, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_VerticalAlignment
+      value: 256
       objectReference: {fileID: 0}
     - target: {fileID: 8708959552697161021, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: levelManager
@@ -78432,7 +78472,7 @@ PrefabInstance:
     - {fileID: 9117761983880998072, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 250056918539763642, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
-      insertIndex: 6
+      insertIndex: -1
       addedObject: {fileID: 1587381694}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
