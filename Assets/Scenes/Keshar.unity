@@ -78443,13 +78443,33 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 210.01859
       objectReference: {fileID: 0}
+    - target: {fileID: 7990521957217412280, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_fontSize
+      value: 33.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7990521957217412280, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 241c6acceca8b844baad6cbcf60cefc7, type: 2}
+    - target: {fileID: 7990521957217412280, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: -699112959996641730, guid: 241c6acceca8b844baad6cbcf60cefc7, type: 2}
+    - target: {fileID: 7990521957217412280, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8338845317278916377, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8431656495731434108, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: m_text
       value: 'PANEL FINAL AQUI SURT ELS QUE HAS ACONSGUIT  O EL QUE PERDS '
+      objectReference: {fileID: 0}
+    - target: {fileID: 8431656495731434108, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_fontSize
+      value: 36
       objectReference: {fileID: 0}
     - target: {fileID: 8431656495731434108, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: m_margin.w
@@ -78460,13 +78480,57 @@ PrefabInstance:
       value: 0.7716675
       objectReference: {fileID: 0}
     - target: {fileID: 8431656495731434108, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 241c6acceca8b844baad6cbcf60cefc7, type: 2}
+    - target: {fileID: 8431656495731434108, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_fontStyle
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8431656495731434108, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 36
+      objectReference: {fileID: 0}
+    - target: {fileID: 8431656495731434108, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: -699112959996641730, guid: 241c6acceca8b844baad6cbcf60cefc7, type: 2}
+    - target: {fileID: 8431656495731434108, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: m_VerticalAlignment
       value: 256
+      objectReference: {fileID: 0}
+    - target: {fileID: 8431656495731434108, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8694603554136910320, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_fontSize
+      value: 33.55
+      objectReference: {fileID: 0}
+    - target: {fileID: 8694603554136910320, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 241c6acceca8b844baad6cbcf60cefc7, type: 2}
+    - target: {fileID: 8694603554136910320, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: -699112959996641730, guid: 241c6acceca8b844baad6cbcf60cefc7, type: 2}
+    - target: {fileID: 8694603554136910320, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8708959552697161021, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: levelManager
       value: 
       objectReference: {fileID: 7555592523838714505}
+    - target: {fileID: 8989189421880648225, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 241c6acceca8b844baad6cbcf60cefc7, type: 2}
+    - target: {fileID: 8989189421880648225, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: 9117761983880998072, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
