@@ -11,32 +11,49 @@ public class MineralController : MonoBehaviour
 
     [SerializeField, Range(0, 100)] private float secondDropChance = 40f;
     [SerializeField, Range(0, 100)] private float thirdDropChance = 20f;
-    [SerializeField] private float spreadRadius = 0.4f;
+    [SerializeField] private float spreadRadius = 0.8f;
+
+    [Header("EFECTO")]
+    [SerializeField] private GameObject breakEffect;
+
+    private bool isBroken;
 
     public void TakeDamage(float damage)
     {
+        if (isBroken == true)
+        {
+            return;
+        }
+
         hits -= damage;
 
         if (hits <= 0)
         {
+            isBroken = true;
             DropResource();
+            SpawnBreakEffect();
             Destroy(gameObject);
         }
     }
 
+    // DROP //
+
     private void DropResource()
     {
-        if (dropM == null) return;
+        if (dropM == null)
+        {
+            return;
+        }
 
-        // Mínim 1 sempre
+        // Mínimo 1 siempre
         int amount = 1;
 
-        // Possibilitat de 2
+        // Posibilidad de 2
         if (Random.Range(0f, 100f) < secondDropChance)
         {
             amount = 2;
 
-            // Possibilitat de 3 (només si ha sortit el 2n)
+            // Posibilidad de 3 (solo si ha salido el 2º)
             if (Random.Range(0f, 100f) < thirdDropChance)
             {
                 amount = 3;
@@ -53,16 +70,33 @@ public class MineralController : MonoBehaviour
 
     private void SpawnDrop()
     {
-        Vector2 offset = Random.insideUnitCircle * spreadRadius;
-        Vector3 pos = transform.position + (Vector3)offset;
+        // Punto donde caerá el drop
+        Vector2 destino = (Vector2)transform.position + Random.insideUnitCircle * spreadRadius;
 
-        GameObject drop = Instantiate(dropM, pos, Quaternion.identity);
-
+        GameObject drop = Instantiate(dropM, transform.position, Quaternion.identity);
         ResourceDrop resource = drop.GetComponent<ResourceDrop>();
 
-        if (resource != null)
+        if (resource == null)
         {
-            resource.SetResourceType(dropResource);
+            drop.transform.position = destino;
+            return;
         }
+
+        resource.SetResourceType(dropResource);
+
+        // El drop sale disparado desde el mineral y no se puede recoger hasta que aterriza
+        resource.Launch(destino);
+    }
+
+    // EFECTO //
+
+    private void SpawnBreakEffect()
+    {
+        if (breakEffect == null)
+        {
+            return;
+        }
+
+        Instantiate(breakEffect, transform.position, Quaternion.identity);
     }
 }
