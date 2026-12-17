@@ -7667,7 +7667,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3719917286587582886, guid: 42db55a5bb42ce94a90526b49aadff74, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 16.608
+      value: 16.743
       objectReference: {fileID: 0}
     - target: {fileID: 3719917286587582886, guid: 42db55a5bb42ce94a90526b49aadff74, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -8964,7 +8964,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3719917286587582886, guid: 42db55a5bb42ce94a90526b49aadff74, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 13.361
+      value: 13.282
       objectReference: {fileID: 0}
     - target: {fileID: 3719917286587582886, guid: 42db55a5bb42ce94a90526b49aadff74, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -11065,7 +11065,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.15, y: 0.57}
+  m_Size: {x: 0.05, y: 0.57}
   m_EdgeRadius: 0
 --- !u!212 &733138563
 SpriteRenderer:
@@ -11135,7 +11135,7 @@ Transform:
   m_GameObject: {fileID: 733138560}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 13.352, y: 8.165, z: 0}
+  m_LocalPosition: {x: 13.273, y: 8.165, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -12982,7 +12982,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.15, y: 0.57}
+  m_Size: {x: 0.05, y: 0.57}
   m_EdgeRadius: 0
 --- !u!212 &954425990
 SpriteRenderer:
@@ -13052,7 +13052,7 @@ Transform:
   m_GameObject: {fileID: 954425987}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 16.61, y: 8.165, z: 0}
+  m_LocalPosition: {x: 16.745, y: 8.165, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -13136,7 +13136,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.15, y: 0.57}
+  m_Size: {x: 0.05, y: 0.57}
   m_EdgeRadius: 0
 --- !u!212 &965413924
 SpriteRenderer:
@@ -13206,7 +13206,7 @@ Transform:
   m_GameObject: {fileID: 965413921}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 14.04, y: 8.165, z: 0}
+  m_LocalPosition: {x: 14.21, y: 8.165, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -20960,7 +20960,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3719917286587582886, guid: 42db55a5bb42ce94a90526b49aadff74, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 14.049
+      value: 14.219
       objectReference: {fileID: 0}
     - target: {fileID: 3719917286587582886, guid: 42db55a5bb42ce94a90526b49aadff74, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -21444,7 +21444,7 @@ Transform:
   m_GameObject: {fileID: 1568362337}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 15.781, y: 8.165, z: 0}
+  m_LocalPosition: {x: 15.686001, y: 8.165, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -21494,7 +21494,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.15, y: 0.57}
+  m_Size: {x: 0.05, y: 0.57}
   m_EdgeRadius: 0
 --- !u!114 &1568362341
 MonoBehaviour:
@@ -23856,7 +23856,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3719917286587582886, guid: 42db55a5bb42ce94a90526b49aadff74, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 15.78
+      value: 15.685
       objectReference: {fileID: 0}
     - target: {fileID: 3719917286587582886, guid: 42db55a5bb42ce94a90526b49aadff74, type: 3}
       propertyPath: m_AnchoredPosition.y

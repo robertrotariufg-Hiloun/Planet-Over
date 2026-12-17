@@ -3,7 +3,9 @@ using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.EventSystems;
 
-
+// Visor grande de un objeto (grabadora, colgante, insignia...)
+// Va en la Imagen que se ve en pantalla (hija del panel)
+// Flujo: E abre -> raton encima = resaltado -> click = animacion -> E cierra
 public class VisorObjeto : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler, IPointerClickHandler
 {
     [Header("Referencias")]
@@ -19,6 +21,7 @@ public class VisorObjeto : MonoBehaviour, IPointerEnterHandler, IPointerExitHand
     public float fps = 10f;           // fotogramas por segundo
     public bool enBucle = false;      // true = gira sin parar (grabadora), click otra vez para parar
     public AudioClip sonido;          // sonido al hacer click (opcional)
+    public bool reiniciarAlCerrar = true;   // true = al cerrar con E vuelve al principio y se puede repetir
 
     [Header("Tamano")]
     public int escala = 8;            // cuantas veces se agranda el pixel art (siempre entero)
@@ -65,15 +68,16 @@ public class VisorObjeto : MonoBehaviour, IPointerEnterHandler, IPointerExitHand
 
     public void Cerrar()
     {
-        // Si se cierra a mitad de animacion: el bucle se para y lo demas se termina
-        if (animando)
-        {
-            StopAllCoroutines();
-            animando = false;
-            if (enBucle) { fuente.Stop(); }
-            else if (frames.Length > 0) yaHecho = true;
-        }
+        // 1. Paramos la animacion y el sonido
+        StopAllCoroutines();
+        fuente.Stop();
 
+        // 2. Reiniciamos el objeto para poder volver a interactuar (o lo dejamos como estaba)
+        if (reiniciarAlCerrar) yaHecho = false;
+        else if (animando && !enBucle && frames.Length > 0) yaHecho = true;
+        animando = false;
+
+        // 3. Cerramos
         estaAbierto = false;
         frameCierre = Time.frameCount;
         panel.SetActive(false);
@@ -95,7 +99,6 @@ public class VisorObjeto : MonoBehaviour, IPointerEnterHandler, IPointerExitHand
 
     public void OnPointerEnter(PointerEventData datos)
     {
-        Debug.Log("Raton encima de " + name);   // PRUEBA
         // Resaltado solo si no hay animacion ni esta ya hecha
         if (animando || yaHecho) return;
         if (spriteResaltado != null) Poner(spriteResaltado);
@@ -109,8 +112,8 @@ public class VisorObjeto : MonoBehaviour, IPointerEnterHandler, IPointerExitHand
 
     public void OnPointerClick(PointerEventData datos)
     {
-        Debug.Log("Click en " + name);          // PRUEBA
         if (!estaAbierto) return;
+        if (frames.Length == 0) return;    // sin animacion (planta): el click no hace nada
 
         // Si gira en bucle, otro click lo para
         if (animando && enBucle) { Parar(); return; }
