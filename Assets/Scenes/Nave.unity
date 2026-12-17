@@ -7755,31 +7755,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelManager
   gameData:
     inventarioUsuario: []
-    recursos:
-    - tipo: 0
-      cantidad: 0
-      imageObj: {fileID: 8178279115053180029, guid: 208401c2040d0d14f952cb88ba319e9d, type: 3}
-    - tipo: 3
-      cantidad: 0
-      imageObj: {fileID: -3620198189230238202, guid: 60f33e2383be36641a6a297f9b9c809c, type: 3}
-    - tipo: 2
-      cantidad: 0
-      imageObj: {fileID: 4869164582425990548, guid: 81c649d316a81094bb6f89c9050fd34d, type: 3}
-    - tipo: 4
-      cantidad: 0
-      imageObj: {fileID: 0}
-    - tipo: 5
-      cantidad: 0
-      imageObj: {fileID: -12832734619829377, guid: 01fe70f2ebe5ac5418e790091efd771f, type: 3}
-    - tipo: 6
-      cantidad: 0
-      imageObj: {fileID: -8109579547884927295, guid: 69c549a25ad29b84b8f61010239d9dcb, type: 3}
-    - tipo: 7
-      cantidad: 0
-      imageObj: {fileID: 0}
-    - tipo: 1
-      cantidad: 0
-      imageObj: {fileID: 0}
+    recursos: []
   dayDuration: 300
   startHour: 8
   endHour: 23
@@ -7828,8 +7804,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 03627e5371b6e7d43803b310042feec8, type: 2}
   - {fileID: 11400000, guid: 9e386c9e4c8f5214c8b75a5982167267, type: 2}
   - {fileID: 11400000, guid: 11e6671d1673d9342b26ab59c8159683, type: 2}
-  armaActual: {fileID: 0}
-  armaduraActual: {fileID: 0}
+  armaActual: {fileID: 11400000, guid: 432fade17d3e86a4db391ffe429db906, type: 2}
+  armaduraActual: {fileID: 11400000, guid: eeaed14a571d6024cb24891a50eb54d2, type: 2}
   musica: {fileID: 0}
 --- !u!4 &316856850
 Transform:
@@ -22315,7 +22291,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 'LVL1
+  m_Text: 'LVL0
 
 '
 --- !u!222 &1775148603
