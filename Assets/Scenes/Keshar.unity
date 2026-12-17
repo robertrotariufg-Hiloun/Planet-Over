@@ -78416,12 +78416,20 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 0}
     - target: {fileID: 1821875701556919675, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 112.518
+      objectReference: {fileID: 0}
+    - target: {fileID: 1821875701556919675, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 378.63864
+      value: 375.21826
+      objectReference: {fileID: 0}
+    - target: {fileID: 5470399537501965453, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_Name
+      value: Title_txt
       objectReference: {fileID: 0}
     - target: {fileID: 5470399537501965453, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5751867782786612873, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: m_Name
@@ -78441,7 +78449,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7475981739246540603, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 210.01859
+      value: 61.511597
       objectReference: {fileID: 0}
     - target: {fileID: 7990521957217412280, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: m_fontSize
@@ -78461,7 +78469,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8338845317278916377, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8431656495731434108, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: m_text
@@ -78473,7 +78481,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8431656495731434108, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: m_margin.w
-      value: -157.32787
+      value: -2.5015106
       objectReference: {fileID: 0}
     - target: {fileID: 8431656495731434108, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: m_margin.y
@@ -78528,8 +78536,12 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 11400000, guid: 241c6acceca8b844baad6cbcf60cefc7, type: 2}
     - target: {fileID: 8989189421880648225, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: -699112959996641730, guid: 241c6acceca8b844baad6cbcf60cefc7, type: 2}
+    - target: {fileID: 8989189421880648225, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: m_hasFontAssetChanged
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
