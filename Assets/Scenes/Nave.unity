@@ -7755,28 +7755,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelManager
   gameData:
     inventarioUsuario: []
-    recursos:
-    - tipo: 2
-      cantidad: 1
-      imageObj: {fileID: 8399011212269539787, guid: f4a35bd979fb83d4b991bdb51f3a44c3, type: 3}
-    - tipo: 0
-      cantidad: 1
-      imageObj: {fileID: -5719676257119185490, guid: 2675385262d1d4448bc41760f29589de, type: 3}
-    - tipo: 1
-      cantidad: 1
-      imageObj: {fileID: 7349539032573704472, guid: c157cbc16edb28548b9346a5fa5edad2, type: 3}
-    - tipo: 5
-      cantidad: 1
-      imageObj: {fileID: -4906049897235517617, guid: a30f6ceafaceb4047a9b4cd1948a9887, type: 3}
-    - tipo: 3
-      cantidad: 1
-      imageObj: {fileID: 132767616574251543, guid: d3c9dd75cacb2ba4380ee817756bbd6a, type: 3}
-    - tipo: 4
-      cantidad: 1
-      imageObj: {fileID: 7327669571901305930, guid: a618de6ce84ee4b4fa8e81adc1d55c56, type: 3}
-    - tipo: 6
-      cantidad: 1
-      imageObj: {fileID: 21300000, guid: 6f5ff47363fdd084ab717b05820c5032, type: 3}
+    recursos: []
   dayDuration: 300
   startHour: 8
   endHour: 23
@@ -13300,6 +13279,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1030989337}
   - component: {fileID: 1030989336}
+  - component: {fileID: 1030989338}
   m_Layer: 0
   m_Name: omex_tileB_SpaceBase_3x (1)_12
   m_TagString: Untagged
@@ -13381,6 +13361,52 @@ Transform:
   m_Children: []
   m_Father: {fileID: 663813558}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!61 &1030989338
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1030989335}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: -0.32481122}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 0.88, y: 1.3}
+    newSize: {x: 0.88, y: 1.3}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 0.88, y: 0.3661685}
+  m_EdgeRadius: 0
 --- !u!1 &1043273468
 GameObject:
   m_ObjectHideFlags: 0
@@ -13615,6 +13641,11 @@ PrefabInstance:
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3019979810725494598, guid: 4d280bf1bad829c4397d1a4b1c699b4a, type: 3}
   m_PrefabInstance: {fileID: 1075489982}
+  m_PrefabAsset: {fileID: 0}
+--- !u!225 &1087908764 stripped
+CanvasGroup:
+  m_CorrespondingSourceObject: {fileID: 8856759006837199986, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+  m_PrefabInstance: {fileID: 4663475920057462322}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1143701984
 GameObject:
@@ -13941,6 +13972,7 @@ MonoBehaviour:
   panelCrafteo: {fileID: 806203544}
   animator: {fileID: 806203543}
   fondoNegro: {fileID: 2128878308}
+  uiPlayer: {fileID: 1087908764}
   imagenItem: {fileID: 806203542}
   nombreText: {fileID: 2094350744}
   descripcionText: {fileID: 358077914}
@@ -14133,6 +14165,7 @@ MonoBehaviour:
   fps: 0
   enBucle: 0
   sonido: {fileID: 0}
+  reiniciarAlCerrar: 1
   escala: 8
   estaAbierto: 0
   frameCierre: -1
@@ -20297,6 +20330,7 @@ GameObject:
   - component: {fileID: 1396112568}
   - component: {fileID: 1396112567}
   - component: {fileID: 1396112569}
+  - component: {fileID: 1396112570}
   m_Layer: 0
   m_Name: Crafteo
   m_TagString: Crafteo
@@ -20423,6 +20457,52 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   m_Size: {x: 3.5306377, y: 2.6709385}
+  m_EdgeRadius: 0
+--- !u!61 &1396112570
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1396112566}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 0.88, y: 1.54}
+    newSize: {x: 0.88, y: 1.54}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 0.88, y: 1.54}
   m_EdgeRadius: 0
 --- !u!1 &1401958338
 GameObject:
@@ -21257,6 +21337,7 @@ MonoBehaviour:
   fps: 10
   enBucle: 1
   sonido: {fileID: 0}
+  reiniciarAlCerrar: 1
   escala: 10
   estaAbierto: 0
   frameCierre: -1
@@ -22082,6 +22163,7 @@ MonoBehaviour:
   fps: 10
   enBucle: 0
   sonido: {fileID: 0}
+  reiniciarAlCerrar: 1
   escala: 8
   estaAbierto: 0
   frameCierre: -1
@@ -23685,6 +23767,7 @@ MonoBehaviour:
   fps: 10
   enBucle: 0
   sonido: {fileID: 0}
+  reiniciarAlCerrar: 1
   escala: 8
   estaAbierto: 0
   frameCierre: -1
