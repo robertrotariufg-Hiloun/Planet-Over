@@ -3053,7 +3053,6 @@ GameObject:
   - component: {fileID: 1791815193}
   - component: {fileID: 1791815192}
   - component: {fileID: 1791815191}
-  - component: {fileID: 1791815194}
   m_Layer: 5
   m_Name: SelvaraButton
   m_TagString: Untagged
@@ -3162,20 +3161,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1791815189}
   m_CullTransparentMesh: 1
---- !u!114 &1791815194
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1791815189}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7f43431f3864fa742bc5d28a91178799, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlanetaSeleccion
-  escenaDestino: Selvara
-  startsExpedition: 1
 --- !u!1 &1927369613
 GameObject:
   m_ObjectHideFlags: 0

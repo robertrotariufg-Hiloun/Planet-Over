@@ -2,9 +2,9 @@ using System.Collections;
 using TMPro;
 using UnityEngine;
 
-
 public class IntercambioMercader : MonoBehaviour
 {
+    // De mas facil a mas dificil: Piedra, Comida, Plantas, PolvoMetal, Fluorita, Sugilita, Pocion
     public enum Item
     {
         Piedra, Comida, PlantaRoja, PlantaAzul, PlantaCualquiera,
@@ -16,6 +16,8 @@ public class IntercambioMercader : MonoBehaviour
     {
         public Item pides;
         public int cantidadPides = 1;
+        public Item pides2;               // segundo coste (opcional)
+        public int cantidadPides2 = 0;    // 0 = no pide nada mas
         public Item recibes;
         public int cantidadRecibes = 1;
     }
@@ -41,12 +43,9 @@ public class IntercambioMercader : MonoBehaviour
     [SerializeField] private Receta pocion;
 
     [Header("Textos")]
-    [SerializeField, TextArea(1, 3)] 
-    private string preguntaOfertas = "* ¿Qué quieres cambiar?";
-    [SerializeField, TextArea(1, 3)] 
-    private string textoMasOfertas = "* ¿Algo más?";
-    [SerializeField, TextArea(1, 3)] 
-    private string textoVolver = "Volver";
+    [SerializeField, TextArea(1, 3)] private string preguntaOfertas = "* ¿Qué quieres cambiar?";
+    [SerializeField, TextArea(1, 3)] private string textoMasOfertas = "* ¿Algo más?";
+    [SerializeField, TextArea(1, 3)] private string textoVolver = "Volver";
     [SerializeField]
     private string[] tratoHecho =
     {
@@ -55,28 +54,40 @@ public class IntercambioMercader : MonoBehaviour
         "* Buen cambio, viajero.",
     };
 
-   
-    [Header("Ofertas por visita (de mas facil a mas dificil)")]
+
+    [Header("Ofertas por visita")]
     [SerializeField]
-    private ListaOfertas[] listas =
+    private ListaOfertas[] listasOfertas =
     {
         new ListaOfertas { nombre = "Visita 1 (basicas)", ofertas = new[]
         {
-            O(Item.Piedra, 3, Item.Comida, 1),
-            O(Item.Piedra, 5, Item.PlantaRoja, 1),
-            O(Item.Piedra, 8, Item.PolvoMetal, 1),
+            O2(Item.Comida, 1, Item.Piedra, 2, Item.PlantaRoja, 1),
+            O2(Item.PlantaCualquiera, 2, Item.Piedra, 1, Item.PolvoMetal, 1),
+            O(Item.Comida, 4, Item.PlantaAzul, 2),
         }},
-        new ListaOfertas { nombre = "Visita 2 (medias)", ofertas = new[]
+        new ListaOfertas { nombre = "Visita 2 (fluorita)", ofertas = new[]
         {
-            O(Item.Comida, 2, Item.PlantaAzul, 1),
-            O(Item.PlantaCualquiera, 4, Item.Fluorita, 1),
-            O(Item.PolvoMetal, 2, Item.Fluorita, 1),
+            O2(Item.PlantaCualquiera, 2, Item.Comida, 2, Item.Fluorita, 1),
+            O2(Item.PolvoMetal, 2, Item.Comida, 1, Item.Fluorita, 1),
+            O2(Item.Comida, 3, Item.PolvoMetal, 1, Item.Fluorita, 1),
         }},
-        new ListaOfertas { nombre = "Visita 3 (raras)", ofertas = new[]
+        new ListaOfertas { nombre = "Visita 3 (sugilita)", ofertas = new[]
         {
             O(Item.Fluorita, 2, Item.Sugilita, 1),
-            O(Item.PlantaCualquiera, 8, Item.Pocion, 1),
-            O(Item.Fluorita, 3, Item.Pocion, 1),
+            O2(Item.Fluorita, 1, Item.PolvoMetal, 2, Item.Sugilita, 1),
+            O2(Item.Fluorita, 1, Item.PlantaCualquiera, 3, Item.Sugilita, 1),
+        }},
+        new ListaOfertas { nombre = "Visita 4 (pociones)", ofertas = new[]
+        {
+            O2(Item.PlantaCualquiera, 6, Item.Comida, 3, Item.Pocion, 1),
+            O2(Item.Fluorita, 2, Item.PolvoMetal, 2, Item.Pocion, 1),
+            O2(Item.Sugilita, 1, Item.Fluorita, 2, Item.Pocion, 1),
+        }},
+        new ListaOfertas { nombre = "Visita 5 (variadas)", ofertas = new[]
+        {
+            O2(Item.Comida, 2, Item.Piedra, 2, Item.PolvoMetal, 1),
+            O2(Item.PlantaAzul, 2, Item.PolvoMetal, 1, Item.Fluorita, 1),
+            O2(Item.Fluorita, 2, Item.Comida, 3, Item.Pocion, 1),
         }},
     };
 
@@ -87,10 +98,13 @@ public class IntercambioMercader : MonoBehaviour
         return new Oferta { pides = pides, cantidadPides = cp, recibes = recibes, cantidadRecibes = cr };
     }
 
+    static Oferta O2(Item pides, int cp, Item pides2, int cp2, Item recibes, int cr)
+    {
+        return new Oferta { pides = pides, cantidadPides = cp, pides2 = pides2, cantidadPides2 = cp2, recibes = recibes, cantidadRecibes = cr };
+    }
+
     void OnEnable() { if (menuOfertas != null) menuOfertas.AlElegir += AlElegir; }
     void OnDisable() { if (menuOfertas != null) menuOfertas.AlElegir -= AlElegir; }
-
-    
 
     public void Empezar()
     {
@@ -118,7 +132,6 @@ public class IntercambioMercader : MonoBehaviour
 
         lineas[ultima].text = textoVolver;
 
-        
         dialogo.Mostrar(frase);
         while (dialogo.Escribiendo) yield return null;
         menuOfertas.Mostrar();
@@ -152,17 +165,26 @@ public class IntercambioMercader : MonoBehaviour
         Oferta o = ofertas[i];
         string frase;
 
-        int tienes = Cantidad(o.pides);
-        if (tienes >= o.cantidadPides)
+        int faltan1 = Mathf.Max(0, o.cantidadPides - Cantidad(o.pides));
+        int faltan2 = o.cantidadPides2 > 0 ? Mathf.Max(0, o.cantidadPides2 - Cantidad(o.pides2)) : 0;
+
+        if (o.recibes == Item.Pocion && pocion == null)
+        {
+            Debug.LogWarning("IntercambioMercader: falta arrastrar la Receta de la pocion.", this);
+            frase = "* (Falta la Receta de la pocion en el Inspector.)";
+        }
+        else if (faltan1 == 0 && faltan2 == 0)
         {
             Quitar(o.pides, o.cantidadPides);
+            if (o.cantidadPides2 > 0) Quitar(o.pides2, o.cantidadPides2);
             Dar(o.recibes, o.cantidadRecibes);
             frase = tratoHecho[Random.Range(0, tratoHecho.Length)];
         }
         else
         {
-            int faltan = o.cantidadPides - tienes;
-            frase = "* Te faltan " + faltan + " " + Nombre(o.pides, faltan) + ".\n* Vuelve cuando los tengas.";
+            string falta = faltan1 > 0 ? faltan1 + " " + Nombre(o.pides, faltan1)
+                                       : faltan2 + " " + Nombre(o.pides2, faltan2);
+            frase = "* Te faltan " + falta + ".\n* Vuelve cuando los tengas.";
         }
 
         dialogo.Mostrar(frase);
@@ -170,17 +192,19 @@ public class IntercambioMercader : MonoBehaviour
         yield return null;
         while (!EntradaDialogo.Aceptar()) yield return null;
 
+        // 4. Volvemos a las ofertas
         yield return MostrarOfertas(textoMasOfertas);
     }
 
 
     Oferta[] OfertasDeHoy()
     {
-        if (listas == null || listas.Length == 0) return null;
+        if (listasOfertas == null || listasOfertas.Length == 0) return null;
 
+        // Dia 2 -> visita 0, dia 4 -> visita 1, dia 6 -> visita 2...
         int dia = GameManager.Instance != null ? GameManager.Instance.CurrentDay : 2;
         int visita = Mathf.Max(0, dia / 2 - 1);
-        return listas[visita % listas.Length].ofertas;
+        return listasOfertas[visita % listasOfertas.Length].ofertas;
     }
 
 
@@ -204,7 +228,7 @@ public class IntercambioMercader : MonoBehaviour
         GameManager gm = GameManager.Instance;
         if (gm == null) return 0;
 
-        if (item == Item.Pocion) return 0;  
+        if (item == Item.Pocion) return 0;   // las pociones solo se reciben, no se pagan
         if (item == Item.PlantaCualquiera)
             return gm.GetResourceAmount(TipoRecurso.PlantaRoja) + gm.GetResourceAmount(TipoRecurso.PlantaAzul);
 
@@ -218,6 +242,7 @@ public class IntercambioMercader : MonoBehaviour
 
         if (item == Item.PlantaCualquiera)
         {
+            // primero gasta las rojas y luego las azules
             int rojas = Mathf.Min(cantidad, gm.GetResourceAmount(TipoRecurso.PlantaRoja));
             gm.AddResource(TipoRecurso.PlantaRoja, -rojas);
             gm.AddResource(TipoRecurso.PlantaAzul, -(cantidad - rojas));
@@ -235,6 +260,7 @@ public class IntercambioMercader : MonoBehaviour
 
         if (item == Item.Pocion)
         {
+            // las pociones son Recetas de tipo Curacion dentro de inventarioUsuario
             if (pocion == null || gm.Data == null)
             {
                 Debug.LogWarning("IntercambioMercader: falta la Receta de la pocion.", this);
@@ -248,10 +274,14 @@ public class IntercambioMercader : MonoBehaviour
         }
     }
 
+    // ---------- Textos ----------
+
     string TextoOferta(Oferta o)
     {
-        return o.cantidadPides + " " + Nombre(o.pides, o.cantidadPides) + " > " +
-               o.cantidadRecibes + " " + Nombre(o.recibes, o.cantidadRecibes);
+        string coste = o.cantidadPides + " " + Nombre(o.pides, o.cantidadPides);
+        if (o.cantidadPides2 > 0) coste += " + " + o.cantidadPides2 + " " + Nombre(o.pides2, o.cantidadPides2);
+
+        return coste + " > " + o.cantidadRecibes + " " + Nombre(o.recibes, o.cantidadRecibes);
     }
 
     string Nombre(Item item, int n)
@@ -264,7 +294,7 @@ public class IntercambioMercader : MonoBehaviour
             case Item.PlantaRoja: return uno ? "Planta roja" : "Plantas rojas";
             case Item.PlantaAzul: return uno ? "Planta azul" : "Plantas azules";
             case Item.PlantaCualquiera: return uno ? "Planta" : "Plantas";
-            case Item.PolvoMetal: return "Polvo de metal";
+            case Item.PolvoMetal: return "Metal";
             case Item.Fluorita: return uno ? "Fluorita" : "Fluoritas";
             case Item.Sugilita: return uno ? "Sugilita" : "Sugilitas";
             default: return uno ? "Pocion" : "Pociones";
