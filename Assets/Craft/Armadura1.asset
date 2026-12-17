@@ -20,10 +20,10 @@ MonoBehaviour:
   itemName: ARMOR LVL1
   description: Mejora la armadura.
   LVL: LVL 1
-  redPlant: 0
+  redPlant: 1
   bluePlant: 0
-  metal: 1
-  stone: 1
+  metal: 0
+  stone: 0
   fluorita: 0
   sugilita: 0
   siguienteNivel: {fileID: 11400000, guid: af814fce2d4c4a344b3a8434ab7cade9, type: 2}

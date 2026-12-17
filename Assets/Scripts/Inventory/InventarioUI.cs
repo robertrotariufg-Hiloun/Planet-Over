@@ -20,6 +20,10 @@ public class InventarioUI : MonoBehaviour
     [SerializeField]
     private Animator fondoNegro;
 
+    [Header("UI del player")]
+    [SerializeField]
+    private CanvasGroup uiPlayer;
+
     [Header("Info del item seleccionado")]
     public Image imagenItem;
     public Text nombreText;
@@ -87,6 +91,7 @@ public class InventarioUI : MonoBehaviour
         StopAllCoroutines();
         animator.SetBool("Closed", false);
         fondoNegro.SetBool("Closed", false);
+        MostrarUIPlayer(false);
     }
 
     private void Cerrar()
@@ -94,6 +99,7 @@ public class InventarioUI : MonoBehaviour
         animator.SetBool("Closed", true);
         fondoNegro.SetBool("Closed", true);
         StartCoroutine(TiempoClose());
+        MostrarUIPlayer(true);
     }
 
     public void EntrarZonaCrafteo()
@@ -239,6 +245,22 @@ public class InventarioUI : MonoBehaviour
         {
             slot.recetaActual = crafteada;
             slot.boton.interactable = false;
+        }
+    }
+    private void MostrarUIPlayer(bool mostrar)
+    {
+        if (uiPlayer == null)
+        {
+            return;
+        }
+
+        if (mostrar == true)
+        {
+            uiPlayer.alpha = 1f;  
+        }
+        else
+        {
+            uiPlayer.alpha = 0f; 
         }
     }
 }
