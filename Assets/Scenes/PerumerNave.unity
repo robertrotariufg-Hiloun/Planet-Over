@@ -1851,47 +1851,105 @@ MonoBehaviour:
   - '* Trato hecho!'
   - '* Un placer hacer negocios.'
   - '* Buen cambio, viajero.'
-  listas:
+  listasOfertas:
   - nombre: Visita 1 (basicas)
     ofertas:
-    - pides: 0
-      cantidadPides: 3
-      recibes: 1
-      cantidadRecibes: 1
-    - pides: 0
-      cantidadPides: 5
+    - pides: 1
+      cantidadPides: 1
+      pides2: 0
+      cantidadPides2: 2
       recibes: 2
       cantidadRecibes: 1
-    - pides: 0
-      cantidadPides: 8
+    - pides: 4
+      cantidadPides: 2
+      pides2: 0
+      cantidadPides2: 1
       recibes: 5
       cantidadRecibes: 1
-  - nombre: Visita 2 (medias)
-    ofertas:
     - pides: 1
-      cantidadPides: 2
-      recibes: 3
-      cantidadRecibes: 1
-    - pides: 4
       cantidadPides: 4
+      pides2: 0
+      cantidadPides2: 0
+      recibes: 3
+      cantidadRecibes: 2
+  - nombre: Visita 2 (fluorita)
+    ofertas:
+    - pides: 4
+      cantidadPides: 2
+      pides2: 1
+      cantidadPides2: 2
       recibes: 6
       cantidadRecibes: 1
     - pides: 5
       cantidadPides: 2
+      pides2: 1
+      cantidadPides2: 1
       recibes: 6
       cantidadRecibes: 1
-  - nombre: Visita 3 (raras)
+    - pides: 1
+      cantidadPides: 3
+      pides2: 5
+      cantidadPides2: 1
+      recibes: 6
+      cantidadRecibes: 1
+  - nombre: Visita 3 (sugilita)
     ofertas:
     - pides: 6
       cantidadPides: 2
+      pides2: 0
+      cantidadPides2: 0
       recibes: 7
       cantidadRecibes: 1
+    - pides: 6
+      cantidadPides: 1
+      pides2: 5
+      cantidadPides2: 2
+      recibes: 7
+      cantidadRecibes: 1
+    - pides: 6
+      cantidadPides: 1
+      pides2: 4
+      cantidadPides2: 3
+      recibes: 7
+      cantidadRecibes: 1
+  - nombre: Visita 4 (pociones)
+    ofertas:
     - pides: 4
-      cantidadPides: 8
+      cantidadPides: 6
+      pides2: 1
+      cantidadPides2: 3
       recibes: 8
       cantidadRecibes: 1
     - pides: 6
-      cantidadPides: 3
+      cantidadPides: 2
+      pides2: 5
+      cantidadPides2: 2
+      recibes: 8
+      cantidadRecibes: 1
+    - pides: 7
+      cantidadPides: 1
+      pides2: 6
+      cantidadPides2: 2
+      recibes: 8
+      cantidadRecibes: 1
+  - nombre: Visita 5 (variadas)
+    ofertas:
+    - pides: 1
+      cantidadPides: 2
+      pides2: 0
+      cantidadPides2: 2
+      recibes: 5
+      cantidadRecibes: 1
+    - pides: 3
+      cantidadPides: 2
+      pides2: 5
+      cantidadPides2: 1
+      recibes: 6
+      cantidadRecibes: 1
+    - pides: 6
+      cantidadPides: 2
+      pides2: 1
+      cantidadPides2: 3
       recibes: 8
       cantidadRecibes: 1
 --- !u!1 &1908841303
