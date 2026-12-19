@@ -5048,12 +5048,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MineralController
   hits: 3
-  dropM: {fileID: 8017581874617056603, guid: 0c8f7f762edb164499c498fcae2d9bb4, type: 3}
   dropResource: 5
-  secondDropChance: 40
-  thirdDropChance: 20
+  dropPrefabs:
+  - tipo: 5
+    prefab: {fileID: 8017581874617056603, guid: 0c8f7f762edb164499c498fcae2d9bb4, type: 3}
   spreadRadius: 2.5
-  breakEffect: {fileID: 0}
+  breakEffect: {fileID: 1504450755696170024, guid: 79466e336b3c64f49a016eebc9aeb8d8, type: 3}
 --- !u!61 &5159533310955296147
 BoxCollider2D:
   m_ObjectHideFlags: 0

@@ -5048,10 +5048,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MineralController
   hits: 3
-  dropM: {fileID: 2307656036655668394, guid: 9c0e550fc109987448ee7f0710d01112, type: 3}
   dropResource: 4
-  secondDropChance: 40
-  thirdDropChance: 20
+  dropPrefabs:
+  - tipo: 4
+    prefab: {fileID: 2307656036655668394, guid: 9c0e550fc109987448ee7f0710d01112, type: 3}
   spreadRadius: 2.5
   breakEffect: {fileID: 1504450755696170024, guid: 79466e336b3c64f49a016eebc9aeb8d8, type: 3}
 --- !u!61 &3402925906000870311
