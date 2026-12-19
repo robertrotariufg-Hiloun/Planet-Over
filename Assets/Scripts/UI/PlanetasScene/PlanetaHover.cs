@@ -1,6 +1,6 @@
+using DG.Tweening;
 using UnityEngine;
 using UnityEngine.EventSystems;
-
 
 public class PlanetaHover : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler
 {
@@ -12,7 +12,7 @@ public class PlanetaHover : MonoBehaviour, IPointerEnterHandler, IPointerExitHan
     [SerializeField]
     private string nombre;
     [SerializeField]
-    private string funcion;               // texto corto, por ejemplo: Explorar y recolectar
+    private string funcion;
     [SerializeField, TextArea(2, 4)]
     private string descripcion;
     [SerializeField]
@@ -20,7 +20,16 @@ public class PlanetaHover : MonoBehaviour, IPointerEnterHandler, IPointerExitHan
 
     [Header("Órbita")]
     [SerializeField]
-    private PlanetsRotate orbita;                // si lo dejas vacío lo busca solo; la nave no tiene
+    private PlanetsRotate orbita;
+
+    [Header("Busto")]
+    [SerializeField]
+    private string nombreBusto;
+    [SerializeField]
+    private float duracionPop = 0.25f;
+
+    private GameObject busto;
+    private Vector3 escalaBusto;
 
     void Awake()
     {
@@ -28,19 +37,21 @@ public class PlanetaHover : MonoBehaviour, IPointerEnterHandler, IPointerExitHan
         {
             orbita = GetComponentInParent<PlanetsRotate>();
         }
+
+        busto = GameObject.Find(nombreBusto);
+        escalaBusto = busto.transform.localScale;
+        busto.SetActive(false);
     }
 
     public void OnPointerEnter(PointerEventData datos)
     {
-        if (panel == null)
-        {
-            Debug.LogWarning(name + ": falta arrastrar el PanelPlaneta.", this);
-            return;
-        }
-
         panel.Mostrar(nombre, funcion, descripcion, imagen);
 
-        // Parar el planeta (al desactivar el script se queda donde está)
+        busto.transform.DOKill();
+        busto.SetActive(true);
+        busto.transform.localScale = Vector3.zero;
+        busto.transform.DOScale(escalaBusto, duracionPop).SetEase(Ease.OutBack);
+
         if (orbita != null)
         {
             orbita.enabled = false;
@@ -49,25 +60,24 @@ public class PlanetaHover : MonoBehaviour, IPointerEnterHandler, IPointerExitHan
 
     public void OnPointerExit(PointerEventData datos)
     {
-        if (panel != null)
-        {
-            panel.Ocultar();
-        }
+        panel.Ocultar();
 
-        // Que siga girando desde el mismo punto
+        busto.transform.DOKill();
+        busto.transform.DOScale(Vector3.zero, duracionPop * 0.6f).SetEase(Ease.InBack).OnComplete(() => busto.SetActive(false));
+
         if (orbita != null)
         {
             orbita.enabled = true;
         }
     }
 
-    // Si el botón se desactiva con el ratón encima, no dejar nada colgado
     void OnDisable()
     {
-        if (panel != null)
-        {
-            panel.Ocultar();
-        }
+        panel.Ocultar();
+
+        busto.transform.DOKill();
+        busto.transform.localScale = escalaBusto;
+        busto.SetActive(false);
 
         if (orbita != null)
         {
