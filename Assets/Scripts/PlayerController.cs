@@ -124,6 +124,7 @@ public class PlayerController : MonoBehaviour
             return;
         }
 
+
         // Movimiento
         movement.x = Input.GetAxisRaw("Horizontal");
         movement.y = Input.GetAxisRaw("Vertical");
@@ -154,6 +155,11 @@ public class PlayerController : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.F))
         {
             Eat();
+        }
+
+        if (Input.GetKeyDown(KeyCode.K)) 
+        {
+            Cheat();
         }
 
         // Hambre
@@ -222,6 +228,20 @@ public class PlayerController : MonoBehaviour
         Time.timeScale = 1f;
         GameManager.Instance.ResetRun();
         SceneManager.LoadScene("MainMenu");
+    }
+
+    private void Cheat()
+    {
+        foreach(TipoRecurso tipo in Enum.GetValues(typeof(TipoRecurso)))
+        {
+            levelManager.AddItem(tipo, 100);
+        }
+        currentLife = maxLife;
+        UpdateLife();
+
+        currentHunger = maxHunger;
+        starvationtimer = 0f;
+        hungerBar.UpdateBar(currentHunger, maxHunger);
     }
 
     // ATAQUE //
