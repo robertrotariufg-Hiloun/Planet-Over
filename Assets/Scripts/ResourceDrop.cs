@@ -30,7 +30,7 @@ public class ResourceDrop : MonoBehaviour
 
     private void Start()
     {
-        levelManager = GameObject.Find("LevelManager").GetComponent<LevelManager>();
+        levelManager = FindObjectOfType<LevelManager>();
 
         if (resourceType == TipoRecurso.PlantaRoja || resourceType == TipoRecurso.PlantaAzul)
         {
