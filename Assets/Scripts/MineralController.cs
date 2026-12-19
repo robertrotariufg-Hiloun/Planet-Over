@@ -1,16 +1,22 @@
+using System;
 using UnityEngine;
+using Random = UnityEngine.Random;
 
 public class MineralController : MonoBehaviour
 {
+    [Serializable]
+    public class DropPrefab
+    {
+        public TipoRecurso tipo;
+        public GameObject prefab;
+    }
+
     [Header("VIDA")]
     [SerializeField] private float hits = 3f;
 
     [Header("DROP")]
-    [SerializeField] private GameObject dropM;
     [SerializeField] private TipoRecurso dropResource;
-
-    [SerializeField, Range(0, 100)] private float secondDropChance = 40f;
-    [SerializeField, Range(0, 100)] private float thirdDropChance = 20f;
+    [SerializeField] private DropPrefab[] dropPrefabs;
     [SerializeField] private float spreadRadius = 0.8f;
 
     [Header("EFECTO")]
@@ -20,7 +26,7 @@ public class MineralController : MonoBehaviour
 
     public void TakeDamage(float damage)
     {
-        if (isBroken == true)
+        if (isBroken)
         {
             return;
         }
@@ -31,72 +37,42 @@ public class MineralController : MonoBehaviour
         {
             isBroken = true;
             DropResource();
-            SpawnBreakEffect();
+            Instantiate(breakEffect, transform.position, Quaternion.identity);
             Destroy(gameObject);
         }
     }
 
-    // DROP //
-
     private void DropResource()
     {
-        if (dropM == null)
-        {
-            return;
-        }
-
-        // Mínimo 1 siempre
-        int amount = 1;
-
-        // Posibilidad de 2
-        if (Random.Range(0f, 100f) < secondDropChance)
-        {
-            amount = 2;
-
-            // Posibilidad de 3 (solo si ha salido el 2º)
-            if (Random.Range(0f, 100f) < thirdDropChance)
-            {
-                amount = 3;
-            }
-        }
+        TipoRecurso tipo = dropResource == TipoRecurso.Piedra ? TablaProbabilidades.TipoAlPicarPiedra() : dropResource;
+        int amount = TablaProbabilidades.Cantidad(tipo);
+        GameObject prefab = GetPrefab(tipo);
 
         for (int i = 0; i < amount; i++)
         {
-            SpawnDrop();
+            SpawnDrop(prefab, tipo);
         }
-
-        Debug.Log("DROP GENERAT: " + dropResource + " x" + amount);
     }
 
-    private void SpawnDrop()
+    private GameObject GetPrefab(TipoRecurso tipo)
     {
-        // Punto donde caerá el drop
+        foreach (DropPrefab d in dropPrefabs)
+        {
+            if (d.tipo == tipo)
+            {
+                return d.prefab;
+            }
+        }
+
+        return dropPrefabs[0].prefab;
+    }
+
+    private void SpawnDrop(GameObject prefab, TipoRecurso tipo)
+    {
         Vector2 destino = (Vector2)transform.position + Random.insideUnitCircle * spreadRadius;
-
-        GameObject drop = Instantiate(dropM, transform.position, Quaternion.identity);
+        GameObject drop = Instantiate(prefab, transform.position, Quaternion.identity);
         ResourceDrop resource = drop.GetComponent<ResourceDrop>();
-
-        if (resource == null)
-        {
-            drop.transform.position = destino;
-            return;
-        }
-
-        resource.SetResourceType(dropResource);
-
-        // El drop sale disparado desde el mineral y no se puede recoger hasta que aterriza
+        resource.SetResourceType(tipo);
         resource.Launch(destino);
-    }
-
-    // EFECTO //
-
-    private void SpawnBreakEffect()
-    {
-        if (breakEffect == null)
-        {
-            return;
-        }
-
-        Instantiate(breakEffect, transform.position, Quaternion.identity);
     }
 }

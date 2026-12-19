@@ -1311,8 +1311,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fa0a8ee7b5b076f42a12f96db7cfaa5d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpawnRecursos
-  recursosPrefabs:
-  - {fileID: 7894818974236976163, guid: f3a1615a8c4dca94d80b6cfe0845f2d8, type: 3}
+  recursos:
+  - prefab: {fileID: 4121387012867972719, guid: 8828a5dfc48c76d4696e9c9d598d3898, type: 3}
+    probabilidad: 20
+  - prefab: {fileID: 7894818974236976163, guid: f3a1615a8c4dca94d80b6cfe0845f2d8, type: 3}
+    probabilidad: 50
   spawnPoints:
   - {fileID: 1731937985}
   - {fileID: 91987520}

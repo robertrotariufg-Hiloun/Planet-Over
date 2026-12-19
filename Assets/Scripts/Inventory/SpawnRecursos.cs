@@ -1,23 +1,47 @@
+using System;
 using UnityEngine;
+using Random = UnityEngine.Random;
 
 public class SpawnRecursos : MonoBehaviour
 {
-    public GameObject[] recursosPrefabs;
+    [Serializable]
+    public class OpcionSpawn
+    {
+        public GameObject prefab;
+        [Range(0, 100)] public float probabilidad;
+    }
+
+    public OpcionSpawn[] recursos;
     public Transform[] spawnPoints;
 
     void Start()
     {
-        SpawnearRecursos();
+        foreach (Transform punto in spawnPoints)
+        {
+            GameObject prefab = ElegirPrefab();
+
+            if (prefab != null)
+            {
+                Instantiate(prefab, punto.position, punto.rotation);
+            }
+        }
     }
 
-    private void SpawnearRecursos()
+    private GameObject ElegirPrefab()
     {
-        int cantidad = Random.Range(1, spawnPoints.Length + 1);
+        float r = Random.Range(0f, 100f);
+        float acumulado = 0f;
 
-        for (int i = 0; i < cantidad; i++)
+        foreach (OpcionSpawn opcion in recursos)
         {
-            GameObject prefabAleatorio = recursosPrefabs[Random.Range(0, recursosPrefabs.Length)];
-            Instantiate(prefabAleatorio, spawnPoints[i].position, spawnPoints[i].rotation);
+            acumulado += opcion.probabilidad;
+
+            if (r < acumulado)
+            {
+                return opcion.prefab;
+            }
         }
+
+        return null;
     }
 }

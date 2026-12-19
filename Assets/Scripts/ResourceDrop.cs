@@ -16,7 +16,6 @@ public class ResourceDrop : MonoBehaviour
     [Header("Recogida")]
     [SerializeField] private float collectTime = 0.3f;
 
-
     private LevelManager levelManager;
     private bool collected;
     private bool canPickup;
@@ -24,7 +23,6 @@ public class ResourceDrop : MonoBehaviour
 
     public TipoRecurso ResourceType => resourceType;
 
-    // Asigna el recurso desde el enemigo / mineral
     public void SetResourceType(TipoRecurso type)
     {
         resourceType = type;
@@ -32,18 +30,19 @@ public class ResourceDrop : MonoBehaviour
 
     private void Start()
     {
-        levelManager = FindObjectOfType<LevelManager>();
+        levelManager = GameObject.Find("LevelManager").GetComponent<LevelManager>();
 
-        // Si nadie lo ha lanzado (enemigos, escena...) se puede recoger tras el delay
-        if (launching == false)
+        if (resourceType == TipoRecurso.PlantaRoja || resourceType == TipoRecurso.PlantaAzul)
+        {
+            quanty = TablaProbabilidades.Cantidad(resourceType);
+        }
+
+        if (!launching)
         {
             Invoke("EnablePickup", pickupDelay);
         }
     }
 
-    // LANZAMIENTO //
-
-    // Lo manda en arco desde donde está hasta _destino. No se recoge hasta aterrizar
     public void Launch(Vector2 _destino)
     {
         launching = true;
@@ -62,8 +61,6 @@ public class ResourceDrop : MonoBehaviour
         {
             t += Time.deltaTime / launchTime;
             float k = Mathf.Clamp01(t);
-
-            // Sale rápido y frena al caer
             float ease = 1f - (1f - k) * (1f - k);
 
             Vector3 pos = Vector3.Lerp(start, end, ease);
@@ -86,14 +83,11 @@ public class ResourceDrop : MonoBehaviour
         canPickup = true;
     }
 
-    // RECOGIDA //
-
     private void OnTriggerEnter2D(Collider2D other)
     {
         TryCollect(other);
     }
 
-    // Stay: si el drop aterriza encima del jugador también se recoge al acabar el delay
     private void OnTriggerStay2D(Collider2D other)
     {
         TryCollect(other);
@@ -101,7 +95,7 @@ public class ResourceDrop : MonoBehaviour
 
     private void TryCollect(Collider2D other)
     {
-        if (canPickup == false || collected == true)
+        if (!canPickup || collected)
         {
             return;
         }
@@ -113,45 +107,19 @@ public class ResourceDrop : MonoBehaviour
             return;
         }
 
-        if (levelManager == null)
-        {
-            levelManager = FindObjectOfType<LevelManager>();
-        }
-
-        if (levelManager == null)
-        {
-            Debug.LogError("No s'ha trobat el LevelManager!");
-            return;
-        }
-
-                collected = true;
+        collected = true;
         Collect(player.transform);
     }
 
-    // RECOGIDA ANIMADA //
-
-    // Vuela hacia el jugador y se hace pequeño. El item se suma al llegar
     private void Collect(Transform _target)
     {
-        // Ya no puede volver a activar el trigger
-        Collider2D col = GetComponent<Collider2D>();
-
-        if (col != null)
-        {
-            col.enabled = false;
-        }
+        GetComponent<Collider2D>().enabled = false;
 
         Vector3 startPos = transform.position;
         Vector3 startScale = transform.localScale;
 
-        // Se sigue al jugador cada frame por si se mueve durante la animación
         DOVirtual.Float(0f, 1f, collectTime, (float _t) =>
         {
-            if (_target == null)
-            {
-                return;
-            }
-
             transform.position = Vector3.Lerp(startPos, _target.position, _t);
             transform.localScale = Vector3.Lerp(startScale, Vector3.zero, _t);
         })
@@ -160,7 +128,6 @@ public class ResourceDrop : MonoBehaviour
         .OnComplete(() =>
         {
             levelManager.AddItem(resourceType, quanty);
-            Debug.Log("RECURS RECOLLIT: " + resourceType + " x" + quanty);
             Destroy(gameObject);
         });
     }
