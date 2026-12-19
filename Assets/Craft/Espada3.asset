@@ -23,7 +23,7 @@ MonoBehaviour:
   redPlant: 0
   bluePlant: 0
   metal: 1
-  stone: 5
-  fluorita: 2
-  sugilita: 2
+  stone: 10
+  fluorita: 5
+  sugilita: 5
   siguienteNivel: {fileID: 0}

@@ -24,6 +24,6 @@ MonoBehaviour:
   bluePlant: 0
   metal: 0
   stone: 3
-  fluorita: 0
+  fluorita: 1
   sugilita: 0
   siguienteNivel: {fileID: 11400000, guid: af814fce2d4c4a344b3a8434ab7cade9, type: 2}
