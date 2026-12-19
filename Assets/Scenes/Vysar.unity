@@ -4086,11 +4086,11 @@ PrefabInstance:
     - {fileID: 1935088652922771645, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
     - {fileID: 8429262475518452761, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
     m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 250056918539763642, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
-      insertIndex: 0
+    - targetCorrespondingSourceObject: {fileID: 6373621061827979802, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      insertIndex: 6
       addedObject: {fileID: 1158723775}
-    - targetCorrespondingSourceObject: {fileID: 250056918539763642, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
-      insertIndex: -1
+    - targetCorrespondingSourceObject: {fileID: 6373621061827979802, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      insertIndex: 8
       addedObject: {fileID: 2123528037}
     - targetCorrespondingSourceObject: {fileID: 451698787748391616, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       insertIndex: -1
@@ -4128,6 +4128,11 @@ MonoBehaviour:
 --- !u!224 &407458581 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 451698787748391616, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+  m_PrefabInstance: {fileID: 407458578}
+  m_PrefabAsset: {fileID: 0}
+--- !u!224 &407458582 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 6373621061827979802, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
   m_PrefabInstance: {fileID: 407458578}
   m_PrefabAsset: {fileID: 0}
 --- !u!114 &407458584 stripped
@@ -64588,11 +64593,11 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1563828437}
+  m_Father: {fileID: 407458582}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 25, y: 24.400024}
+  m_AnchoredPosition: {x: 25, y: 24.690002}
   m_SizeDelta: {x: 250, y: 250}
   m_Pivot: {x: 0, y: 0}
 --- !u!114 &1158723776
@@ -68030,19 +68035,19 @@ PrefabInstance:
     - target: {fileID: 3641769362145670133, guid: ddd25aa17d84ab844b99a6473c142452, type: 3}
       propertyPath: endDayPanel
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 2123528036}
     - target: {fileID: 3641769362145670133, guid: ddd25aa17d84ab844b99a6473c142452, type: 3}
       propertyPath: continueButton
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1042383108}
     - target: {fileID: 3641769362145670133, guid: ddd25aa17d84ab844b99a6473c142452, type: 3}
       propertyPath: timeExpiredText
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1427668042}
     - target: {fileID: 3641769362145670133, guid: ddd25aa17d84ab844b99a6473c142452, type: 3}
       propertyPath: expeditionSummaryText
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1875359914}
     - target: {fileID: 3641769362145670133, guid: ddd25aa17d84ab844b99a6473c142452, type: 3}
       propertyPath: notificationContainer
       value: 
@@ -79031,11 +79036,11 @@ RectTransform:
   - {fileID: 1427668041}
   - {fileID: 1875359913}
   - {fileID: 1042383107}
-  m_Father: {fileID: 1563828437}
+  m_Father: {fileID: 407458582}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0.28997803}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2123528038
