@@ -282,14 +282,16 @@ public class InventarioUI : MonoBehaviour
 
         if (mostrar == true)
         {
-            uiPlayer.alpha = 1f;  
+            uiPlayer.alpha = 1f;
+            uiPlayer.blocksRaycasts = true;
         }
         else
         {
-            uiPlayer.alpha = 0f; 
+            uiPlayer.alpha = 0f;
+            uiPlayer.blocksRaycasts = false;
         }
     }
 }
-    
+
 
 
