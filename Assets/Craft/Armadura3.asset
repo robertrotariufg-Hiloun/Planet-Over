@@ -22,8 +22,8 @@ MonoBehaviour:
   LVL: LVL 3
   redPlant: 0
   bluePlant: 0
-  metal: 8
-  stone: 15
+  metal: 0
+  stone: 10
   fluorita: 5
-  sugilita: 0
+  sugilita: 5
   siguienteNivel: {fileID: 0}
