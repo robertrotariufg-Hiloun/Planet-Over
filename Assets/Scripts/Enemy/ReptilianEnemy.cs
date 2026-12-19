@@ -58,6 +58,13 @@ public class ReptilianEnemy : MonoBehaviour
     [Header("Mort")]
     [SerializeField] private float deathFadeDuration = 1f;
 
+    [Header("Daño por contacto")]
+    [SerializeField] private float contactDamage = 5f;
+    [SerializeField] private float contactKnockback = 150f;
+    [SerializeField] private float contactCooldown = 1f;
+
+    private float contactTimer;
+
     private Rigidbody2D rb;
     private SpriteRenderer spriteRenderer;
     private Transform player;
@@ -124,6 +131,7 @@ public class ReptilianEnemy : MonoBehaviour
         if (isDead)
             return;
 
+        contactTimer -= Time.deltaTime;
         if (PlayerMuerto())
         {
             player = null;
@@ -399,6 +407,19 @@ public class ReptilianEnemy : MonoBehaviour
 
         Move(direction.normalized);
     }
+    private void OnCollisionStay2D(Collision2D collision)
+    {
+        if (isDead || contactTimer > 0f || !collision.gameObject.CompareTag("Player"))
+            return;
+
+        contactTimer = contactCooldown;
+
+        PlayerController target = collision.gameObject.GetComponent<PlayerController>();
+        Vector2 direction = (collision.transform.position - transform.position).normalized;
+
+        target.TakeDamage(contactDamage);
+        target.KnockBack(contactKnockback, direction);
+    }
 
     private void Move(Vector2 direction)
     {
@@ -476,7 +497,7 @@ public class ReptilianEnemy : MonoBehaviour
         rb.linearVelocity = Vector2.zero;
 
         rb.AddForce(
-            direction.normalized * force,
+            direction.normalized * force * rb.mass,
             ForceMode2D.Impulse
         );
 
