@@ -13222,7 +13222,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 1979434703}
+    m_TransformParent: {fileID: 915154099}
     m_Modifications:
     - target: {fileID: 739005110291736687, guid: 18c8b66f94aa2ad41b6589a1dd1df829, type: 3}
       propertyPath: m_AnchorMax.y
@@ -13290,15 +13290,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2487077642983902613, guid: 18c8b66f94aa2ad41b6589a1dd1df829, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 2487077642983902613, guid: 18c8b66f94aa2ad41b6589a1dd1df829, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 2487077642983902613, guid: 18c8b66f94aa2ad41b6589a1dd1df829, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 2487077642983902613, guid: 18c8b66f94aa2ad41b6589a1dd1df829, type: 3}
       propertyPath: m_AnchoredPosition.x
@@ -24719,11 +24719,6 @@ MonoBehaviour:
   escala: 8
   estaAbierto: 0
   frameCierre: -1
---- !u!224 &1979434703 stripped
-RectTransform:
-  m_CorrespondingSourceObject: {fileID: 250056918539763642, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
-  m_PrefabInstance: {fileID: 4663475920057462322}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1986353319
 GameObject:
   m_ObjectHideFlags: 0
@@ -25893,9 +25888,21 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -28.9
       objectReference: {fileID: 0}
+    - target: {fileID: 5490525824399515213, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_Name
+      value: UI
+      objectReference: {fileID: 0}
+    - target: {fileID: 5490525824399515213, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5751867782786612873, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: m_Name
       value: CanvasPlayer
+      objectReference: {fileID: 0}
+    - target: {fileID: 5751867782786612873, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6110283586782499676, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: m_RaycastTarget
@@ -25993,12 +26000,12 @@ PrefabInstance:
     m_RemovedGameObjects:
     - {fileID: 9179607420467988748, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
     m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 250056918539763642, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 982736915}
     - targetCorrespondingSourceObject: {fileID: 6373621061827979802, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1239312916}
+    - targetCorrespondingSourceObject: {fileID: 6373621061827979802, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 982736915}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
 --- !u!114 &4663475920057462323 stripped

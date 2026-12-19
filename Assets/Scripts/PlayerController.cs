@@ -88,9 +88,12 @@ public class PlayerController : MonoBehaviour
         weapon = GetComponentInChildren<WeaponController>();
         inventario = FindObjectOfType<InventarioUI>();
         mainCamera = Camera.main;
-        Transform padre = GameObject.Find("UI").transform;
-        canvasPause = padre.Find("CanvasPause").gameObject;
-        canvasSettings = padre.Find("CanvasSettings").gameObject;
+        foreach (Canvas c in FindObjectsByType(typeof(Canvas), FindObjectsInactive.Include, FindObjectsSortMode.None))
+        {
+            if (c.name == "CanvasPause") canvasPause = c.gameObject;
+            if (c.name == "CanvasSettings") canvasSettings = c.gameObject;
+        }
+
         canvasPause.SetActive(false);
         canvasSettings.SetActive(false);
 
