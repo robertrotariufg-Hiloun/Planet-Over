@@ -292,6 +292,16 @@ public class LevelManager : MonoBehaviour
             default: return tipo.ToString();
         }
     }
+    public string GetResourceNameByIndex(int indice)
+    {
+        if (gameData == null || gameData.recursos == null ||
+            indice < 0 || indice >= gameData.recursos.Length)
+        {
+            return "";
+        }
+
+        return GetResourceName(gameData.recursos[indice].tipo);
+    }
 
     public int GetCantidad(TipoRecurso tipo)
     {
