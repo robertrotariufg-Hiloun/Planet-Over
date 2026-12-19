@@ -5,10 +5,14 @@ using UnityEngine.UI;
 [RequireComponent(typeof(Button))]
 public class PlanetaSeleccion : MonoBehaviour
 {
-    [SerializeField] 
+    [SerializeField]
     private string escenaDestino;
-    [SerializeField] 
+    [SerializeField]
     public bool startsExpedition = true;
+
+    [Header("Sonidos")]
+    [SerializeField]
+    private AudioClip sonidoElegir;
 
     private void Awake()
     {
@@ -19,10 +23,11 @@ public class PlanetaSeleccion : MonoBehaviour
     {
         if (string.IsNullOrEmpty(escenaDestino))
         {
-           
+
         }
         else
         {
+            Sonar(sonidoElegir);
             SceneFader.LoadScene(escenaDestino);
         }
 
@@ -30,5 +35,11 @@ public class PlanetaSeleccion : MonoBehaviour
         {
             GameManager.Instance.BeginExpedition();
         }
+    }
+
+    private void Sonar(AudioClip clip)
+    {
+        if (clip == null || AudioManager.instance == null) return;
+        AudioManager.instance.PlayUISFX(clip);
     }
 }

@@ -852,6 +852,7 @@ GameObject:
   - component: {fileID: 549661482}
   - component: {fileID: 549661481}
   - component: {fileID: 549661485}
+  - component: {fileID: 549661486}
   m_Layer: 5
   m_Name: Back_Button
   m_TagString: Untagged
@@ -893,6 +894,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlanetaSeleccion
   escenaDestino: Nave
   startsExpedition: 0
+  sonidoElegir: {fileID: 0}
 --- !u!114 &549661482
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -990,6 +992,20 @@ MonoBehaviour:
   escalaHover: 1.08
   escalaPulsado: 0.9
   duracion: 0.12
+--- !u!114 &549661486
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 549661479}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdee82860d253fb48a9df5332ad76be5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SonidoUI
+  sonido: {fileID: 8300000, guid: 38211ceab182c134b8a07863e0bc5681, type: 3}
+  sonarAlAbrir: 0
 --- !u!1 &561111598
 GameObject:
   m_ObjectHideFlags: 0
@@ -1333,6 +1349,53 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 625374587}
   m_CullTransparentMesh: 1
+--- !u!1 &647143184
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 647143186}
+  - component: {fileID: 647143185}
+  m_Layer: 0
+  m_Name: NaveMercaderDia
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &647143185
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 647143184}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98196615c50daa940ab2598f09d32e29, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NaveMercaderDia
+  naveMercader: {fileID: 1394265602}
+  primerDia: 2
+  cadaCuantosDias: 2
+--- !u!4 &647143186
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 647143184}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 236.83939, y: 693.94946, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &767276637
 GameObject:
   m_ObjectHideFlags: 0
@@ -1410,7 +1473,7 @@ GameObject:
   - component: {fileID: 844505820}
   - component: {fileID: 844505821}
   m_Layer: 5
-  m_Name: PanelPlaneta
+  m_Name: PanelPlanetas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1497,6 +1560,8 @@ MonoBehaviour:
   tinteImagen: {r: 0.6, g: 0.95, b: 1, a: 0.95}
   intensidadParpadeo: 0.15
   amplitudFlotacion: 3
+  sonidoEncender: {fileID: 8300000, guid: d6b22858d1394c34091fdf09434ba901, type: 3}
+  sonidoApagar: {fileID: 8300000, guid: e6d57fb7da0bae7479dc027208f9b1b7, type: 3}
 --- !u!114 &844505820
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2178,6 +2243,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlanetaSeleccion
   escenaDestino: TransKeshar
   startsExpedition: 1
+  sonidoElegir: {fileID: 8300000, guid: 3667c8b406c6eb0459a058502ca7abd3, type: 3}
 --- !u!114 &1097822794
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3578,6 +3644,7 @@ GameObject:
   - component: {fileID: 1791815193}
   - component: {fileID: 1791815192}
   - component: {fileID: 1791815191}
+  - component: {fileID: 1791815194}
   m_Layer: 5
   m_Name: SelvaraButton
   m_TagString: Untagged
@@ -3698,6 +3765,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1791815189}
   m_CullTransparentMesh: 1
+--- !u!114 &1791815194
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1791815189}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdee82860d253fb48a9df5332ad76be5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SonidoUI
+  sonido: {fileID: 8300000, guid: 4952550e3c447ad418f60fa486c585d1, type: 3}
+  sonarAlAbrir: 0
 --- !u!1 &1846068651
 GameObject:
   m_ObjectHideFlags: 0
@@ -3844,6 +3925,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlanetaSeleccion
   escenaDestino: TransNave
   startsExpedition: 0
+  sonidoElegir: {fileID: 8300000, guid: 3667c8b406c6eb0459a058502ca7abd3, type: 3}
 --- !u!114 &1927369616
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3942,7 +4024,7 @@ MonoBehaviour:
   nombre: Nave Perumer
   funcion: Intercambio de recursos
   descripcion: Nave de la especie Perumer que ofrece intercambio de recursos.
-  imagen: {fileID: -4496031981160662615, guid: d0e38b0a656d59344ba7a1c32eaaf64d, type: 3}
+  imagen: {fileID: -6302563758487680414, guid: 144a5ff5da5405141b25f027700ca181, type: 3}
   orbita: {fileID: 0}
   nombreBusto: 
   duracionPop: 0.25
@@ -4244,6 +4326,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlanetaSeleccion
   escenaDestino: TransVysar
   startsExpedition: 1
+  sonidoElegir: {fileID: 8300000, guid: 3667c8b406c6eb0459a058502ca7abd3, type: 3}
 --- !u!114 &2109929733
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4371,3 +4454,4 @@ SceneRoots:
   - {fileID: 809984403}
   - {fileID: 1507043704}
   - {fileID: 588395409}
+  - {fileID: 647143186}

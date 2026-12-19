@@ -38,19 +38,29 @@ public class PlanetaHover : MonoBehaviour, IPointerEnterHandler, IPointerExitHan
             orbita = GetComponentInParent<PlanetsRotate>();
         }
 
-        busto = GameObject.Find(nombreBusto);
-        escalaBusto = busto.transform.localScale;
-        busto.SetActive(false);
+        if (!string.IsNullOrEmpty(nombreBusto))
+        {
+            busto = GameObject.Find(nombreBusto);
+        }
+
+        if (busto != null)
+        {
+            escalaBusto = busto.transform.localScale;
+            busto.SetActive(false);
+        }
     }
 
     public void OnPointerEnter(PointerEventData datos)
     {
         panel.Mostrar(nombre, funcion, descripcion, imagen);
 
-        busto.transform.DOKill();
-        busto.SetActive(true);
-        busto.transform.localScale = Vector3.zero;
-        busto.transform.DOScale(escalaBusto, duracionPop).SetEase(Ease.OutBack);
+        if (busto != null)
+        {
+            busto.transform.DOKill();
+            busto.SetActive(true);
+            busto.transform.localScale = Vector3.zero;
+            busto.transform.DOScale(escalaBusto, duracionPop).SetEase(Ease.OutBack);
+        }
 
         if (orbita != null)
         {
@@ -62,8 +72,11 @@ public class PlanetaHover : MonoBehaviour, IPointerEnterHandler, IPointerExitHan
     {
         panel.Ocultar();
 
-        busto.transform.DOKill();
-        busto.transform.DOScale(Vector3.zero, duracionPop * 0.6f).SetEase(Ease.InBack).OnComplete(() => busto.SetActive(false));
+        if (busto != null)
+        {
+            busto.transform.DOKill();
+            busto.transform.DOScale(Vector3.zero, duracionPop * 0.6f).SetEase(Ease.InBack).OnComplete(() => busto.SetActive(false));
+        }
 
         if (orbita != null)
         {
@@ -75,9 +88,12 @@ public class PlanetaHover : MonoBehaviour, IPointerEnterHandler, IPointerExitHan
     {
         panel.Ocultar();
 
-        busto.transform.DOKill();
-        busto.transform.localScale = escalaBusto;
-        busto.SetActive(false);
+        if (busto != null)
+        {
+            busto.transform.DOKill();
+            busto.transform.localScale = escalaBusto;
+            busto.SetActive(false);
+        }
 
         if (orbita != null)
         {
