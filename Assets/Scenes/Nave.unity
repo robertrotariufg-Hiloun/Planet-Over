@@ -6669,22 +6669,22 @@ MonoBehaviour:
     inventarioUsuario: []
     recursos:
     - tipo: 0
-      cantidad: 100
+      cantidad: 0
       imageObj: {fileID: 8178279115053180029, guid: 208401c2040d0d14f952cb88ba319e9d, type: 3}
     - tipo: 3
-      cantidad: 100
+      cantidad: 0
       imageObj: {fileID: -3620198189230238202, guid: 60f33e2383be36641a6a297f9b9c809c, type: 3}
     - tipo: 2
-      cantidad: 100
+      cantidad: 0
       imageObj: {fileID: 4869164582425990548, guid: 81c649d316a81094bb6f89c9050fd34d, type: 3}
     - tipo: 5
-      cantidad: 100
+      cantidad: 0
       imageObj: {fileID: -12832734619829377, guid: 01fe70f2ebe5ac5418e790091efd771f, type: 3}
     - tipo: 4
-      cantidad: 100
+      cantidad: 0
       imageObj: {fileID: -5941117706703828601, guid: aeaddd17f368d134aa9af29aa09ec505, type: 3}
     - tipo: 1
-      cantidad: 100
+      cantidad: 0
       imageObj: {fileID: 4246670466938844370, guid: a32401d9906b4c747bed58a3ab3327e1, type: 3}
     - tipo: 6
       cantidad: 0
@@ -24120,6 +24120,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 362945437476275726, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 67.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 362945437476275726, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -28.9
+      objectReference: {fileID: 0}
     - target: {fileID: 5751867782786612873, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: m_Name
       value: CanvasPlayer
@@ -24127,6 +24135,14 @@ PrefabInstance:
     - target: {fileID: 6110283586782499676, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: m_RaycastTarget
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6338393013416431654, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 63.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 6338393013416431654, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 21
       objectReference: {fileID: 0}
     - target: {fileID: 7172853543739261531, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: m_Name

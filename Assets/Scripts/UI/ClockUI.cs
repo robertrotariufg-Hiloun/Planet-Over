@@ -41,7 +41,7 @@ public class ClockUI : MonoBehaviour
 
         // Actualitza el text del dia
         if (dayText != null)
-            dayText.text = "Dia " + levelManager.GetCurrentDay();
+            dayText.text = "DAY " + levelManager.GetCurrentDay();
 
         // Actualitza l'hora
         if (timeText != null)

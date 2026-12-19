@@ -20,7 +20,7 @@ MonoBehaviour:
   itemName: MAX LIFE
   description: "Vida m\xE1xima. "
   LVL: 
-  redPlant: 10
+  redPlant: 15
   bluePlant: 10
   metal: 0
   stone: 0
