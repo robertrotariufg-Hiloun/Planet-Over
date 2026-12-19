@@ -58,6 +58,6 @@ Material:
     - _TwinkleSpeed: 6.87
     m_Colors:
     - White: {r: 1, g: 1, b: 1, a: 1}
-    - _Color: {r: 0.5702837, g: 0.5640353, b: 0.6132076, a: 1}
+    - _Color: {r: 0.103773594, g: 0.103773594, b: 0.103773594, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

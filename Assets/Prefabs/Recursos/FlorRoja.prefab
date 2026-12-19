@@ -5017,6 +5017,9 @@ MonoBehaviour:
   resourceType: 0
   quanty: 1
   pickupDelay: 1
+  launchTime: 0.45
+  launchHeight: 0.5
+  collectTime: 0.3
 --- !u!114 &1153966416376711202
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5033,8 +5036,8 @@ MonoBehaviour:
   m_LightType: 3
   m_BlendStyleIndex: 0
   m_FalloffIntensity: 0.5
-  m_Color: {r: 1, g: 0.6547325, b: 0.19433957, a: 1}
-  m_Intensity: 0.3
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 0.2
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
   m_ApplyToSortingLayers: 00000000
