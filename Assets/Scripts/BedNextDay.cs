@@ -2,59 +2,41 @@ using UnityEngine;
 
 public class BedNextDay : MonoBehaviour
 {
-    [Header("Configuració")]
-    [SerializeField] private GameObject promptCanvas;
     [SerializeField] private string sceneToLoad;
     [SerializeField] private KeyCode interactKey = KeyCode.E;
-
-    [Header("Recuperació en dormir")]
     [SerializeField] private float lifeRecovery = 10f;
 
+    private GameObject canvasInteract;
+    private PlayerController player;
     private bool playerInside;
-    private bool interactionUsed;
+    private bool slept;
 
     private void Start()
     {
-        if (promptCanvas != null)
-            promptCanvas.SetActive(false);
+        canvasInteract = GameObject.Find("InteractableObjects/Bed/CanvasInteract");
+        canvasInteract.SetActive(false);
     }
 
     private void Update()
     {
-        if (!playerInside || interactionUsed ||
-            !Input.GetKeyDown(interactKey))
+        if (!playerInside || slept || !PuedeDormir() || !Input.GetKeyDown(interactKey))
             return;
 
-        GameManager manager = GameManager.Instance;
+        slept = true;
+        canvasInteract.SetActive(false);
 
-        if (manager == null)
-        {
-            Debug.LogError("BedNextDay: no existeix GameManager.");
-            return;
-        }
+        player.currentLife = Mathf.Min(player.currentLife + lifeRecovery, player.maxLife);
+        player.UpdateLife();
 
-        PlayerController player = FindObjectOfType<PlayerController>();
-
-        if (player != null && !player.isDead)
-        {
-            player.currentLife = Mathf.Min(
-                player.currentLife + lifeRecovery,
-                player.maxLife
-            );
-
-            player.UpdateLife();
-            Debug.Log("Has recuperat " + lifeRecovery + " punts de vida dormint.");
-        }
-        else
-        {
-            Debug.LogWarning("BedNextDay: no s'ha trobat cap jugador viu per recuperar vida.");
-        }
-
-        interactionUsed = true;
-        manager.SleepNextDay();
+        GameManager.Instance.SleepNextDay();
 
         if (!string.IsNullOrEmpty(sceneToLoad))
             SceneFader.LoadScene(sceneToLoad);
+    }
+
+    private bool PuedeDormir()
+    {
+        return GameManager.Instance.ExpeditionDone;
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
@@ -62,21 +44,17 @@ public class BedNextDay : MonoBehaviour
         if (!collision.CompareTag("Player"))
             return;
 
+        player = collision.GetComponentInParent<PlayerController>();
         playerInside = true;
-
-        if (promptCanvas != null)
-            promptCanvas.SetActive(true);
+        canvasInteract.SetActive(!slept && PuedeDormir());
     }
 
-    private void OnTriggerExit2D(Collider2D other)
+    private void OnTriggerExit2D(Collider2D collision)
     {
-        if (!other.CompareTag("Player"))
+        if (!collision.CompareTag("Player"))
             return;
 
         playerInside = false;
-        interactionUsed = false;
-
-        if (promptCanvas != null)
-            promptCanvas.SetActive(false);
+        canvasInteract.SetActive(false);
     }
 }

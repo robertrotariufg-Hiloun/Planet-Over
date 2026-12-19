@@ -46,12 +46,16 @@ public class InventarioUI : MonoBehaviour
     private CraftingManager craftingManager;
     private bool enZonaCrafteo;
 
+    private GameObject canvasInteract;
+
     void Start()
     {
         craftingManager = FindObjectOfType<CraftingManager>();
         animator.SetBool("Closed", true);
         fondoNegro.SetBool("Closed", true);
         panelCrafteo.SetActive(false);
+        canvasInteract = GameObject.Find("InteractableObjects/ZonaCrafteo/CanvasInteract");
+        canvasInteract.SetActive(false);
 
         arma.boton.onClick.AddListener(delegate { MostrarInfo(arma); });
         armadura.boton.onClick.AddListener(delegate { MostrarInfo(armadura); });
@@ -92,6 +96,7 @@ public class InventarioUI : MonoBehaviour
         animator.SetBool("Closed", false);
         fondoNegro.SetBool("Closed", false);
         MostrarUIPlayer(false);
+        canvasInteract.SetActive(false);
     }
 
     private void Cerrar()
@@ -100,16 +105,19 @@ public class InventarioUI : MonoBehaviour
         fondoNegro.SetBool("Closed", true);
         StartCoroutine(TiempoClose());
         MostrarUIPlayer(true);
+        canvasInteract.SetActive(enZonaCrafteo);
     }
 
     public void EntrarZonaCrafteo()
     {
         enZonaCrafteo = true;
+        canvasInteract.SetActive(true);
     }
 
     public void SalirZonaCrafteo()
     {
         enZonaCrafteo = false;
+        canvasInteract.SetActive(false);
 
         if (EstaAbierto() == true)
         {
