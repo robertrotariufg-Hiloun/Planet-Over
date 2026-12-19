@@ -3,6 +3,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using System.Collections;
 using System;
+using UnityEngine.SceneManagement;
 
 public class PlayerController : MonoBehaviour
 {
@@ -64,6 +65,10 @@ public class PlayerController : MonoBehaviour
     private float currentAngle;
     private bool pendingAttack;
 
+    [SerializeField] private GameObject canvasPause;
+    [SerializeField] private GameObject canvasSettings;
+    private bool isPaused = false;
+
     private void Start()
     {
         if (GameManager.Instance != null)
@@ -83,6 +88,11 @@ public class PlayerController : MonoBehaviour
         weapon = GetComponentInChildren<WeaponController>();
         inventario = FindObjectOfType<InventarioUI>();
         mainCamera = Camera.main;
+        Transform padre = GameObject.Find("UI").transform;
+        canvasPause = padre.Find("CanvasPause").gameObject;
+        canvasSettings = padre.Find("CanvasSettings").gameObject;
+        canvasPause.SetActive(false);
+        canvasSettings.SetActive(false);
 
         LoadStats();
         UpdateLife();
@@ -91,6 +101,19 @@ public class PlayerController : MonoBehaviour
 
     private void Update()
     {
+        if(Input.GetKeyDown(KeyCode.Escape))
+        {
+            if (isPaused)
+            {
+                Reanudar();
+            }
+            else
+            {
+                Pausar();
+            }
+        }
+        if (isPaused) return;
+
         if (isDead == true)
         {
             return;
@@ -168,6 +191,37 @@ public class PlayerController : MonoBehaviour
         }
 
         rb.linearVelocity = movement.normalized * speed;
+    }
+    private void Pausar()
+    {
+        isPaused = true;
+        Time.timeScale = 0f;
+        canvasPause.SetActive(true);
+    }
+
+    public void Reanudar()
+    {
+        isPaused = false;
+        Time.timeScale = 1f;
+        canvasPause.SetActive(false);
+        canvasSettings.SetActive(false);
+    }
+
+    public void AbrirOpciones()
+    {
+        canvasPause.SetActive(false);
+        canvasSettings.SetActive(true);
+    }
+    public void CerrarOpciones()
+    {
+        canvasPause.SetActive(true);
+        canvasSettings.SetActive(false);
+    }
+    public void SalirAlMenu()
+    {
+        Time.timeScale = 1f;
+        GameManager.Instance.ResetRun();
+        SceneManager.LoadScene("MainMenu");
     }
 
     // ATAQUE //
