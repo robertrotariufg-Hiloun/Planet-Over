@@ -76,6 +76,15 @@ public class InventarioUI : MonoBehaviour
 
     void Update()
     {
+        if (GameManager.Instance != null && GameManager.Instance.PropulsoresCrafteados)
+        {
+            if (EstaAbierto() == true)
+            {
+                Cerrar();      
+            }
+            return;         
+        }
+
         if (enZonaCrafteo == true && Input.GetKeyDown(KeyCode.E))
         {
             if (EstaAbierto() == true)

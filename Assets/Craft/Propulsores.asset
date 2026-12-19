@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27d75fa3192792444b8dd8dff4674b3d, type: 3}
+  m_Name: Propulsores
+  m_EditorClassIdentifier: Assembly-CSharp::Receta
+  tipo: 4
+  damageBonus: 0
+  armorBonus: 0
+  lifeBonus: 0
+  objectImage: {fileID: -6908033074891328992, guid: 5741e7d37689cb84ca748a72843a42c9, type: 3}
+  itemName: PROPULSORES
+  description: Mejora para poder viajar hasta Selvara.
+  LVL: 
+  redPlant: 0
+  bluePlant: 0
+  metal: 5
+  stone: 20
+  fluorita: 15
+  sugilita: 15
+  siguienteNivel: {fileID: 0}

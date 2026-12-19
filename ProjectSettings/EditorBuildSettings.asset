@@ -32,6 +32,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Keshar.unity
     guid: 56d0fb867827445e3af103789362539f
+  - enabled: 1
+    path: Assets/Scenes/EscenaFinal.unity
+    guid: eb1e801d3de075847852c73918bf0058
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
