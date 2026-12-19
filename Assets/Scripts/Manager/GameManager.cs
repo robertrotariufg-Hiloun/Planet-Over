@@ -24,6 +24,7 @@ public class GameManager : MonoBehaviour
     public Receta ArmaduraActual { get; private set; }
     public float ExtraDamage { get; private set; }
     public float ExtraMaxLife { get; private set; }
+    public bool PropulsoresCrafteados { get; private set; }
 
     public bool HasPlayerStats { get; private set; }
     public float PlayerLife { get; private set; }
@@ -293,6 +294,7 @@ public class GameManager : MonoBehaviour
         ExtraMaxLife = 0f;
         HasPlayerStats = false;
         IsPlayer2 = false;
+        PropulsoresCrafteados = false;
     }
 
     public void FinishExpeditionDay()
@@ -318,6 +320,10 @@ public class GameManager : MonoBehaviour
 
             case TipoCrafteo.VidaMaxima:
                 ExtraMaxLife += receta.lifeBonus;
+                break;
+
+            case TipoCrafteo.Propulsores:                  
+                PropulsoresCrafteados = true;
                 break;
         }
     }

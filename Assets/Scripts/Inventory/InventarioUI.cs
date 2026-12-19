@@ -41,6 +41,8 @@ public class InventarioUI : MonoBehaviour
     private SlotCrafteo curacion;
     [SerializeField] 
     private SlotCrafteo vidaMaxima;
+    [SerializeField]
+    private SlotCrafteo propulsores;
 
     private SlotCrafteo seleccionado;
     private CraftingManager craftingManager;
@@ -61,6 +63,7 @@ public class InventarioUI : MonoBehaviour
         armadura.boton.onClick.AddListener(delegate { MostrarInfo(armadura); });
         curacion.boton.onClick.AddListener(delegate { MostrarInfo(curacion); });
         vidaMaxima.boton.onClick.AddListener(delegate { MostrarInfo(vidaMaxima); });
+        propulsores.boton.onClick.AddListener(delegate { MostrarInfo(propulsores); });
 
         CargarProgreso();
 
@@ -68,6 +71,7 @@ public class InventarioUI : MonoBehaviour
         RefrescarSlot(armadura);
         RefrescarSlot(curacion);
         RefrescarSlot(vidaMaxima);
+        RefrescarSlot(propulsores);
     }
 
     void Update()
@@ -200,7 +204,7 @@ public class InventarioUI : MonoBehaviour
             MostrarInfo(seleccionado);
         }
         else if (receta.tipo == TipoCrafteo.MejoraArma || receta.tipo == TipoCrafteo.MejoraArmadura
-                 || receta.tipo == TipoCrafteo.VidaMaxima)
+                 || receta.tipo == TipoCrafteo.VidaMaxima || receta.tipo == TipoCrafteo.Propulsores)
         {
             nombreBoton.text = "MAX LVL";
             craftButton.interactable = false;
@@ -240,6 +244,11 @@ public class InventarioUI : MonoBehaviour
         if (gm.ExtraMaxLife > 0)
         {
             vidaMaxima.boton.interactable = false;
+        }
+
+        if (gm.PropulsoresCrafteados)                
+        {
+            propulsores.boton.interactable = false;
         }
     }
 

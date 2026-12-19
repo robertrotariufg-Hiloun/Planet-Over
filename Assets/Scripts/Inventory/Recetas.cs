@@ -5,7 +5,8 @@ public enum TipoCrafteo
     MejoraArma,
     MejoraArmadura,
     Curacion,
-    VidaMaxima
+    VidaMaxima,
+    Propulsores
 }
 
 [CreateAssetMenu(fileName = "Receta", menuName = "Crafting/Receta")]
