@@ -3,15 +3,13 @@ using UnityEngine.EventSystems;
 using UnityEngine.UI;
 using TMPro;
 
-// Ponlo en un boton, toggle, desplegable o slider: suena un sonido de interfaz al usarlo
-//  - Button:     al hacer click
-//  - Toggle:     al marcar / desmarcar
-//  - Desplegable: al elegir una opcion (y al abrirlo, si marcas "Sonar Al Abrir")
-//  - Slider:     al soltarlo
+
 public class SonidoUI : MonoBehaviour, IPointerClickHandler, IPointerUpHandler
 {
-    [SerializeField] private AudioClip sonido;          // el sonido que sonara
-    [SerializeField] private bool sonarAlAbrir = false; // solo para desplegables
+    [SerializeField] 
+    private AudioClip sonido;          // el sonido que sonara
+    [SerializeField] 
+    private bool sonarAlAbrir = false; // solo para desplegables
 
     private Button boton;
     private Toggle toggle;
@@ -43,13 +41,11 @@ public class SonidoUI : MonoBehaviour, IPointerClickHandler, IPointerUpHandler
         }
     }
 
-    // click sobre el desplegable (abrirlo)
     public void OnPointerClick(PointerEventData eventData)
     {
         if (desplegable != null && sonarAlAbrir) Sonar();
     }
 
-    // soltar el slider
     public void OnPointerUp(PointerEventData eventData)
     {
         if (slider != null) Sonar();
