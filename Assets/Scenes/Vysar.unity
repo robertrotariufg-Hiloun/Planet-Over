@@ -4077,6 +4077,14 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
     - target: {fileID: 8708959552697161021, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: dayText
+      value: 
+      objectReference: {fileID: 778548672}
+    - target: {fileID: 8708959552697161021, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: timeText
+      value: 
+      objectReference: {fileID: 1308437752}
+    - target: {fileID: 8708959552697161021, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: levelManager
       value: 
       objectReference: {fileID: 389136421}
@@ -6141,8 +6149,7 @@ Transform:
   m_LocalPosition: {x: 960, y: 540, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1972381006}
+  m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &577720046
@@ -62906,7 +62913,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1004682765
 RectTransform:
   m_ObjectHideFlags: 0
@@ -62920,8 +62927,8 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2146061559}
-  - {fileID: 550337918}
   - {fileID: 1824854311}
+  - {fileID: 550337918}
   m_Father: {fileID: 13073006}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0}
@@ -78282,11 +78289,11 @@ Transform:
   m_GameObject: {fileID: 1972381003}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -963.57, y: -539.54, z: 0}
+  m_LocalPosition: {x: -3.5700073, y: 0.46002197, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 571294464}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1985158620
 GameObject:
@@ -79878,6 +79885,7 @@ SceneRoots:
   - {fileID: 2139143433}
   - {fileID: 1331614977776179180}
   - {fileID: 1380017011}
+  - {fileID: 1972381006}
   - {fileID: 571294464}
   - {fileID: 551105812}
   - {fileID: 238766230}

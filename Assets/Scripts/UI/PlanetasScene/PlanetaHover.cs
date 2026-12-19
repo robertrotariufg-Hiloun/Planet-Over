@@ -37,8 +37,16 @@ public class PlanetaHover : MonoBehaviour, IPointerEnterHandler, IPointerExitHan
         {
             orbita = GetComponentInParent<PlanetsRotate>();
         }
+        if (string.IsNullOrEmpty(nombreBusto))
+        {
+            busto = new GameObject("BustoVacio");
+            busto.transform.SetParent(transform);
+        }
+        else
+        {
+            busto = GameObject.Find(nombreBusto);
+        }
 
-        busto = GameObject.Find(nombreBusto);
         escalaBusto = busto.transform.localScale;
         busto.SetActive(false);
     }

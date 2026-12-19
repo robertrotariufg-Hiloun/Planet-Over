@@ -13758,6 +13758,14 @@ PrefabInstance:
       propertyPath: isPlayer2
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 1200236786290199849, guid: b9bd6d2b14d3a5a4da57d4132c89dadc, type: 3}
+      propertyPath: canvasPause
+      value: 
+      objectReference: {fileID: 1239312915}
+    - target: {fileID: 1200236786290199849, guid: b9bd6d2b14d3a5a4da57d4132c89dadc, type: 3}
+      propertyPath: canvasSettings
+      value: 
+      objectReference: {fileID: 1817695851}
     - target: {fileID: 4702316638368623139, guid: b9bd6d2b14d3a5a4da57d4132c89dadc, type: 3}
       propertyPath: m_Name
       value: Player2
@@ -13860,9 +13868,17 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1143701986}
     - target: {fileID: 5124436356220674524, guid: 4d280bf1bad829c4397d1a4b1c699b4a, type: 3}
+      propertyPath: canvasPause
+      value: 
+      objectReference: {fileID: 1239312915}
+    - target: {fileID: 5124436356220674524, guid: 4d280bf1bad829c4397d1a4b1c699b4a, type: 3}
       propertyPath: currentHunger
       value: 100
       objectReference: {fileID: 0}
+    - target: {fileID: 5124436356220674524, guid: 4d280bf1bad829c4397d1a4b1c699b4a, type: 3}
+      propertyPath: canvasSettings
+      value: 
+      objectReference: {fileID: 1817695851}
     - target: {fileID: 7828018753371482090, guid: 4d280bf1bad829c4397d1a4b1c699b4a, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.54
@@ -23071,6 +23087,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 663813558}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1817695851 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3092803895652993385, guid: 18c8b66f94aa2ad41b6589a1dd1df829, type: 3}
+  m_PrefabInstance: {fileID: 982736914}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1820826547
 GameObject:
   m_ObjectHideFlags: 0

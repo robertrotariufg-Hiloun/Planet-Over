@@ -80654,6 +80654,14 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8708959552697161021, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: dayText
+      value: 
+      objectReference: {fileID: 491001554}
+    - target: {fileID: 8708959552697161021, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
+      propertyPath: timeText
+      value: 
+      objectReference: {fileID: 1100225396}
+    - target: {fileID: 8708959552697161021, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: levelManager
       value: 
       objectReference: {fileID: 7555592523838714505}
