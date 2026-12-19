@@ -4,11 +4,20 @@ using UnityEngine.InputSystem;
 public class VentanalController : MonoBehaviour
 {
     [Header("Configuració")]
-    [SerializeField] private GameObject promptCanvas;
-    [SerializeField] private string sceneToLoad;
-    [SerializeField] private KeyCode interactKey = KeyCode.E;
-    [SerializeField] private bool isEscapePoint = false;
-    [SerializeField] private bool disableAfterExpedition = false;
+    [SerializeField] 
+    private GameObject promptCanvas;
+    [SerializeField] 
+    private string sceneToLoad;
+    [SerializeField] 
+    private KeyCode interactKey = KeyCode.E;
+    [SerializeField] 
+    private bool isEscapePoint = false;
+    [SerializeField] 
+    private bool disableAfterExpedition = false;
+
+    [Header("Propulsores")]                             
+    [SerializeField]
+    private string sceneWithPropulsores;
 
     private bool playerInside;
     private bool interactionUsed;
@@ -29,7 +38,7 @@ public class VentanalController : MonoBehaviour
 
         // Només bloqueja aquest ventanal si s'ha completat una expedició.
         if (disableAfterExpedition && GameManager.Instance != null &&
-            GameManager.Instance.ExpeditionDone)
+            GameManager.Instance.ExpeditionDone && TienePropulsores() == false)
         {
             if (promptCanvas != null)
                 promptCanvas.SetActive(false);
@@ -56,16 +65,30 @@ public class VentanalController : MonoBehaviour
             }
             else
             {
-                if (string.IsNullOrEmpty(sceneToLoad))
+                string destino = sceneToLoad;
+
+                if (TienePropulsores() == true)
+                {
+                    destino = sceneWithPropulsores;
+                }
+
+                if (string.IsNullOrEmpty(destino))
                 {
                     Debug.LogWarning(name + ": falta indicar l'escena de destí.", this);
                     return;
                 }
 
                 interactionUsed = true;
-                SceneFader.LoadScene(sceneToLoad);
+                SceneFader.LoadScene(destino);         
             }
         }
+    }
+
+    private bool TienePropulsores()
+    {
+        return GameManager.Instance != null
+            && GameManager.Instance.PropulsoresCrafteados
+            && string.IsNullOrEmpty(sceneWithPropulsores) == false;
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
@@ -78,7 +101,7 @@ public class VentanalController : MonoBehaviour
         bool expeditionAlreadyDone =
             GameManager.Instance != null && GameManager.Instance.ExpeditionDone;
 
-        if (disableAfterExpedition && expeditionAlreadyDone)
+        if (disableAfterExpedition && expeditionAlreadyDone && TienePropulsores() == false)
         {
             if (promptCanvas != null)
                 promptCanvas.SetActive(false);

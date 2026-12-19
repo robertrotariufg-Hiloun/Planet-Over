@@ -5,6 +5,7 @@ public class CraftingManager : MonoBehaviour
 {
     public LevelManager levelManager;
     public PlayerController player;
+    public GameObject propulsoresText;
     public GameObject errorText;
 
     [SerializeField]
@@ -15,6 +16,11 @@ public class CraftingManager : MonoBehaviour
     void Start()
     {
         player = FindObjectOfType<PlayerController>();
+
+        if (GameManager.Instance != null && GameManager.Instance.PropulsoresCrafteados && propulsoresText != null)
+        {
+            propulsoresText.SetActive(true);
+        }
     }
 
     public bool Craft(Receta receta)
@@ -48,6 +54,13 @@ public class CraftingManager : MonoBehaviour
             case TipoCrafteo.VidaMaxima:
                 player.maxLife += receta.lifeBonus;
                 player.UpdateLife();
+                break;
+
+            case TipoCrafteo.Propulsores:            
+                if (propulsoresText != null)
+                {
+                    propulsoresText.SetActive(true);
+                }
                 break;
         }
 
