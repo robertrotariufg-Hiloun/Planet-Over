@@ -12,19 +12,19 @@ public class TiendaMercader : MonoBehaviour
     }
 
     [Header("Referencias")]
-    [SerializeField] 
+    [SerializeField]
     private GestorDialogo dialogo;
-    [SerializeField] 
+    [SerializeField]
     private PreMenuOpciones menu;
 
     [Header("Textos")]
-    [SerializeField, TextArea(2, 5)] 
+    [SerializeField, TextArea(2, 5)]
     private string saludo = "* ¡Eh, viajero! Bienvenido a mi puesto.\n* Mercancía de mil mundos.";
-    [SerializeField, TextArea(2, 5)] 
+    [SerializeField, TextArea(2, 5)]
     private string preguntaMenu = "* ¿Algo más?";
-    [SerializeField, TextArea(2, 5)] 
+    [SerializeField, TextArea(2, 5)]
     private string textoIntercambio = "* (Aquí irá el intercambio.)";
-    [SerializeField, TextArea(2, 5)] 
+    [SerializeField, TextArea(2, 5)]
     private string despedida = "* ¡Buen viaje, viajero!";
 
     [SerializeField]
@@ -37,6 +37,10 @@ public class TiendaMercader : MonoBehaviour
     [Header("Salida")]
     [SerializeField] private string escenaNave;
 
+    [Header("Sonidos")]
+    [SerializeField] private AudioClip sonidoEntrar;
+    [SerializeField] private AudioClip sonidoSalir;
+
     [Header("Enlace para el intercambio (siguiente paso)")]
     public UnityEvent alIntercambiar;
 
@@ -47,13 +51,13 @@ public class TiendaMercader : MonoBehaviour
 
     private IEnumerator Start()
     {
+        Sonar(sonidoEntrar);
         menu.Ocultar();
         dialogo.Mostrar(saludo);
         yield return EsperarFinTexto();
         menu.Mostrar();
     }
 
-    // orden del menú: 0 Hablar, 1 Intercambiar, 2 Volver a la nave
     private void AlElegirOpcion(int opcion) => StartCoroutine(Ejecutar(opcion));
 
     private IEnumerator Ejecutar(int opcion)
@@ -68,7 +72,7 @@ public class TiendaMercader : MonoBehaviour
             case 1:
                 if (alIntercambiar.GetPersistentEventCount() > 0)
                 {
-                    alIntercambiar.Invoke();   // el sistema de intercambio llamará a VolverAlMenu()
+                    alIntercambiar.Invoke();
                     yield break;
                 }
                 dialogo.Mostrar(textoIntercambio);
@@ -113,6 +117,8 @@ public class TiendaMercader : MonoBehaviour
         yield return EsperarFinTexto();
         yield return EsperarAceptar();
 
+        Sonar(sonidoSalir);
+
         if (string.IsNullOrEmpty(escenaNave))
             Debug.LogWarning("Falta el nombre de la escena de la nave.", this);
         else
@@ -128,5 +134,11 @@ public class TiendaMercader : MonoBehaviour
     {
         yield return null;
         while (!EntradaDialogo.Aceptar()) yield return null;
+    }
+
+    private void Sonar(AudioClip clip)
+    {
+        if (clip == null || AudioManager.instance == null) return;
+        AudioManager.instance.PlayUISFX(clip);
     }
 }

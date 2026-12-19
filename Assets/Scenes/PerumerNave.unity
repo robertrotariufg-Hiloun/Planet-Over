@@ -241,7 +241,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GestorDialogo
   texto: {fileID: 1977125200}
   fuente: {fileID: 0}
-  sonidoLetra: {fileID: 0}
+  sonidoLetra: {fileID: 8300000, guid: 7d8e4cee862791343813b1f347cfbad0, type: 3}
   segundosPorLetra: 0.035
   pausaPuntuacion: 0.25
   saludoInicial: 
@@ -276,6 +276,8 @@ MonoBehaviour:
     - '* La nave aguanta de milagro, como yo.'
     - '* Pero mientras queden estrellas, seguire.'
   escenaNave: Nave
+  sonidoEntrar: {fileID: 8300000, guid: b3a1002de2084924b889d61a6b3c0d68, type: 3}
+  sonidoSalir: {fileID: 8300000, guid: 0eb16a4405c531a4aa4f0b94c68ce38f, type: 3}
   alIntercambiar:
     m_PersistentCalls:
       m_Calls:
@@ -442,6 +444,8 @@ MonoBehaviour:
   cursor: {fileID: 2102501700}
   colorNormal: {r: 1, g: 1, b: 1, a: 1}
   colorSeleccion: {r: 1, g: 0.9, b: 0.2, a: 1}
+  sonidoMover: {fileID: 8300000, guid: 29a6a64cc0b526f468c35341a02dde13, type: 3}
+  sonidoConfirmar: {fileID: 8300000, guid: febb63edda325f64c84257617571c004, type: 3}
 --- !u!1 &625800864
 GameObject:
   m_ObjectHideFlags: 0
@@ -1397,6 +1401,8 @@ MonoBehaviour:
   cursor: {fileID: 7418362}
   colorNormal: {r: 1, g: 1, b: 1, a: 1}
   colorSeleccion: {r: 1, g: 0.9, b: 0.2, a: 1}
+  sonidoMover: {fileID: 8300000, guid: 29a6a64cc0b526f468c35341a02dde13, type: 3}
+  sonidoConfirmar: {fileID: 8300000, guid: febb63edda325f64c84257617571c004, type: 3}
 --- !u!1 &1632241043
 GameObject:
   m_ObjectHideFlags: 0
@@ -1844,6 +1850,8 @@ MonoBehaviour:
   - {fileID: 1908841305}
   - {fileID: 1632241045}
   pocion: {fileID: 11400000, guid: 11e6671d1673d9342b26ab59c8159683, type: 2}
+  sonidoHecho: {fileID: 8300000, guid: 6c6dd635ae534e04b8f3d3ce92286126, type: 3}
+  sonidoFallo: {fileID: 8300000, guid: a7c750b58ffa72442a562ccac24bf96a, type: 3}
   preguntaOfertas: '* Que quieres cambiar?'
   textoMasOfertas: '* Algo mas?'
   textoVolver: Volver

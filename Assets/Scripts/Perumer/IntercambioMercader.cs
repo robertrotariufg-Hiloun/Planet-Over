@@ -4,7 +4,6 @@ using UnityEngine;
 
 public class IntercambioMercader : MonoBehaviour
 {
-    // De mas facil a mas dificil: Piedra, Comida, Plantas, PolvoMetal, Fluorita, Sugilita, Pocion
     public enum Item
     {
         Piedra, Comida, PlantaRoja, PlantaAzul, PlantaCualquiera,
@@ -26,7 +25,7 @@ public class IntercambioMercader : MonoBehaviour
     public class ListaOfertas
     {
         public string nombre;
-        public Oferta[] ofertas;   // tantas como lineas del menu menos 1 (la ultima linea es "Volver")
+        public Oferta[] ofertas;   
     }
 
     [Header("Referencias")]
@@ -35,17 +34,27 @@ public class IntercambioMercader : MonoBehaviour
     [SerializeField] 
     private GestorDialogo dialogo;
     [SerializeField] 
-    private PreMenuOpciones menuOfertas;   // menu nuevo, con las lineas de abajo
+    private PreMenuOpciones menuOfertas;   
     [SerializeField] 
-    private TMP_Text[] lineas;             // los mismos textos que usa menuOfertas (la ultima = Volver)
+    private TMP_Text[] lineas;             
 
     [Header("Pocion (la Receta de tipo Curacion)")]
     [SerializeField] private Receta pocion;
 
+    
+    [Header("Sonidos")]
+    [SerializeField] 
+    private AudioClip sonidoHecho;   
+    [SerializeField] 
+    private AudioClip sonidoFallo;    
+
     [Header("Textos")]
-    [SerializeField, TextArea(1, 3)] private string preguntaOfertas = "* ¿Qué quieres cambiar?";
-    [SerializeField, TextArea(1, 3)] private string textoMasOfertas = "* ¿Algo más?";
-    [SerializeField, TextArea(1, 3)] private string textoVolver = "Volver";
+    [SerializeField, TextArea(1, 3)] 
+    private string preguntaOfertas = "* ¿Qué quieres cambiar?";
+    [SerializeField, TextArea(1, 3)] 
+    private string textoMasOfertas = "* ¿Algo más?";
+    [SerializeField, TextArea(1, 3)] 
+    private string textoVolver = "Volver";
     [SerializeField]
     private string[] tratoHecho =
     {
@@ -53,7 +62,6 @@ public class IntercambioMercader : MonoBehaviour
         "* Un placer hacer negocios.",
         "* Buen cambio, viajero.",
     };
-
 
     [Header("Ofertas por visita")]
     [SerializeField]
@@ -93,6 +101,7 @@ public class IntercambioMercader : MonoBehaviour
 
     bool activo;
 
+    
     static Oferta O(Item pides, int cp, Item recibes, int cr)
     {
         return new Oferta { pides = pides, cantidadPides = cp, recibes = recibes, cantidadRecibes = cr };
@@ -105,6 +114,8 @@ public class IntercambioMercader : MonoBehaviour
 
     void OnEnable() { if (menuOfertas != null) menuOfertas.AlElegir += AlElegir; }
     void OnDisable() { if (menuOfertas != null) menuOfertas.AlElegir -= AlElegir; }
+
+  
 
     public void Empezar()
     {
@@ -120,10 +131,13 @@ public class IntercambioMercader : MonoBehaviour
         StartCoroutine(MostrarOfertas(preguntaOfertas));
     }
 
+
+
     IEnumerator MostrarOfertas(string frase)
     {
-        yield return null;   // esperamos un frame para no recoger la pulsacion anterior
+        yield return null;  
 
+      
         Oferta[] ofertas = OfertasDeHoy();
         int ultima = lineas.Length - 1;
 
@@ -132,6 +146,7 @@ public class IntercambioMercader : MonoBehaviour
 
         lineas[ultima].text = textoVolver;
 
+       
         dialogo.Mostrar(frase);
         while (dialogo.Escribiendo) yield return null;
         menuOfertas.Mostrar();
@@ -146,8 +161,9 @@ public class IntercambioMercader : MonoBehaviour
     IEnumerator Elegir(int i)
     {
         menuOfertas.Ocultar();
-        yield return null;   // un frame, para que el texto no se salte con la misma pulsacion
+        yield return null;   
 
+      
         if (i == lineas.Length - 1)
         {
             activo = false;
@@ -155,6 +171,7 @@ public class IntercambioMercader : MonoBehaviour
             yield break;
         }
 
+       
         Oferta[] ofertas = OfertasDeHoy();
         if (ofertas == null || i >= ofertas.Length)
         {
@@ -165,11 +182,13 @@ public class IntercambioMercader : MonoBehaviour
         Oferta o = ofertas[i];
         string frase;
 
+        
         int faltan1 = Mathf.Max(0, o.cantidadPides - Cantidad(o.pides));
         int faltan2 = o.cantidadPides2 > 0 ? Mathf.Max(0, o.cantidadPides2 - Cantidad(o.pides2)) : 0;
 
         if (o.recibes == Item.Pocion && pocion == null)
         {
+            
             Debug.LogWarning("IntercambioMercader: falta arrastrar la Receta de la pocion.", this);
             frase = "* (Falta la Receta de la pocion en el Inspector.)";
         }
@@ -178,6 +197,7 @@ public class IntercambioMercader : MonoBehaviour
             Quitar(o.pides, o.cantidadPides);
             if (o.cantidadPides2 > 0) Quitar(o.pides2, o.cantidadPides2);
             Dar(o.recibes, o.cantidadRecibes);
+            Sonar(sonidoHecho);                       // NUEVO 2
             frase = tratoHecho[Random.Range(0, tratoHecho.Length)];
         }
         else
@@ -185,6 +205,7 @@ public class IntercambioMercader : MonoBehaviour
             string falta = faltan1 > 0 ? faltan1 + " " + Nombre(o.pides, faltan1)
                                        : faltan2 + " " + Nombre(o.pides2, faltan2);
             frase = "* Te faltan " + falta + ".\n* Vuelve cuando los tengas.";
+            Sonar(sonidoFallo);                       // NUEVO 2
         }
 
         dialogo.Mostrar(frase);
@@ -197,6 +218,14 @@ public class IntercambioMercader : MonoBehaviour
     }
 
 
+    void Sonar(AudioClip clip)
+    {
+        if (clip == null || AudioManager.instance == null) return;
+        AudioManager.instance.PlayUISFX(clip);
+    }
+
+  
+
     Oferta[] OfertasDeHoy()
     {
         if (listasOfertas == null || listasOfertas.Length == 0) return null;
@@ -207,6 +236,7 @@ public class IntercambioMercader : MonoBehaviour
         return listasOfertas[visita % listasOfertas.Length].ofertas;
     }
 
+   
 
     TipoRecurso Tipo(Item item)
     {

@@ -14,6 +14,12 @@ public class PreMenuOpciones : MonoBehaviour
     [SerializeField] 
     private Color colorSeleccion = new Color(1f, 0.9f, 0.2f);
 
+    [Header("Sonidos")]
+    [SerializeField] 
+    private AudioClip sonidoMover;
+    [SerializeField] 
+    private AudioClip sonidoConfirmar;
+
     public event Action<int> AlElegir;
 
     private int indice;
@@ -26,14 +32,14 @@ public class PreMenuOpciones : MonoBehaviour
     {
         if (!activo) return;
 
-        if (EntradaDialogo.Arriba()) Seleccionar((indice - 1 + opciones.Length) % opciones.Length);
-        if (EntradaDialogo.Abajo()) Seleccionar((indice + 1) % opciones.Length);
+        if (EntradaDialogo.Arriba()) Mover((indice - 1 + opciones.Length) % opciones.Length);
+        if (EntradaDialogo.Abajo()) Mover((indice + 1) % opciones.Length);
 
         Vector2 raton = EntradaDialogo.PosicionRaton();
         int bajoRaton = OpcionBajo(raton);
 
         // el ratón solo cambia la selección cuando se mueve
-        if (raton != ultimoRaton && bajoRaton >= 0) Seleccionar(bajoRaton);
+        if (raton != ultimoRaton && bajoRaton >= 0) Mover(bajoRaton);
         ultimoRaton = raton;
 
         if (EntradaDialogo.ClicRaton() && bajoRaton >= 0)
@@ -71,6 +77,7 @@ public class PreMenuOpciones : MonoBehaviour
 
     private void Confirmar()
     {
+        Sonar(sonidoConfirmar);
         activo = false;
         AlElegir?.Invoke(indice);
     }
@@ -88,6 +95,18 @@ public class PreMenuOpciones : MonoBehaviour
             p.y = opciones[i].rectTransform.anchoredPosition.y;
             cursor.anchoredPosition = p;
         }
+    }
+
+    private void Mover(int nuevo)
+    {
+        if (nuevo != indice) Sonar(sonidoMover);  
+        Seleccionar(nuevo);
+    }
+
+    private void Sonar(AudioClip clip)
+    {
+        if (clip == null || AudioManager.instance == null) return;
+        AudioManager.instance.PlayUISFX(clip);
     }
 
     private int OpcionBajo(Vector2 pantalla)
