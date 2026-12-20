@@ -110,7 +110,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &7163537787868874266
 Transform:
   m_ObjectHideFlags: 0
@@ -232,6 +232,9 @@ MonoBehaviour:
   flashDuration: 0.1
   knockbackDuration: 0.15
   deathFadeDuration: 1
+  contactDamage: 5
+  contactKnockback: 150
+  contactCooldown: 1
 --- !u!114 &2660085039038738163
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -1,0 +1,2457 @@
+fileFormatVersion: 2
+guid: 02f39973484d63a469c1466551a16176
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3194541398828740549
+    second: EsferaIA60_spritesheet_1x_0
+  - first:
+      213: -2095726277928168999
+    second: EsferaIA60_spritesheet_1x_1
+  - first:
+      213: 6407296213923297113
+    second: EsferaIA60_spritesheet_1x_2
+  - first:
+      213: -1794646526972158903
+    second: EsferaIA60_spritesheet_1x_3
+  - first:
+      213: 5049709742071768303
+    second: EsferaIA60_spritesheet_1x_4
+  - first:
+      213: 8178317170674159052
+    second: EsferaIA60_spritesheet_1x_5
+  - first:
+      213: 1843706860944180153
+    second: EsferaIA60_spritesheet_1x_6
+  - first:
+      213: 1616934443323452982
+    second: EsferaIA60_spritesheet_1x_7
+  - first:
+      213: -8563426958976552430
+    second: EsferaIA60_spritesheet_1x_8
+  - first:
+      213: -1119855751149186800
+    second: EsferaIA60_spritesheet_1x_9
+  - first:
+      213: 4954706901018366842
+    second: EsferaIA60_spritesheet_1x_10
+  - first:
+      213: 430535463234938489
+    second: EsferaIA60_spritesheet_1x_11
+  - first:
+      213: 7469177345871874021
+    second: EsferaIA60_spritesheet_1x_12
+  - first:
+      213: 363398062635934193
+    second: EsferaIA60_spritesheet_1x_13
+  - first:
+      213: -7251541054579423583
+    second: EsferaIA60_spritesheet_1x_14
+  - first:
+      213: -2088843459595765843
+    second: EsferaIA60_spritesheet_1x_15
+  - first:
+      213: 5165846259464214981
+    second: EsferaIA60_spritesheet_1x_16
+  - first:
+      213: -5129573392012650507
+    second: EsferaIA60_spritesheet_1x_17
+  - first:
+      213: -2419214644760800644
+    second: EsferaIA60_spritesheet_1x_18
+  - first:
+      213: -6153646051332370205
+    second: EsferaIA60_spritesheet_1x_19
+  - first:
+      213: -6362173377628112522
+    second: EsferaIA60_spritesheet_1x_20
+  - first:
+      213: -4942817141199598306
+    second: EsferaIA60_spritesheet_1x_21
+  - first:
+      213: 7368716597412070662
+    second: EsferaIA60_spritesheet_1x_22
+  - first:
+      213: -5994701980505039772
+    second: EsferaIA60_spritesheet_1x_23
+  - first:
+      213: -175456307463892578
+    second: EsferaIA60_spritesheet_1x_24
+  - first:
+      213: -1226010029548204099
+    second: EsferaIA60_spritesheet_1x_25
+  - first:
+      213: 8877420936715741891
+    second: EsferaIA60_spritesheet_1x_26
+  - first:
+      213: -5219523724923484955
+    second: EsferaIA60_spritesheet_1x_27
+  - first:
+      213: -8524346147106368547
+    second: EsferaIA60_spritesheet_1x_28
+  - first:
+      213: -2018686750989077061
+    second: EsferaIA60_spritesheet_1x_29
+  - first:
+      213: 2336356466077182033
+    second: EsferaIA60_spritesheet_1x_30
+  - first:
+      213: -1887288567101940810
+    second: EsferaIA60_spritesheet_1x_31
+  - first:
+      213: 3793669475071529330
+    second: EsferaIA60_spritesheet_1x_32
+  - first:
+      213: -410161431903209951
+    second: EsferaIA60_spritesheet_1x_33
+  - first:
+      213: 6542202393782625314
+    second: EsferaIA60_spritesheet_1x_34
+  - first:
+      213: 5854007753809862214
+    second: EsferaIA60_spritesheet_1x_35
+  - first:
+      213: 869813442338384300
+    second: EsferaIA60_spritesheet_1x_36
+  - first:
+      213: 101830920245419767
+    second: EsferaIA60_spritesheet_1x_37
+  - first:
+      213: 2963538958118751960
+    second: EsferaIA60_spritesheet_1x_38
+  - first:
+      213: -3689332195154600951
+    second: EsferaIA60_spritesheet_1x_39
+  - first:
+      213: 1824548198476035770
+    second: EsferaIA60_spritesheet_1x_40
+  - first:
+      213: -3235682367043390168
+    second: EsferaIA60_spritesheet_1x_41
+  - first:
+      213: -1500653756232462258
+    second: EsferaIA60_spritesheet_1x_42
+  - first:
+      213: -6727096023047833141
+    second: EsferaIA60_spritesheet_1x_43
+  - first:
+      213: 6385668670368994558
+    second: EsferaIA60_spritesheet_1x_44
+  - first:
+      213: 1478637460277497605
+    second: EsferaIA60_spritesheet_1x_45
+  - first:
+      213: -1103723419222657317
+    second: EsferaIA60_spritesheet_1x_46
+  - first:
+      213: 5060565010734965306
+    second: EsferaIA60_spritesheet_1x_47
+  - first:
+      213: -5304994291657772200
+    second: EsferaIA60_spritesheet_1x_48
+  - first:
+      213: 6275026212255259932
+    second: EsferaIA60_spritesheet_1x_49
+  - first:
+      213: 961318866193558027
+    second: EsferaIA60_spritesheet_1x_50
+  - first:
+      213: 9073837785236159617
+    second: EsferaIA60_spritesheet_1x_51
+  - first:
+      213: -6726857191782566040
+    second: EsferaIA60_spritesheet_1x_52
+  - first:
+      213: -6401134799215586802
+    second: EsferaIA60_spritesheet_1x_53
+  - first:
+      213: 5065003489826064137
+    second: EsferaIA60_spritesheet_1x_54
+  - first:
+      213: 1756074010101256329
+    second: EsferaIA60_spritesheet_1x_55
+  - first:
+      213: 6623310402683441484
+    second: EsferaIA60_spritesheet_1x_56
+  - first:
+      213: -5003053423109111560
+    second: EsferaIA60_spritesheet_1x_57
+  - first:
+      213: 3755875117987021122
+    second: EsferaIA60_spritesheet_1x_58
+  - first:
+      213: -5648944873487724972
+    second: EsferaIA60_spritesheet_1x_59
+  - first:
+      213: 2774878977549303636
+    second: EsferaIA60_spritesheet_1x_60
+  - first:
+      213: 8442413483484153985
+    second: EsferaIA60_spritesheet_1x_61
+  - first:
+      213: 5121739928451425537
+    second: EsferaIA60_spritesheet_1x_62
+  - first:
+      213: 6886462747514587095
+    second: EsferaIA60_spritesheet_1x_63
+  - first:
+      213: 8121720727965294468
+    second: EsferaIA60_spritesheet_1x_64
+  - first:
+      213: 403257459815578222
+    second: EsferaIA60_spritesheet_1x_65
+  - first:
+      213: 2567695966322516654
+    second: EsferaIA60_spritesheet_1x_66
+  - first:
+      213: 7600000113432810913
+    second: EsferaIA60_spritesheet_1x_67
+  - first:
+      213: -6605683716126697972
+    second: EsferaIA60_spritesheet_1x_68
+  - first:
+      213: 6370098729963993467
+    second: EsferaIA60_spritesheet_1x_69
+  - first:
+      213: 115267443729110567
+    second: EsferaIA60_spritesheet_1x_70
+  - first:
+      213: -2073593893554332382
+    second: EsferaIA60_spritesheet_1x_71
+  - first:
+      213: -8164403971265494419
+    second: EsferaIA60_spritesheet_1x_72
+  - first:
+      213: -362521820800092884
+    second: EsferaIA60_spritesheet_1x_73
+  - first:
+      213: 2224645884062561213
+    second: EsferaIA60_spritesheet_1x_74
+  - first:
+      213: -1579768212435715429
+    second: EsferaIA60_spritesheet_1x_75
+  - first:
+      213: 4767534958506222601
+    second: EsferaIA60_spritesheet_1x_76
+  - first:
+      213: -8872263790885350532
+    second: EsferaIA60_spritesheet_1x_77
+  - first:
+      213: 7050501286543863581
+    second: EsferaIA60_spritesheet_1x_78
+  - first:
+      213: 1918512783599145206
+    second: EsferaIA60_spritesheet_1x_79
+  - first:
+      213: -3300918473077773309
+    second: EsferaIA60_spritesheet_1x_80
+  - first:
+      213: 2467047349804259862
+    second: EsferaIA60_spritesheet_1x_81
+  - first:
+      213: -6890856658105560364
+    second: EsferaIA60_spritesheet_1x_82
+  - first:
+      213: 5257087090732094303
+    second: EsferaIA60_spritesheet_1x_83
+  - first:
+      213: 3129120172079813448
+    second: EsferaIA60_spritesheet_1x_84
+  - first:
+      213: -976000413773266603
+    second: EsferaIA60_spritesheet_1x_85
+  - first:
+      213: -6953007326662724163
+    second: EsferaIA60_spritesheet_1x_86
+  - first:
+      213: 2073412229926158645
+    second: EsferaIA60_spritesheet_1x_87
+  - first:
+      213: -5375013062909399604
+    second: EsferaIA60_spritesheet_1x_88
+  - first:
+      213: -7409465325827710825
+    second: EsferaIA60_spritesheet_1x_89
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 388
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cf67711a7a455c20800000000000000
+      internalID: 3194541398828740549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_1
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 388
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d1d3a9cd0c7ae2e0800000000000000
+      internalID: -2095726277928168999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_2
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 387
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9577a9195f94be850800000000000000
+      internalID: 6407296213923297113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_3
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 387
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c9f6efd722817e0800000000000000
+      internalID: -1794646526972158903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_4
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 387
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe46403814c241640800000000000000
+      internalID: 5049709742071768303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_5
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 387
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccdc28ad2283f7170800000000000000
+      internalID: 8178317170674159052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_6
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 387
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b347842f99269910800000000000000
+      internalID: 1843706860944180153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_7
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 387
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63e636f2f41807610800000000000000
+      internalID: 1616934443323452982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_8
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 387
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 212f2324d88982980800000000000000
+      internalID: -8563426958976552430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_9
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 387
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0111319a0297570f0800000000000000
+      internalID: -1119855751149186800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_10
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 339
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a735061eca7a2c440800000000000000
+      internalID: 4954706901018366842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_11
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 339
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 976a35509b199f500800000000000000
+      internalID: 430535463234938489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_12
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 339
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e786110939d7a760800000000000000
+      internalID: 7469177345871874021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_13
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 339
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f1ea73dc9c0b0500800000000000000
+      internalID: 363398062635934193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_14
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 339
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a6c1a7c4d95d5b90800000000000000
+      internalID: -7251541054579423583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_15
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 339
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da7756fc0ffe203e0800000000000000
+      internalID: -2088843459595765843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_16
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 339
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c915ab9dc5c0b740800000000000000
+      internalID: 5165846259464214981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_17
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 339
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f75ac77d2810d8b0800000000000000
+      internalID: -5129573392012650507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_18
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 339
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c721c9f19193d6ed0800000000000000
+      internalID: -2419214644760800644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_19
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 339
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e059dc058bd99aa0800000000000000
+      internalID: -6153646051332370205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_20
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 291
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6797703750505b7a0800000000000000
+      internalID: -6362173377628112522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_21
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 292
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d061d8ff5976bb0800000000000000
+      internalID: -4942817141199598306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_22
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 292
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 605854744b0f24660800000000000000
+      internalID: 7368716597412070662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_23
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 292
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46c9aad5f4a8ecca0800000000000000
+      internalID: -5994701980505039772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_24
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 292
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9153000b67a09df0800000000000000
+      internalID: -175456307463892578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_25
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 292
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbf86b1bf565cfee0800000000000000
+      internalID: -1226010029548204099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_26
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 292
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3caae8eae4fe23b70800000000000000
+      internalID: 8877420936715741891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_27
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 292
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e4463f83d68097b0800000000000000
+      internalID: -5219523724923484955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_28
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 293
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd35147d75073b980800000000000000
+      internalID: -8524346147106368547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_29
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 293
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5328e681f2cf3e0800000000000000
+      internalID: -2018686750989077061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_30
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 245
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 158a73dc3d76c6020800000000000000
+      internalID: 2336356466077182033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_31
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 245
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb9b392c010fc5e0800000000000000
+      internalID: -1887288567101940810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_32
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 245
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27191e0b942d5a430800000000000000
+      internalID: 3793669475071529330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_33
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 245
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 126f7dec950de4af0800000000000000
+      internalID: -410161431903209951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_34
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 245
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224af124a629aca50800000000000000
+      internalID: 6542202393782625314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_35
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 245
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64e1836490d9d3150800000000000000
+      internalID: 5854007753809862214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_36
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 245
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca96073a7b2321c00800000000000000
+      internalID: 869813442338384300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_37
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 245
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe1164bea6c96100800000000000000
+      internalID: 101830920245419767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_38
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 245
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de03bc1bfa902920800000000000000
+      internalID: 2963538958118751960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_39
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 245
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90cd5695aebdcccc0800000000000000
+      internalID: -3689332195154600951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_40
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 197
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab63ebd6be8125910800000000000000
+      internalID: 1824548198476035770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_41
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 196
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8253262d70c8813d0800000000000000
+      internalID: -3235682367043390168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_42
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 196
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4098e80c5b9c2be0800000000000000
+      internalID: -1500653756232462258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_43
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 196
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc97a480fcd84a2a0800000000000000
+      internalID: -6727096023047833141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_44
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 196
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef45faea2d37e9850800000000000000
+      internalID: 6385668670368994558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_45
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 196
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50f0d6b9fec258410800000000000000
+      internalID: 1478637460277497605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_46
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 196
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd634f2e569cea0f0800000000000000
+      internalID: -1103723419222657317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_47
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 195
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32e0a3b01dba3640800000000000000
+      internalID: 5060565010734965306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_48
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 195
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853734e7ccfd066b0800000000000000
+      internalID: -5304994291657772200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_49
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 195
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d5db1f71f551750800000000000000
+      internalID: 6275026212255259932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_50
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 147
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0a295f5a6a475d00800000000000000
+      internalID: 961318866193558027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_51
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 147
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18cb482f36fbced70800000000000000
+      internalID: 9073837785236159617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_52
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 147
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 867b405460765a2a0800000000000000
+      internalID: -6726857191782566040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_53
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 147
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e021d5590d99a27a0800000000000000
+      internalID: -6401134799215586802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_54
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 147
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9074235a6d18a4640800000000000000
+      internalID: 5065003489826064137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_55
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 147
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98091631204de5810800000000000000
+      internalID: 1756074010101256329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_56
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 147
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41981d28b9baeb50800000000000000
+      internalID: 6623310402683441484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_57
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 147
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f087434b65919ab0800000000000000
+      internalID: -5003053423109111560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_58
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 147
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2414854358c8f1430800000000000000
+      internalID: 3755875117987021122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_59
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 147
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e0004219aea91b0800000000000000
+      internalID: -5648944873487724972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_60
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 99
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f76876ab9528620800000000000000
+      internalID: 2774878977549303636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_61
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 99
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1888a0a555a792570800000000000000
+      internalID: 8442413483484153985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_62
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 99
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105284b2453141740800000000000000
+      internalID: 5121739928451425537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_63
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 99
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d741900261a19f50800000000000000
+      internalID: 6886462747514587095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_64
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 99
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48f5c4ba8f526b070800000000000000
+      internalID: 8121720727965294468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_65
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 99
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6a755de588a89500800000000000000
+      internalID: 403257459815578222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_66
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 100
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea26bdb80e942a320800000000000000
+      internalID: 2567695966322516654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_67
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 100
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a5571e26df987960800000000000000
+      internalID: 7600000113432810913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_68
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 100
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c069fa998a5e354a0800000000000000
+      internalID: -6605683716126697972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_69
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 100
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b79bbaf6b03276850800000000000000
+      internalID: 6370098729963993467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_70
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 52
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72614ad1123899100800000000000000
+      internalID: 115267443729110567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_71
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 52
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22d5646175d1933e0800000000000000
+      internalID: -2073593893554332382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_72
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 52
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d628ee158d532be80800000000000000
+      internalID: -8164403971265494419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_73
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 53
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c25f1ef135018faf0800000000000000
+      internalID: -362521820800092884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_74
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 53
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db3759615a78fde10800000000000000
+      internalID: 2224645884062561213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_75
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 53
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ab0564e29831ae0800000000000000
+      internalID: -1579768212435715429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_76
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 53
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 904250809cfa92240800000000000000
+      internalID: 4767534958506222601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_77
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 53
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c73d7b6e6136fd480800000000000000
+      internalID: -8872263790885350532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_78
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 53
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1fa1e0a09968d160800000000000000
+      internalID: 7050501286543863581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_79
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 53
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f01973463def9a10800000000000000
+      internalID: 1918512783599145206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_80
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 5
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30caca34328c032d0800000000000000
+      internalID: -3300918473077773309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_81
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 5
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ad6216e76bc3220800000000000000
+      internalID: 2467047349804259862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_82
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 5
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d29b77f062ce50a0800000000000000
+      internalID: -6890856658105560364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_83
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 5
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f53d0641bdce4f840800000000000000
+      internalID: 5257087090732094303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_84
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 5
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 843935cb73edc6b20800000000000000
+      internalID: 3129120172079813448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_85
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 5
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55109647bcc8472f0800000000000000
+      internalID: -976000413773266603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_86
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 4
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db5749dcca4f18f90800000000000000
+      internalID: -6953007326662724163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_87
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 4
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53103bd007d36cc10800000000000000
+      internalID: 2073412229926158645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_88
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 4
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd633ae81e1865b0800000000000000
+      internalID: -5375013062909399604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EsferaIA60_spritesheet_1x_89
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 4
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 790277e0b8a4c2990800000000000000
+      internalID: -7409465325827710825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EsferaIA60_spritesheet_1x_0: 3194541398828740549
+      EsferaIA60_spritesheet_1x_1: -2095726277928168999
+      EsferaIA60_spritesheet_1x_10: 4954706901018366842
+      EsferaIA60_spritesheet_1x_11: 430535463234938489
+      EsferaIA60_spritesheet_1x_12: 7469177345871874021
+      EsferaIA60_spritesheet_1x_13: 363398062635934193
+      EsferaIA60_spritesheet_1x_14: -7251541054579423583
+      EsferaIA60_spritesheet_1x_15: -2088843459595765843
+      EsferaIA60_spritesheet_1x_16: 5165846259464214981
+      EsferaIA60_spritesheet_1x_17: -5129573392012650507
+      EsferaIA60_spritesheet_1x_18: -2419214644760800644
+      EsferaIA60_spritesheet_1x_19: -6153646051332370205
+      EsferaIA60_spritesheet_1x_2: 6407296213923297113
+      EsferaIA60_spritesheet_1x_20: -6362173377628112522
+      EsferaIA60_spritesheet_1x_21: -4942817141199598306
+      EsferaIA60_spritesheet_1x_22: 7368716597412070662
+      EsferaIA60_spritesheet_1x_23: -5994701980505039772
+      EsferaIA60_spritesheet_1x_24: -175456307463892578
+      EsferaIA60_spritesheet_1x_25: -1226010029548204099
+      EsferaIA60_spritesheet_1x_26: 8877420936715741891
+      EsferaIA60_spritesheet_1x_27: -5219523724923484955
+      EsferaIA60_spritesheet_1x_28: -8524346147106368547
+      EsferaIA60_spritesheet_1x_29: -2018686750989077061
+      EsferaIA60_spritesheet_1x_3: -1794646526972158903
+      EsferaIA60_spritesheet_1x_30: 2336356466077182033
+      EsferaIA60_spritesheet_1x_31: -1887288567101940810
+      EsferaIA60_spritesheet_1x_32: 3793669475071529330
+      EsferaIA60_spritesheet_1x_33: -410161431903209951
+      EsferaIA60_spritesheet_1x_34: 6542202393782625314
+      EsferaIA60_spritesheet_1x_35: 5854007753809862214
+      EsferaIA60_spritesheet_1x_36: 869813442338384300
+      EsferaIA60_spritesheet_1x_37: 101830920245419767
+      EsferaIA60_spritesheet_1x_38: 2963538958118751960
+      EsferaIA60_spritesheet_1x_39: -3689332195154600951
+      EsferaIA60_spritesheet_1x_4: 5049709742071768303
+      EsferaIA60_spritesheet_1x_40: 1824548198476035770
+      EsferaIA60_spritesheet_1x_41: -3235682367043390168
+      EsferaIA60_spritesheet_1x_42: -1500653756232462258
+      EsferaIA60_spritesheet_1x_43: -6727096023047833141
+      EsferaIA60_spritesheet_1x_44: 6385668670368994558
+      EsferaIA60_spritesheet_1x_45: 1478637460277497605
+      EsferaIA60_spritesheet_1x_46: -1103723419222657317
+      EsferaIA60_spritesheet_1x_47: 5060565010734965306
+      EsferaIA60_spritesheet_1x_48: -5304994291657772200
+      EsferaIA60_spritesheet_1x_49: 6275026212255259932
+      EsferaIA60_spritesheet_1x_5: 8178317170674159052
+      EsferaIA60_spritesheet_1x_50: 961318866193558027
+      EsferaIA60_spritesheet_1x_51: 9073837785236159617
+      EsferaIA60_spritesheet_1x_52: -6726857191782566040
+      EsferaIA60_spritesheet_1x_53: -6401134799215586802
+      EsferaIA60_spritesheet_1x_54: 5065003489826064137
+      EsferaIA60_spritesheet_1x_55: 1756074010101256329
+      EsferaIA60_spritesheet_1x_56: 6623310402683441484
+      EsferaIA60_spritesheet_1x_57: -5003053423109111560
+      EsferaIA60_spritesheet_1x_58: 3755875117987021122
+      EsferaIA60_spritesheet_1x_59: -5648944873487724972
+      EsferaIA60_spritesheet_1x_6: 1843706860944180153
+      EsferaIA60_spritesheet_1x_60: 2774878977549303636
+      EsferaIA60_spritesheet_1x_61: 8442413483484153985
+      EsferaIA60_spritesheet_1x_62: 5121739928451425537
+      EsferaIA60_spritesheet_1x_63: 6886462747514587095
+      EsferaIA60_spritesheet_1x_64: 8121720727965294468
+      EsferaIA60_spritesheet_1x_65: 403257459815578222
+      EsferaIA60_spritesheet_1x_66: 2567695966322516654
+      EsferaIA60_spritesheet_1x_67: 7600000113432810913
+      EsferaIA60_spritesheet_1x_68: -6605683716126697972
+      EsferaIA60_spritesheet_1x_69: 6370098729963993467
+      EsferaIA60_spritesheet_1x_7: 1616934443323452982
+      EsferaIA60_spritesheet_1x_70: 115267443729110567
+      EsferaIA60_spritesheet_1x_71: -2073593893554332382
+      EsferaIA60_spritesheet_1x_72: -8164403971265494419
+      EsferaIA60_spritesheet_1x_73: -362521820800092884
+      EsferaIA60_spritesheet_1x_74: 2224645884062561213
+      EsferaIA60_spritesheet_1x_75: -1579768212435715429
+      EsferaIA60_spritesheet_1x_76: 4767534958506222601
+      EsferaIA60_spritesheet_1x_77: -8872263790885350532
+      EsferaIA60_spritesheet_1x_78: 7050501286543863581
+      EsferaIA60_spritesheet_1x_79: 1918512783599145206
+      EsferaIA60_spritesheet_1x_8: -8563426958976552430
+      EsferaIA60_spritesheet_1x_80: -3300918473077773309
+      EsferaIA60_spritesheet_1x_81: 2467047349804259862
+      EsferaIA60_spritesheet_1x_82: -6890856658105560364
+      EsferaIA60_spritesheet_1x_83: 5257087090732094303
+      EsferaIA60_spritesheet_1x_84: 3129120172079813448
+      EsferaIA60_spritesheet_1x_85: -976000413773266603
+      EsferaIA60_spritesheet_1x_86: -6953007326662724163
+      EsferaIA60_spritesheet_1x_87: 2073412229926158645
+      EsferaIA60_spritesheet_1x_88: -5375013062909399604
+      EsferaIA60_spritesheet_1x_89: -7409465325827710825
+      EsferaIA60_spritesheet_1x_9: -1119855751149186800
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

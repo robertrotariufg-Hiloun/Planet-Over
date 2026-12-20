@@ -2864,7 +2864,7 @@ Transform:
   m_GameObject: {fileID: 288192805}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -19.9, y: -4.7, z: 0}
+  m_LocalPosition: {x: -19.9, y: -2.4, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -77728,7 +77728,7 @@ Transform:
   m_GameObject: {fileID: 1915675893}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3.9, y: -6.3, z: 0}
+  m_LocalPosition: {x: -3.9, y: -4, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -79663,7 +79663,7 @@ Transform:
   m_GameObject: {fileID: 2138707397}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 16, y: -2.7, z: 0}
+  m_LocalPosition: {x: 16, y: -0.7, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -79812,6 +79812,10 @@ PrefabInstance:
       propertyPath: canvasPause
       value: 
       objectReference: {fileID: 407458583}
+    - target: {fileID: 1200236786290199849, guid: b9bd6d2b14d3a5a4da57d4132c89dadc, type: 3}
+      propertyPath: currentLife
+      value: 50
+      objectReference: {fileID: 0}
     - target: {fileID: 1200236786290199849, guid: b9bd6d2b14d3a5a4da57d4132c89dadc, type: 3}
       propertyPath: canvasSettings
       value: 
