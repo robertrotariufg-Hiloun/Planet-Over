@@ -240,7 +240,7 @@ MonoBehaviour:
   canPatrol: 1
   canAttack: 1
   detectionRadius: 5.68
-  viewAngle: 83
+  viewAngle: 360
   playerLayer:
     serializedVersion: 2
     m_Bits: 64

@@ -360,7 +360,7 @@ MonoBehaviour:
   canPatrol: 1
   canAttack: 1
   detectionRadius: 3.93
-  viewAngle: 83
+  viewAngle: 360
   playerLayer:
     serializedVersion: 2
     m_Bits: 64
@@ -371,7 +371,7 @@ MonoBehaviour:
   patrolPoints: []
   patrolWaitTime: 2
   lookAroundTime: 3
-  lookAngle: 60
+  lookAngle: 360
   searchIcon: {fileID: 3027643545994871785}
   dropMeat: {fileID: 3435128382672993805, guid: 524fa50fc3fb1cc44bf25761cce5bb63, type: 3}
   dropChance: 88.2
