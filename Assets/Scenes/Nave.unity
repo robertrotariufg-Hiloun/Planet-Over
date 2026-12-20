@@ -6744,6 +6744,8 @@ MonoBehaviour:
   notificationPrefab: {fileID: 0}
   notificationContainer: {fileID: 0}
   panelPausa: {fileID: 0}
+  itemResumenPrefab: {fileID: 7678793071168922996, guid: c9bc905980ad57549bff612704c14727, type: 3}
+  contenidoResumen: {fileID: 0}
   panelLoading: {fileID: 0}
   loading: {fileID: 0}
   todosObjetos:
