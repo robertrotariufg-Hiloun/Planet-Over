@@ -16,6 +16,9 @@ public class ResourceDrop : MonoBehaviour
     [Header("Recogida")]
     [SerializeField] private float collectTime = 0.3f;
 
+    [Header("Sonidos")]
+    [SerializeField] private AudioClip[] sonidosRecoger;
+
     private LevelManager levelManager;
     private bool collected;
     private bool canPickup;
@@ -108,6 +111,7 @@ public class ResourceDrop : MonoBehaviour
         }
 
         collected = true;
+        SonidoMundo.SonarAleatorio(sonidosRecoger, transform.position);
         Collect(player.transform);
     }
 
