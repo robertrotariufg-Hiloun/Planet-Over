@@ -60,6 +60,8 @@ public class LevelManager : MonoBehaviour
     [Header("UI")]
     [SerializeField]
     private GameObject panelPausa;
+    [SerializeField] private GameObject itemResumenPrefab;
+    [SerializeField] private Transform contenidoResumen;
 
     private Text armaText;
     private Text armaduraText;
@@ -484,65 +486,43 @@ public class LevelManager : MonoBehaviour
 
     private void ShowExpeditionSummary(bool escaped)
     {
-        if (gameData == null || gameData.recursos == null || gameManager == null)
-            return;
-
-        StringBuilder summary = new StringBuilder();
-
-        summary.AppendLine(
-            escaped ? "EXPEDICIÓ COMPLETADA" : "EXPEDICIÓ FALLIDA"
-        );
-
-        summary.AppendLine();
+        foreach (Transform hijo in contenidoResumen)
+            Destroy(hijo.gameObject);
 
         bool hasResources = false;
 
         for (int i = 0; i < gameData.recursos.Length; i++)
         {
             int collected = gameManager.GetCollectedThisExpedition(i);
+            int retained = escaped ? collected : collected - Mathf.CeilToInt(collected / 2f);
 
-            if (collected <= 0)
+            if (retained <= 0)
                 continue;
 
             hasResources = true;
 
-            int lost = escaped ? 0 : Mathf.CeilToInt(collected / 2f);
-            int retained = collected - lost;
-
-            string resourceLine =
-                GetResourceName(gameData.recursos[i].tipo) + ": " +
-                collected + " - " +
-                "<color=#FF5555>" + lost + "</color> = " +
-                "<color=#55DD77>" + retained + "</color>";
-
-            summary.AppendLine(resourceLine);
+            GameObject item = Instantiate(itemResumenPrefab, contenidoResumen);
+            ItemResumen resumen = (ItemResumen)item.GetComponent(typeof(ItemResumen));
+            resumen.Setup(gameData.recursos[i].imageObj, GetResourceName(gameData.recursos[i].tipo), retained);
         }
+
+        expeditionSummaryText.text = escaped ? "EXPEDICIÓN COMPLETADA" : "EXPEDICIÓN FALLIDA";
 
         if (!hasResources)
-            summary.AppendLine("Cap recurs recollit.");
-
-        if (expeditionSummaryText != null)
-        {
-            expeditionSummaryText.richText = true;
-            expeditionSummaryText.text = summary.ToString();
-        }
+            expeditionSummaryText.text += "\nNo has recogido recursos.";
 
         UpdateUI();
 
-        if (timeExpiredText != null)
-            timeExpiredText.gameObject.SetActive(false);
-
-        if (endDayPanel != null)
-            endDayPanel.SetActive(true);
+        timeExpiredText.gameObject.SetActive(false);
+        endDayPanel.SetActive(true);
 
         Time.timeScale = 0f;
-
-        Debug.Log(summary.ToString());
     }
+
 
     public void ContinueToShip()
     {
-        Debug.Log("Tornant a la nau...");
+       
 
         if (gameManager != null)
             gameManager.ConfirmExpeditionReturned();
