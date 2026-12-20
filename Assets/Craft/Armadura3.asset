@@ -14,11 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Receta
   tipo: 1
   damageBonus: 0
-  armorBonus: 25
+  armorBonus: 15
   lifeBonus: 0
   objectImage: {fileID: 0}
   itemName: 'ARMOR LVL3 '
-  description: Mejora la armadura.
+  description: "Recibes un 15% menos de da\xF1o."
   LVL: LVL 3
   redPlant: 0
   bluePlant: 0

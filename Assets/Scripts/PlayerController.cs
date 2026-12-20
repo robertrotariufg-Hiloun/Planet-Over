@@ -206,6 +206,11 @@ public class PlayerController : MonoBehaviour
         isPaused = true;
         Time.timeScale = 0f;
         canvasPause.SetActive(true);
+
+        if (levelManager != null)
+        {
+            levelManager.ActualizarStats();    
+        }
     }
 
     public void Reanudar()
@@ -348,7 +353,7 @@ public class PlayerController : MonoBehaviour
         if (starvationtimer >= hungerDamageCD)
         {
             starvationtimer = 0f;
-            TakeDamage(hungerDamage);
+            TakeDamage(hungerDamage, false);
         }
     }
 
@@ -415,11 +420,17 @@ public class PlayerController : MonoBehaviour
         knockback = false;
     }
 
-    public void TakeDamage(float damageTaken)
+    public void TakeDamage(float damageTaken, bool usarArmadura = true)      
     {
         if (isDead == true)
         {
             return;
+        }
+
+        if (usarArmadura == true && GameManager.Instance != null && GameManager.Instance.ArmaduraActual != null)
+        {
+            float reduccion = GameManager.Instance.ArmaduraActual.armorBonus;   
+            damageTaken = damageTaken * (1f - reduccion / 100f);        
         }
 
         currentLife -= damageTaken;
@@ -466,7 +477,7 @@ public class PlayerController : MonoBehaviour
             GameObject obj = GameObject.Find("MaxLife");
             if (obj != null)
             {
-                vidaText = obj.GetComponent<Text>();
+                vidaText = obj.GetComponentInChildren<Text>(true);
             }
         }
 

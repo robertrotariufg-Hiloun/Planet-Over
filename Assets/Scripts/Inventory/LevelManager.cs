@@ -64,6 +64,11 @@ public class LevelManager : MonoBehaviour
     private Text armaText;
     private Text armaduraText;
 
+    private Text pausaArmaText;
+    private Text pausaArmaduraText;
+    private Text pausaVidaText;
+    private PlayerController player;
+
     [SerializeField]
     private GameObject panelLoading;
     [SerializeField]
@@ -212,11 +217,48 @@ public class LevelManager : MonoBehaviour
     {
         BuscarTextosStats();
 
-        if (armaText == null || armaduraText == null)
-            return;
+        if (armaText != null)
+        {
+            armaText.text = TextoNivel(armaActual, "LVL 1");
+        }
+        else
+        {
+            Debug.LogWarning("STATS: no encuentro el texto EspadaLVL en esta escena");
+        }
 
-        armaText.text = TextoNivel(armaActual, "LVL 1");
-        armaduraText.text = TextoNivel(armaduraActual, "LVL 0");
+        if (armaduraText != null)
+        {
+            armaduraText.text = TextoNivel(armaduraActual, "LVL 0");
+        }
+        else
+        {
+            Debug.LogWarning("STATS: no encuentro el texto ArmaduraLVL en esta escena");
+        }
+
+        BuscarTextosPausa();
+
+        if (pausaArmaText != null)
+        {
+            pausaArmaText.text = TextoNivel(armaActual, "LVL 1");
+        }
+
+        if (pausaArmaduraText != null)
+        {
+            pausaArmaduraText.text = TextoNivel(armaduraActual, "LVL 0");
+        }
+
+        if (pausaVidaText != null)
+        {
+            if (player == null)
+            {
+                player = FindObjectOfType<PlayerController>();
+            }
+
+            if (player != null)
+            {
+                pausaVidaText.text = player.currentLife + "/" + player.maxLife;
+            }
+        }
     }
 
     private string TextoNivel(Receta actual, string textoInicial)
@@ -283,13 +325,13 @@ public class LevelManager : MonoBehaviour
     {
         switch (tipo)
         {
-            case TipoRecurso.PlantaRoja: return "Planta roja";
-            case TipoRecurso.FragmentoMetal: return "Fragment de metall";
-            case TipoRecurso.Piedra: return "Pedra";
-            case TipoRecurso.PlantaAzul: return "Planta blava";
+            case TipoRecurso.PlantaRoja: return "Planta Roja";
+            case TipoRecurso.FragmentoMetal: return "Fragmento Metal";
+            case TipoRecurso.Piedra: return "Piedra";
+            case TipoRecurso.PlantaAzul: return "Planta Azul";
             case TipoRecurso.Fluorita: return "Fluorita";
-            case TipoRecurso.Mineral: return "Mineral";
-            case TipoRecurso.Comida: return "Carn";
+            case TipoRecurso.Mineral: return "Sugilita";
+            case TipoRecurso.Comida: return "Carne";
             default: return tipo.ToString();
         }
     }
@@ -611,7 +653,7 @@ public class LevelManager : MonoBehaviour
             GameObject obj = GameObject.Find("EspadaLVL");
             if (obj != null)
             {
-                armaText = obj.GetComponent<Text>();
+                armaText = obj.GetComponentInChildren<Text>(true);   
             }
         }
 
@@ -620,9 +662,52 @@ public class LevelManager : MonoBehaviour
             GameObject obj = GameObject.Find("ArmaduraLVL");
             if (obj != null)
             {
-                armaduraText = obj.GetComponent<Text>();
+                armaduraText = obj.GetComponentInChildren<Text>(true); 
             }
         }
+    }
+    private void BuscarTextosPausa()
+    {
+        GameObject panel = panelPausa;
+        if (panel == null)
+        {
+            panel = GameObject.Find("CanvasPause");
+        }
+
+        if (panel == null)
+        {
+            return;
+        }
+
+        if (pausaArmaText == null)
+        {
+            pausaArmaText = BuscarTextoDentro(panel, "EspadaLVL");
+        }
+
+        if (pausaArmaduraText == null)
+        {
+            pausaArmaduraText = BuscarTextoDentro(panel, "ArmaduraLVL");
+        }
+
+        if (pausaVidaText == null)
+        {
+            pausaVidaText = BuscarTextoDentro(panel, "MaxLife");
+        }
+    }
+
+    private Text BuscarTextoDentro(GameObject padre, string nombre)
+    {
+        Transform[] hijos = padre.GetComponentsInChildren<Transform>(true);
+
+        foreach (Transform hijo in hijos)
+        {
+            if (hijo.name == nombre)
+            {
+                return hijo.GetComponentInChildren<Text>(true);
+            }
+        }
+
+        return null;
     }
 
     public void AddRecetaInventario(Receta receta)

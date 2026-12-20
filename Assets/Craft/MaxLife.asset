@@ -18,7 +18,7 @@ MonoBehaviour:
   lifeBonus: 50
   objectImage: {fileID: 0}
   itemName: MAX LIFE
-  description: "Vida m\xE1xima. "
+  description: "Consigue la vida m\xE1xima. "
   LVL: 
   redPlant: 15
   bluePlant: 10
