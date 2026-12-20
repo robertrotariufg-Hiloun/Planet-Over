@@ -3,7 +3,7 @@ using UnityEngine;
 [RequireComponent(typeof(ParticleSystem))]
 public class SpriteParticleAura : MonoBehaviour
 {
-    [SerializeField] private string targetName = "Player";
+    [SerializeField] private string targetName = "Player2";
     [SerializeField] private Color colorA = new Color(1f, 0.9f, 0.3f, 1f);
     [SerializeField] private Color colorB = new Color(1f, 0.5f, 0.1f, 1f);
     [SerializeField] private float rate = 40f;
@@ -21,8 +21,7 @@ public class SpriteParticleAura : MonoBehaviour
     private void Awake()
     {
         ps = GetComponent<ParticleSystem>();
-        SpriteRenderer target = GameObject.Find(targetName).GetComponent<SpriteRenderer>();
-
+        SpriteRenderer target = GetComponentInParent(typeof(SpriteRenderer)) as SpriteRenderer;
         ps.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
 
         var main = ps.main;
