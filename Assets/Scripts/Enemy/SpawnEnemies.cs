@@ -5,6 +5,9 @@ public class SpawnEnemies : MonoBehaviour
     public GameObject[] enemigosPrefabs;
     public Transform[] spawnPoints;
 
+    [Range(0, 100)]
+    public float probabilidad = 70f;    
+
     void Start()
     {
         SpawnEnemigos();
@@ -12,12 +15,15 @@ public class SpawnEnemies : MonoBehaviour
 
     private void SpawnEnemigos()
     {
-        int cantidad = Random.Range(1, spawnPoints.Length + 1);
-    
-        for (int i = 0; i < cantidad; i++)
+        for (int i = 0; i < spawnPoints.Length; i++)
         {
-            GameObject prefabAleatorio = enemigosPrefabs[Random.Range(0, enemigosPrefabs.Length)];
-            Instantiate(prefabAleatorio, spawnPoints[i].position, spawnPoints[i].rotation);
+            float dado = Random.Range(0f, 100f);
+
+            if (dado < probabilidad)
+            {
+                GameObject prefabAleatorio = enemigosPrefabs[Random.Range(0, enemigosPrefabs.Length)];
+                Instantiate(prefabAleatorio, spawnPoints[i].position, spawnPoints[i].rotation);
+            }
         }
     }
 }
