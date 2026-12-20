@@ -42,7 +42,6 @@ public class LevelManager : MonoBehaviour
     [Header("Escenes")]
     [SerializeField] private string shipSceneName = "Nave";
 
-    // Les dades persistents les gestiona el GameManager.
     private GameManager gameManager;
 
     [Header("Inventario (esquina)")]
@@ -53,21 +52,21 @@ public class LevelManager : MonoBehaviour
     private Text curativosText;
 
     [Header("Notificacions de recursos")]
-    [SerializeField] 
+    [SerializeField]
     private GameObject notificationPrefab;
-    [SerializeField] 
+    [SerializeField]
     private Transform notificationContainer;
 
     [Header("UI")]
-    [SerializeField] 
+    [SerializeField]
     private GameObject panelPausa;
 
     private Text armaText;
     private Text armaduraText;
 
-    [SerializeField] 
+    [SerializeField]
     private GameObject panelLoading;
-    [SerializeField] 
+    [SerializeField]
     private Animator loading;
 
     [Header("Crafteos")]
@@ -83,6 +82,11 @@ public class LevelManager : MonoBehaviour
 
     [SerializeField] private AudioClip musica;
 
+    [Header("Sonidos")]
+    [SerializeField] private AudioClip sonidoPausaAbrir;
+    [SerializeField] private AudioClip sonidoPausaCerrar;
+    [SerializeField] private AudioClip sonidoNotificacion;
+
     private bool IsShipScene
     {
         get { return SceneManager.GetActiveScene().name == shipSceneName; }
@@ -90,13 +94,10 @@ public class LevelManager : MonoBehaviour
 
     private void Awake()
     {
-        // Recuperem el GameManager existent o el creem si encara no existeix.
-        // Així gameData és la mateixa referència en totes les escenes.
         gameManager = GameManager.GetOrCreate(gameData);
         gameData = gameManager.Data;
         gameManager.ConfigureExpeditionTimer(dayDuration);
 
-        // DEBUG PLANET OVER - CARREGA D'ESCENA
         gameManager.DebugInventory(
             "ESCENA CARREGADA: " + SceneManager.GetActiveScene().name
         );
@@ -137,8 +138,6 @@ public class LevelManager : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.Escape))
             Pause();
 
-        // A la nau no passa el temps. Només compta durant una expedició activa.
-        // Time.deltaTime també respecta les pauses i els diàlegs amb timeScale = 0.
         if (IsShipScene || gameManager == null || !gameManager.ExpeditionActive ||
             gameManager.ExpeditionDone)
             return;
@@ -159,11 +158,13 @@ public class LevelManager : MonoBehaviour
         {
             ActualizarStats();
             panelPausa.SetActive(true);
+            Sonar(sonidoPausaAbrir);
             Time.timeScale = 0f;
         }
         else
         {
             panelPausa.SetActive(false);
+            Sonar(sonidoPausaCerrar);
             Time.timeScale = 1f;
         }
     }
@@ -214,14 +215,14 @@ public class LevelManager : MonoBehaviour
         if (armaText == null || armaduraText == null)
             return;
 
-        armaText.text = TextoNivel(armaActual, "LVL 1");      
+        armaText.text = TextoNivel(armaActual, "LVL 1");
         armaduraText.text = TextoNivel(armaduraActual, "LVL 0");
     }
 
-    private string TextoNivel(Receta actual, string textoInicial) 
+    private string TextoNivel(Receta actual, string textoInicial)
     {
         if (actual == null)
-            return textoInicial;                                  
+            return textoInicial;
 
         if (actual.siguienteNivel == null)
             return "MAX LVL";
@@ -229,7 +230,6 @@ public class LevelManager : MonoBehaviour
         return actual.LVL;
     }
 
-    // Recollir recursos.
     public void AddItem(TipoRecurso tipo, int amount)
     {
         Debug.Log("LEVEL MANAGER: AddItem executat! Recurs: " + tipo);
@@ -237,7 +237,6 @@ public class LevelManager : MonoBehaviour
         if (gameManager == null || gameData == null || gameData.recursos == null)
             return;
 
-        // El GameManager modifica les dades persistents i compta el que s'ha recollit.
         gameManager.AddResource(tipo, amount);
         gameData = gameManager.Data;
 
@@ -264,6 +263,8 @@ public class LevelManager : MonoBehaviour
             Debug.LogError("El prefab no té PickupNotificationItem!");
             return;
         }
+
+        Sonar(sonidoNotificacion);
 
         foreach (Recursos recurso in gameData.recursos)
         {
@@ -356,7 +357,6 @@ public class LevelManager : MonoBehaviour
         }
     }
 
-    // Rellotge.
     private void UpdateClock()
     {
         if (clockText == null)
@@ -365,7 +365,6 @@ public class LevelManager : MonoBehaviour
         clockText.text = GetTimeString();
     }
 
-    // Quan s'acaba el temps, avisem però deixem que el jugador pugui escapar.
     private void EndDay()
     {
         if (gameManager == null || !gameManager.IsTimeExpired ||
@@ -377,7 +376,6 @@ public class LevelManager : MonoBehaviour
         HandleExpeditionFailure();
     }
 
-    // Escapada correcta: es conserva el 100% dels recursos recollits.
     public void HandleSuccessfulEscape()
     {
         Debug.Log("FADE: HandleSuccessfulEscape");
@@ -388,7 +386,6 @@ public class LevelManager : MonoBehaviour
         StartCoroutine(FadeToSummary(false, true));
     }
 
-    // Fallida: es perd la meitat dels recursos recollits.
     public void HandleExpeditionFailure()
     {
         Debug.Log("FADE: HandleExpeditionFailure");
@@ -443,7 +440,6 @@ public class LevelManager : MonoBehaviour
         fadeImage.color = to;
     }
 
-    // Resum: recollit - perdut = conservat.
     private void ShowExpeditionSummary(bool escaped)
     {
         if (gameData == null || gameData.recursos == null || gameManager == null)
@@ -468,7 +464,6 @@ public class LevelManager : MonoBehaviour
 
             hasResources = true;
 
-            // Es perd la meitat, arrodonint cap amunt.
             int lost = escaped ? 0 : Mathf.CeilToInt(collected / 2f);
             int retained = collected - lost;
 
@@ -503,12 +498,10 @@ public class LevelManager : MonoBehaviour
         Debug.Log(summary.ToString());
     }
 
-    // CONTINUAR sempre torna a la nau amb fade.
     public void ContinueToShip()
     {
         Debug.Log("Tornant a la nau...");
 
-        // Registrem que ja has fet una expedicio nomes quan prems CONTINUAR.
         if (gameManager != null)
             gameManager.ConfirmExpeditionReturned();
 
@@ -557,8 +550,6 @@ public class LevelManager : MonoBehaviour
     {
         return gameManager != null ? gameManager.CurrentDay : 1;
     }
-
-    // CONSUMIBLES //
 
     public int GetPotionCount()
     {
@@ -637,6 +628,12 @@ public class LevelManager : MonoBehaviour
     public void AddRecetaInventario(Receta receta)
     {
         gameData.inventarioUsuario.Add(receta);
-        UpdateUI();    
+        UpdateUI();
+    }
+
+    private void Sonar(AudioClip clip)
+    {
+        if (clip == null || AudioManager.instance == null) return;
+        AudioManager.instance.PlayUISFX(clip);
     }
 }

@@ -6759,6 +6759,9 @@ MonoBehaviour:
   armaActual: {fileID: 0}
   armaduraActual: {fileID: 0}
   musica: {fileID: 0}
+  sonidoPausaAbrir: {fileID: 8300000, guid: a200dd3f427e30145a3322967618a9dc, type: 3}
+  sonidoPausaCerrar: {fileID: 8300000, guid: 0127f4898079e99469ea8ad9fa1ac05e, type: 3}
+  sonidoNotificacion: {fileID: 8300000, guid: ec9c4f418a274eb4ab3964cf6ae01d92, type: 3}
 --- !u!4 &316856850
 Transform:
   m_ObjectHideFlags: 0
@@ -14313,6 +14316,8 @@ MonoBehaviour:
     boton: {fileID: 351364901}
     recetaActual: {fileID: 11400000, guid: 3c8ba65db727ed94bb608bc7c8d6c17e, type: 2}
     etiqueta: {fileID: 1210528510}
+  sonidoAbrir: {fileID: 8300000, guid: 01d64f5ecea89e5478982fb60c1fb644, type: 3}
+  sonidoCerrar: {fileID: 8300000, guid: 9e9f13c6424bd6b4fb2f1c73634521d9, type: 3}
 --- !u!4 &1156444901
 Transform:
   m_ObjectHideFlags: 0
@@ -15078,8 +15083,8 @@ MonoBehaviour:
   player: {fileID: 0}
   propulsoresText: {fileID: 1686804947}
   errorText: {fileID: 1297739685}
-  succes: {fileID: 0}
-  error: {fileID: 0}
+  succes: {fileID: 8300000, guid: d11e7f9047d67be469e6d1ad38f4d0af, type: 3}
+  error: {fileID: 8300000, guid: 1f4771b529605ca4898ea6344f738ff2, type: 3}
 --- !u!4 &1284503983
 Transform:
   m_ObjectHideFlags: 0
@@ -23280,6 +23285,7 @@ MonoBehaviour:
   isEscapePoint: 0
   disableAfterExpedition: 1
   esVentanaFinal: 1
+  sonidoSalir: {fileID: 8300000, guid: a6759e20f47edda4a8e01e733558d53e, type: 3}
 --- !u!1 &1852252137
 GameObject:
   m_ObjectHideFlags: 0
@@ -25540,6 +25546,7 @@ MonoBehaviour:
   sceneToLoad: Nave
   interactKey: 101
   lifeRecovery: 10
+  sonidoDormir: {fileID: 8300000, guid: 2fdb4557c84294348a9cac649b0e6c58, type: 3}
 --- !u!61 &2120609007
 BoxCollider2D:
   m_ObjectHideFlags: 0

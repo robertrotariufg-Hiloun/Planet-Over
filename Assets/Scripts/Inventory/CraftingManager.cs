@@ -27,12 +27,12 @@ public class CraftingManager : MonoBehaviour
     {
         if (TieneRecursos(receta) == false)
         {
-            //AudioManager.Instance.PlaySFX(error);
+            Sonar(error);
             errorText.SetActive(true);
             return false;
         }
 
-        //AudioManager.Instance.PlaySFX(succes);
+        Sonar(succes);
         RestarRecursos(receta);
 
         switch (receta.tipo)
@@ -48,7 +48,7 @@ public class CraftingManager : MonoBehaviour
                 break;
 
             case TipoCrafteo.Curacion:
-                levelManager.AddRecetaInventario(receta);     
+                levelManager.AddRecetaInventario(receta);
                 break;
 
             case TipoCrafteo.VidaMaxima:
@@ -56,7 +56,7 @@ public class CraftingManager : MonoBehaviour
                 player.UpdateLife();
                 break;
 
-            case TipoCrafteo.Propulsores:            
+            case TipoCrafteo.Propulsores:
                 if (propulsoresText != null)
                 {
                     propulsoresText.SetActive(true);
@@ -72,6 +72,12 @@ public class CraftingManager : MonoBehaviour
         levelManager.ActualizarStats();
         errorText.SetActive(false);
         return true;
+    }
+
+    private void Sonar(AudioClip clip)
+    {
+        if (clip == null || AudioManager.instance == null) return;
+        AudioManager.instance.PlayUISFX(clip);
     }
 
     private bool TieneRecursos(Receta receta)

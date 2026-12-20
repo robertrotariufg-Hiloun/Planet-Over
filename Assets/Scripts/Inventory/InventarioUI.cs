@@ -33,13 +33,13 @@ public class InventarioUI : MonoBehaviour
     public Text nombreBoton;
 
     [Header("Botones (qué puedes craftear)")]
-    [SerializeField] 
+    [SerializeField]
     private SlotCrafteo arma;
-    [SerializeField] 
+    [SerializeField]
     private SlotCrafteo armadura;
-    [SerializeField] 
+    [SerializeField]
     private SlotCrafteo curacion;
-    [SerializeField] 
+    [SerializeField]
     private SlotCrafteo vidaMaxima;
     [SerializeField]
     private SlotCrafteo propulsores;
@@ -47,6 +47,12 @@ public class InventarioUI : MonoBehaviour
     private SlotCrafteo seleccionado;
     private CraftingManager craftingManager;
     private bool enZonaCrafteo;
+
+    [Header("Sonidos")]
+    [SerializeField]
+    private AudioClip sonidoAbrir;
+    [SerializeField]
+    private AudioClip sonidoCerrar;
 
     private GameObject canvasInteract;
 
@@ -80,9 +86,9 @@ public class InventarioUI : MonoBehaviour
         {
             if (EstaAbierto() == true)
             {
-                Cerrar();      
+                Cerrar();
             }
-            return;         
+            return;
         }
 
         if (enZonaCrafteo == true && Input.GetKeyDown(KeyCode.E))
@@ -106,6 +112,7 @@ public class InventarioUI : MonoBehaviour
     private void Abrir()
     {
         StopAllCoroutines();
+        Sonar(sonidoAbrir);
         animator.SetBool("Closed", false);
         fondoNegro.SetBool("Closed", false);
         MostrarUIPlayer(false);
@@ -114,6 +121,7 @@ public class InventarioUI : MonoBehaviour
 
     private void Cerrar()
     {
+        Sonar(sonidoCerrar);
         animator.SetBool("Closed", true);
         fondoNegro.SetBool("Closed", true);
         StartCoroutine(TiempoClose());
@@ -255,7 +263,7 @@ public class InventarioUI : MonoBehaviour
             vidaMaxima.boton.interactable = false;
         }
 
-        if (gm.PropulsoresCrafteados)                
+        if (gm.PropulsoresCrafteados)
         {
             propulsores.boton.interactable = false;
         }
@@ -291,7 +299,13 @@ public class InventarioUI : MonoBehaviour
             uiPlayer.blocksRaycasts = false;
         }
     }
+
+    private void Sonar(AudioClip clip)
+    {
+        if (clip == null || AudioManager.instance == null)
+        {
+            return;
+        }
+        AudioManager.instance.PlayUISFX(clip);
+    }
 }
-
-
-

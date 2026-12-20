@@ -15,9 +15,13 @@ public class VentanalController : MonoBehaviour
     [SerializeField]
     private bool disableAfterExpedition = false;
 
-    [Header("Propulsores")]                   
+    [Header("Propulsores")]
     [SerializeField]
-    private bool esVentanaFinal = false;           
+    private bool esVentanaFinal = false;
+
+    [Header("Sonidos")]
+    [SerializeField]
+    private AudioClip sonidoSalir;
 
     private bool playerInside;
     private bool interactionUsed;
@@ -41,12 +45,12 @@ public class VentanalController : MonoBehaviour
             if (esVentanaFinal == true && Input.GetKeyDown(interactKey))
             {
                 interactionUsed = true;
+                Sonar(sonidoSalir);
                 SceneFader.LoadScene("EscenaFinal");
             }
-            return;    
+            return;
         }
 
-        // Només bloqueja aquest ventanal si s'ha completat una expedició.
         if (disableAfterExpedition && GameManager.Instance != null &&
             GameManager.Instance.ExpeditionDone)
         {
@@ -66,6 +70,7 @@ public class VentanalController : MonoBehaviour
                 if (levelManager != null)
                 {
                     interactionUsed = true;
+                    Sonar(sonidoSalir);
                     levelManager.HandleSuccessfulEscape();
                 }
                 else
@@ -82,9 +87,16 @@ public class VentanalController : MonoBehaviour
                 }
 
                 interactionUsed = true;
+                Sonar(sonidoSalir);
                 SceneFader.LoadScene(sceneToLoad);
             }
         }
+    }
+
+    private void Sonar(AudioClip clip)
+    {
+        if (clip == null || AudioManager.instance == null) return;
+        AudioManager.instance.PlayUISFX(clip);
     }
 
     private bool TienePropulsores()

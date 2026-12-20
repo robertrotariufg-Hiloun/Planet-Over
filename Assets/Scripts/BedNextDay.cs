@@ -6,6 +6,9 @@ public class BedNextDay : MonoBehaviour
     [SerializeField] private KeyCode interactKey = KeyCode.E;
     [SerializeField] private float lifeRecovery = 10f;
 
+    [Header("Sonidos")]
+    [SerializeField] private AudioClip sonidoDormir;
+
     private GameObject canvasInteract;
     private PlayerController player;
     private bool playerInside;
@@ -24,6 +27,7 @@ public class BedNextDay : MonoBehaviour
 
         slept = true;
         canvasInteract.SetActive(false);
+        Sonar(sonidoDormir);
 
         player.currentLife = Mathf.Min(player.currentLife + lifeRecovery, player.maxLife);
         player.UpdateLife();
@@ -37,6 +41,12 @@ public class BedNextDay : MonoBehaviour
     private bool PuedeDormir()
     {
         return GameManager.Instance.ExpeditionDone;
+    }
+
+    private void Sonar(AudioClip clip)
+    {
+        if (clip == null || AudioManager.instance == null) return;
+        AudioManager.instance.PlayUISFX(clip);
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
