@@ -10599,8 +10599,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZoomIntro
   escalaInicial: 1
   escalaFinal: 5
-  duracion: 2
+  duracion: 2.5
   siguienteEscena: PerumerNave
+  sonidoVuelo: {fileID: 8300000, guid: 94c770a9ac926284c9faff5e15c6bf47, type: 3}
 --- !u!1 &1933527894
 GameObject:
   m_ObjectHideFlags: 0
