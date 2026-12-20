@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using UnityEngine.UI;
 using System.Collections;
@@ -36,9 +35,9 @@ public class PlayerController : MonoBehaviour
     public float maxHunger = 100f;
     public float currentHunger = 100f;
     [SerializeField]
-    private float hungerPS = 0.5f;      // Por segundo
+    private float hungerPS = 0.5f;
     [SerializeField]
-    private float hungerPA = 2f;        // Por ataque
+    private float hungerPA = 2f;
     [SerializeField]
     private float hungerRestore = 30f;
     [SerializeField]
@@ -68,6 +67,25 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private GameObject canvasPause;
     [SerializeField] private GameObject canvasSettings;
     private bool isPaused = false;
+
+    [Header("Sonidos")]
+    [SerializeField] private AudioClip[] sonidosPaso;
+    [SerializeField] private float intervaloPasos = 0.35f;
+    [SerializeField] private AudioClip[] sonidosAtaque;
+    [SerializeField] private AudioClip[] sonidosDano;
+    [SerializeField] private AudioClip sonidoMorir;
+    [SerializeField] private AudioClip sonidoCurarse;
+    [SerializeField] private AudioClip sonidoComer;
+    [SerializeField] private AudioClip sonidoHambre;
+    [SerializeField, Range(0f, 1f)] private float umbralHambre = 0.2f;
+    [SerializeField] private AudioClip sonidoLatido;
+    [SerializeField, Range(0f, 1f)] private float umbralVidaBaja = 0.25f;
+    [SerializeField] private AudioClip sonidoPausaAbrir;
+    [SerializeField] private AudioClip sonidoPausaCerrar;
+
+    private float pasoTimer;
+    private bool hambreSono;
+    private GameObject latido;
 
     private void Start()
     {
@@ -104,7 +122,7 @@ public class PlayerController : MonoBehaviour
 
     private void Update()
     {
-        if(Input.GetKeyDown(KeyCode.Escape))
+        if (Input.GetKeyDown(KeyCode.Escape))
         {
             if (isPaused)
             {
@@ -127,8 +145,6 @@ public class PlayerController : MonoBehaviour
             return;
         }
 
-
-        // Movimiento
         movement.x = Input.GetAxisRaw("Horizontal");
         movement.y = Input.GetAxisRaw("Vertical");
 
@@ -140,7 +156,6 @@ public class PlayerController : MonoBehaviour
         animator.SetBool("RunUp", arriba);
         animator.SetBool("RunDown", abajo);
 
-        // Flip para los lados
         Face(movement.x);
 
         if (movement != Vector2.zero)
@@ -148,24 +163,23 @@ public class PlayerController : MonoBehaviour
             targetAngle = GetAngle(movement);
         }
 
-        // Q = curarse
+        ActualizarPasos();
+
         if (Input.GetKeyDown(KeyCode.Q))
         {
             UsePotion();
         }
 
-        // E = comer                                     
         if (Input.GetKeyDown(KeyCode.F))
         {
             Eat();
         }
 
-        if (Input.GetKeyDown(KeyCode.K)) 
+        if (Input.GetKeyDown(KeyCode.K))
         {
             Cheat();
         }
 
-        // Hambre
         if (GameManager.Instance != null && GameManager.Instance.ExpeditionActive)
         {
             ActualizarHunger();
@@ -206,10 +220,12 @@ public class PlayerController : MonoBehaviour
         isPaused = true;
         Time.timeScale = 0f;
         canvasPause.SetActive(true);
+        SonarUI(sonidoPausaAbrir);
+        ActualizarLatido();
 
         if (levelManager != null)
         {
-            levelManager.ActualizarStats();    
+            levelManager.ActualizarStats();
         }
     }
 
@@ -219,6 +235,8 @@ public class PlayerController : MonoBehaviour
         Time.timeScale = 1f;
         canvasPause.SetActive(false);
         canvasSettings.SetActive(false);
+        SonarUI(sonidoPausaCerrar);
+        ActualizarLatido();
     }
 
     public void AbrirOpciones()
@@ -240,7 +258,7 @@ public class PlayerController : MonoBehaviour
 
     private void Cheat()
     {
-        foreach(TipoRecurso tipo in Enum.GetValues(typeof(TipoRecurso)))
+        foreach (TipoRecurso tipo in Enum.GetValues(typeof(TipoRecurso)))
         {
             levelManager.AddItem(tipo, 100);
         }
@@ -252,8 +270,6 @@ public class PlayerController : MonoBehaviour
         hungerBar.UpdateBar(currentHunger, maxHunger);
     }
 
-    // ATAQUE //
-
     private void Attack()
     {
         if (currentLife <= 0)
@@ -263,7 +279,7 @@ public class PlayerController : MonoBehaviour
 
         if (Input.GetMouseButtonDown(1) && pendingAttack == false)
         {
-            //AudioManager.Instance.PlaySFX(attackSound);
+            SonidoMundo.SonarAleatorio(sonidosAtaque, transform.position);
 
             if (movement != Vector2.zero)
             {
@@ -278,8 +294,6 @@ public class PlayerController : MonoBehaviour
             }
         }
     }
-
-    // ARMA //
 
     private void RotateWeapon()
     {
@@ -317,13 +331,11 @@ public class PlayerController : MonoBehaviour
         }
     }
 
-    // Pasa una direcci�n a grados
     private float GetAngle(Vector2 direction)
     {
         return Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
     }
 
-    // Flip del sprite
     private void Face(float x)
     {
         if (x < 0)
@@ -336,11 +348,10 @@ public class PlayerController : MonoBehaviour
         }
     }
 
-    // HAMBRE //
-
     private void ActualizarHunger()
     {
         GastarHunger(hungerPS * Time.deltaTime);
+        ComprobarHambre();
 
         if (currentHunger > 0)
         {
@@ -363,8 +374,6 @@ public class PlayerController : MonoBehaviour
         hungerBar.UpdateBar(currentHunger, maxHunger);
     }
 
-    // COMER Y CURARSE //
-
     private void Eat()
     {
         if (currentHunger >= maxHunger)
@@ -380,6 +389,7 @@ public class PlayerController : MonoBehaviour
         currentHunger = Mathf.Min(currentHunger + hungerRestore, maxHunger);
         starvationtimer = 0f;
         hungerBar.Eat(currentHunger, maxHunger);
+        SonidoMundo.Sonar(sonidoComer, transform.position);
     }
 
     private void UsePotion()
@@ -399,9 +409,8 @@ public class PlayerController : MonoBehaviour
         levelManager.ItemRemover(pocion);
         currentLife = Mathf.Min(currentLife + pocion.lifeBonus, maxLife);
         UpdateLife();
+        SonidoMundo.Sonar(sonidoCurarse, transform.position);
     }
-
-    // DA�O //
 
     public void KnockBack(float _knockbackForce, Vector2 _direct)
     {
@@ -420,7 +429,7 @@ public class PlayerController : MonoBehaviour
         knockback = false;
     }
 
-    public void TakeDamage(float damageTaken, bool usarArmadura = true)      
+    public void TakeDamage(float damageTaken, bool usarArmadura = true)
     {
         if (isDead == true)
         {
@@ -429,8 +438,8 @@ public class PlayerController : MonoBehaviour
 
         if (usarArmadura == true && GameManager.Instance != null && GameManager.Instance.ArmaduraActual != null)
         {
-            float reduccion = GameManager.Instance.ArmaduraActual.armorBonus;   
-            damageTaken = damageTaken * (1f - reduccion / 100f);        
+            float reduccion = GameManager.Instance.ArmaduraActual.armorBonus;
+            damageTaken = damageTaken * (1f - reduccion / 100f);
         }
 
         currentLife -= damageTaken;
@@ -443,6 +452,7 @@ public class PlayerController : MonoBehaviour
         else
         {
             animator.SetTrigger("Hit");
+            SonidoMundo.SonarAleatorio(sonidosDano, transform.position);
         }
     }
 
@@ -450,7 +460,8 @@ public class PlayerController : MonoBehaviour
     {
         isDead = true;
         rb.linearVelocity = Vector2.zero;
-        //AudioManager.Instance.PlaySFX(deathSFX);
+        SonidoMundo.Sonar(sonidoMorir, transform.position);
+        ActualizarLatido();
         animator.SetTrigger("Death");
 
         enabled = false;
@@ -485,9 +496,9 @@ public class PlayerController : MonoBehaviour
         {
             vidaText.text = currentLife + "/" + maxLife;
         }
-    }
 
-    // ZONA DE CRAFTEO //
+        ActualizarLatido();
+    }
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
@@ -509,7 +520,7 @@ public class PlayerController : MonoBehaviour
     {
         if (GameManager.Instance == null || GameManager.Instance.HasPlayerStats == false)
         {
-            return;     
+            return;
         }
 
         if (GameManager.Instance.PlayerLife <= 0)
@@ -525,9 +536,75 @@ public class PlayerController : MonoBehaviour
 
     private void OnDestroy()
     {
+        if (latido != null)
+        {
+            Destroy(latido);
+        }
+
         if (GameManager.Instance != null)
         {
             GameManager.Instance.SavePlayerStats(currentLife, currentHunger);
         }
+    }
+
+    private void ActualizarPasos()
+    {
+        if (movement == Vector2.zero || knockback == true)
+        {
+            pasoTimer = 0f;
+            return;
+        }
+
+        pasoTimer -= Time.deltaTime;
+
+        if (pasoTimer <= 0f)
+        {
+            pasoTimer = intervaloPasos;
+            SonidoMundo.SonarAleatorio(sonidosPaso, transform.position, 0.8f);
+        }
+    }
+
+    private void ComprobarHambre()
+    {
+        if (maxHunger <= 0f)
+        {
+            return;
+        }
+
+        bool hambriento = currentHunger / maxHunger <= umbralHambre;
+
+        if (hambriento == true && hambreSono == false)
+        {
+            hambreSono = true;
+            SonidoMundo.Sonar(sonidoHambre, transform.position);
+        }
+        else if (hambriento == false)
+        {
+            hambreSono = false;
+        }
+    }
+
+    private void ActualizarLatido()
+    {
+        bool debeSonar = sonidoLatido != null && AudioManager.instance != null
+            && isDead == false && isPaused == false
+            && currentLife > 0 && maxLife > 0
+            && currentLife / maxLife <= umbralVidaBaja;
+
+        if (debeSonar == true && latido == null)
+        {
+            latido = AudioManager.instance.PlayAndReturnSFX(sonidoLatido, transform.position, 0.8f, 1f, true);
+        }
+        else if (debeSonar == false && latido != null)
+        {
+            Destroy(latido);
+            latido = null;
+        }
+    }
+
+    private void SonarUI(AudioClip clip)
+    {
+        if (clip == null || AudioManager.instance == null) return;
+        AudioManager.instance.PlayUISFX(clip);
     }
 }
