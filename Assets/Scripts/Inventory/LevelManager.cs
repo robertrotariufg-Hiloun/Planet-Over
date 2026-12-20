@@ -325,13 +325,13 @@ public class LevelManager : MonoBehaviour
     {
         switch (tipo)
         {
-            case TipoRecurso.PlantaRoja: return "Planta roja";
-            case TipoRecurso.FragmentoMetal: return "Fragment de metall";
-            case TipoRecurso.Piedra: return "Pedra";
-            case TipoRecurso.PlantaAzul: return "Planta blava";
+            case TipoRecurso.PlantaRoja: return "Planta Roja";
+            case TipoRecurso.FragmentoMetal: return "Fragmento Metal";
+            case TipoRecurso.Piedra: return "Piedra";
+            case TipoRecurso.PlantaAzul: return "Planta Azul";
             case TipoRecurso.Fluorita: return "Fluorita";
-            case TipoRecurso.Mineral: return "Mineral";
-            case TipoRecurso.Comida: return "Carn";
+            case TipoRecurso.Mineral: return "Sugilita";
+            case TipoRecurso.Comida: return "Carne";
             default: return tipo.ToString();
         }
     }
