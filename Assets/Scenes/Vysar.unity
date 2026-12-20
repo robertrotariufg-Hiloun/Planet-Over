@@ -78798,7 +78798,7 @@ MonoBehaviour:
   isEscapePoint: 1
   disableAfterExpedition: 0
   esVentanaFinal: 0
-  sonidoSalir: {fileID: 0}
+  sonidoSalir: {fileID: 8300000, guid: deb227b9781ffd94ab16e29dee1870b2, type: 3}
 --- !u!4 &1972381006
 Transform:
   m_ObjectHideFlags: 0
