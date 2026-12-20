@@ -384,6 +384,15 @@ MonoBehaviour:
   flashDuration: 0.1
   knockbackDuration: 0.15
   deathFadeDuration: 1
+  contactDamage: 5
+  contactKnockback: 150
+  contactCooldown: 1
+  sonidoAviso: {fileID: 8300000, guid: b840ed460393dbf4eb430bf60efdb338, type: 3}
+  sonidosGolpe:
+  - {fileID: 8300000, guid: 791e5aa569d687a459bfdbddb5420285, type: 3}
+  - {fileID: 8300000, guid: bbed7565dee2f9e4983c2bfcea99bf26, type: 3}
+  sonidoMuerte: {fileID: 8300000, guid: fa3ab1e52c08bd546a0c1b2e8bf7c2ba, type: 3}
+  tiempoEntreAvisos: 4
 --- !u!114 &2924091218284777160
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -408,6 +417,7 @@ MonoBehaviour:
   weaponPivot: {fileID: 6075718009538912959}
   weapon: {fileID: 1662183745412734024}
   weaponHitbox: {fileID: 464208410789178157}
+  sonidoAtaque: {fileID: 8300000, guid: 1c1f0e3bb265a4c4f8583bac78113a3a, type: 3}
 --- !u!1 &8940923054024328719
 GameObject:
   m_ObjectHideFlags: 0

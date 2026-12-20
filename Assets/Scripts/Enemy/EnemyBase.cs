@@ -13,25 +13,32 @@ public class EnemyBase : MonoBehaviour
     private float knockBackForce;
     public bool knockback;
 
-    /*[Header("Drop")]
-    public string itemDrop;*/
-    
-    [Header("Ataque")]
-    public float stopDistance;      
-    public bool attacking;  
 
-    [Header("Audio")]
+    [Header("Ataque")]
+    public float stopDistance;
+    public bool attacking;
+
+    [Header("Sonidos")]
     [SerializeField]
-    private AudioClip hit;
+    private AudioClip sonidoAviso;
+    [SerializeField]
+    private AudioClip[] sonidosGolpe;
+    [SerializeField]
+    private AudioClip sonidoMuerte;
+    [SerializeField]
+    private AudioClip sonidoAtaque;
+    [SerializeField]
+    private float tiempoEntreAvisos = 4f;
+
+    private float proximoAviso;
 
     public bool playerDetected;
     public bool isDead = false;
     private Transform player;
-    private PlayerController playerController;   
+    private PlayerController playerController;
     public Rigidbody2D rb;
     public Animator animator;
     public LevelManager levelManager;
-
 
     public void Start()
     {
@@ -63,11 +70,9 @@ public class EnemyBase : MonoBehaviour
 
         if (playerDetected == true && attacking == false)
         {
-            // Ir hacia el player
             Vector2 direction = (player.position - transform.position).normalized;
             rb.linearVelocity = direction * speed;
 
-            // Girar sprite
             if (direction.x > 0)
             {
                 transform.eulerAngles = new Vector3(0, 180, 0);
@@ -87,12 +92,11 @@ public class EnemyBase : MonoBehaviour
                 rb.linearVelocity = Vector2.zero;
             }
         }
-        else if (playerDetected == true && attacking == true)  
+        else if (playerDetected == true && attacking == true)
         {
             rb.linearVelocity = Vector2.zero;
             UpdateAnimations(Vector2.zero);
 
-            // Si el player se aleja, vuelve a perseguirle
             float distanceSqr = (player.position - transform.position).sqrMagnitude;
 
             if (distanceSqr > stopDistance * stopDistance)
@@ -107,8 +111,6 @@ public class EnemyBase : MonoBehaviour
         }
     }
 
-    // ANIMACIONES //
-
     private void UpdateAnimations(Vector2 direction)
     {
         bool moviendose = direction != Vector2.zero;
@@ -122,12 +124,16 @@ public class EnemyBase : MonoBehaviour
         animator.SetBool("RunDown", abajo);
     }
 
-    // DETECTAR //
-
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.gameObject.CompareTag("Player"))
         {
+            if (playerDetected == false && Time.time >= proximoAviso)
+            {
+                proximoAviso = Time.time + tiempoEntreAvisos;
+                SonidoMundo.Sonar(sonidoAviso, transform.position);
+            }
+
             Invoke("StartMoving", animator.GetCurrentAnimatorStateInfo(0).length);
         }
     }
@@ -136,8 +142,6 @@ public class EnemyBase : MonoBehaviour
     {
         playerDetected = true;
     }
-
-    // ATACAR //
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
@@ -148,7 +152,7 @@ public class EnemyBase : MonoBehaviour
 
         if (collision.gameObject.CompareTag("Player"))
         {
-            //AudioManager.Instance.PlaySFX(hit);
+            SonidoMundo.Sonar(sonidoAtaque, transform.position);
 
             PlayerController player = collision.gameObject.GetComponent<PlayerController>();
             player.TakeDamage(damage);
@@ -158,8 +162,6 @@ public class EnemyBase : MonoBehaviour
             KnockBack(knockBackForce, direccionRebote);
         }
     }
-
-    // RECIBIR DAÑO //
 
     public void TakeDamage(float _damage)
     {
@@ -171,17 +173,22 @@ public class EnemyBase : MonoBehaviour
         life -= _damage;
         animator.SetTrigger("Hit");
 
+        if (life > 0)
+        {
+            SonidoMundo.SonarAleatorio(sonidosGolpe, transform.position);
+        }
+
         if (life <= 0)
         {
             isDead = true;
-            //AudioManager.Instance.PlaySFX(dead);
+            SonidoMundo.Sonar(sonidoMuerte, transform.position);
             Destroy(gameObject);
         }
     }
 
     public void KnockBack(float _knockbackForce, Vector2 _direct)
     {
-        knockback = true; 
+        knockback = true;
         rb.AddForce(_direct * _knockbackForce);
         Invoke("KnockbackEnd", 1f);
     }

@@ -31,6 +31,9 @@ public class ReptilianAttack : MonoBehaviour
     [SerializeField] private Transform weapon;
     [SerializeField] private ReptilianWeaponHitbox weaponHitbox;
 
+    [Header("Sonidos")]
+    [SerializeField] private AudioClip sonidoAtaque;
+
     private float nextAttackTime;
     private bool isAttacking;
 
@@ -57,7 +60,6 @@ public class ReptilianAttack : MonoBehaviour
         originalPivotRotation = weaponPivot.localRotation;
     }
 
-    // Col·loca l'arma segons la direcció de l'atac
     public void SetWeaponSide(Vector2 direction)
     {
         if (direction.sqrMagnitude < 0.01f)
@@ -68,7 +70,6 @@ public class ReptilianAttack : MonoBehaviour
         float offsetX = Mathf.Abs(originalPivotPosition.x);
         float offsetY = Mathf.Abs(originalPivotPosition.y);
 
-        // Dreta
         if (Mathf.Abs(direction.x) > Mathf.Abs(direction.y))
         {
             if (direction.x > 0)
@@ -82,7 +83,6 @@ public class ReptilianAttack : MonoBehaviour
                 weaponPivot.localScale = originalPivotScale;
                 directionRotation = Quaternion.identity;
             }
-            // Esquerra: reflecteix l'escala, no gira 180 graus
             else
             {
                 weaponPivot.localPosition = new Vector3(
@@ -100,7 +100,6 @@ public class ReptilianAttack : MonoBehaviour
                 directionRotation = Quaternion.identity;
             }
         }
-        // Amunt
         else if (direction.y > 0)
         {
             weaponPivot.localPosition = new Vector3(
@@ -112,7 +111,6 @@ public class ReptilianAttack : MonoBehaviour
             weaponPivot.localScale = originalPivotScale;
             directionRotation = Quaternion.Euler(0f, 0f, 90f);
         }
-        // Avall
         else
         {
             weaponPivot.localPosition = new Vector3(
@@ -128,7 +126,6 @@ public class ReptilianAttack : MonoBehaviour
         weaponPivot.localRotation = directionRotation;
     }
 
-    // Comprova si pot atacar
     public void TryAttack(Vector2 direction)
     {
         if (isAttacking || Time.time < nextAttackTime)
@@ -139,11 +136,12 @@ public class ReptilianAttack : MonoBehaviour
         StartCoroutine(AttackRoutine());
     }
 
-    // Executa l'animació de l'atac
     private IEnumerator AttackRoutine()
     {
         isAttacking = true;
         nextAttackTime = Time.time + cooldown;
+
+        SonidoMundo.Sonar(sonidoAtaque, transform.position);
 
         float timer = 0f;
         bool hitboxActive = false;
@@ -154,7 +152,6 @@ public class ReptilianAttack : MonoBehaviour
 
             float progress = Mathf.Clamp01(timer / attackDuration);
 
-            // Moviment de 0 -> angle final -> 0
             float movement = progress < 0.5f
                 ? progress * 2f
                 : (1f - progress) * 2f;
@@ -174,7 +171,6 @@ public class ReptilianAttack : MonoBehaviour
             }
             else
             {
-                // Thrust: adapta el sentit de rotació segons la direcció
                 float rotationDirection = weaponPivot.localScale.x < 0 ? 1f : -1f;
 
                 float angle = Mathf.Lerp(
@@ -187,7 +183,6 @@ public class ReptilianAttack : MonoBehaviour
                     Quaternion.Euler(0f, 0f, angle);
             }
 
-            // Activa el collider durant el cop
             if (!hitboxActive && timer >= hitboxStart)
             {
                 if (weaponHitbox != null)
@@ -210,7 +205,6 @@ public class ReptilianAttack : MonoBehaviour
         if (weaponHitbox != null)
             weaponHitbox.EndAttack();
 
-        // Recupera la rotació i posició de l'arma
         weaponPivot.localRotation = directionRotation;
         weapon.localPosition = originalWeaponPosition;
 

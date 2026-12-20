@@ -22,6 +22,10 @@ public class MineralController : MonoBehaviour
     [Header("EFECTO")]
     [SerializeField] private GameObject breakEffect;
 
+    [Header("SONIDOS")]
+    [SerializeField] private AudioClip[] sonidosPicar;
+    [SerializeField] private AudioClip sonidoRomper;
+
     private bool isBroken;
 
     public void TakeDamage(float damage)
@@ -36,9 +40,14 @@ public class MineralController : MonoBehaviour
         if (hits <= 0)
         {
             isBroken = true;
+            SonidoMundo.Sonar(sonidoRomper, transform.position);
             DropResource();
             Instantiate(breakEffect, transform.position, Quaternion.identity);
             Destroy(gameObject);
+        }
+        else
+        {
+            SonidoMundo.SonarAleatorio(sonidosPicar, transform.position);
         }
     }
 

@@ -1,4 +1,3 @@
-
 using System.Collections;
 using UnityEngine;
 
@@ -63,6 +62,13 @@ public class ReptilianEnemy : MonoBehaviour
     [SerializeField] private float contactKnockback = 150f;
     [SerializeField] private float contactCooldown = 1f;
 
+    [Header("Sonidos")]
+    [SerializeField] private AudioClip sonidoAviso;
+    [SerializeField] private AudioClip[] sonidosGolpe;
+    [SerializeField] private AudioClip sonidoMuerte;
+    [SerializeField] private float tiempoEntreAvisos = 4f;
+
+    private float proximoAviso;
     private float contactTimer;
 
     private Rigidbody2D rb;
@@ -165,7 +171,6 @@ public class ReptilianEnemy : MonoBehaviour
             return;
         }
 
-        // Evita que la IA anul·li l'impuls del knockback
         if (knockbackTimer > 0f)
         {
             knockbackTimer -= Time.fixedDeltaTime;
@@ -196,7 +201,6 @@ public class ReptilianEnemy : MonoBehaviour
         }
     }
 
-    // Detecta el jugador
     private void DetectPlayer()
     {
         player = null;
@@ -231,6 +235,12 @@ public class ReptilianEnemy : MonoBehaviour
             player = target.transform;
             lastKnownPosition = player.position;
 
+            if (currentState != EnemyState.Chase && Time.time >= proximoAviso)
+            {
+                proximoAviso = Time.time + tiempoEntreAvisos;
+                SonidoMundo.Sonar(sonidoAviso, transform.position);
+            }
+
             currentState = EnemyState.Chase;
             searching = false;
 
@@ -248,7 +258,6 @@ public class ReptilianEnemy : MonoBehaviour
         }
     }
 
-    // Persegueix i ataca el jugador
     private void ChasePlayer()
     {
         if (player == null)
@@ -267,7 +276,6 @@ public class ReptilianEnemy : MonoBehaviour
             UpdateVisual(facingDirection);
         }
 
-        // Atac a distància
         if (rangedAttack != null)
         {
             if (distance > rangedAttack.AttackRange)
@@ -280,7 +288,6 @@ public class ReptilianEnemy : MonoBehaviour
                 rangedAttack.TryAttack(facingDirection);
             }
         }
-        // Atac cos a cos
         else if (meleeAttack != null)
         {
             if (distance <= meleeAttack.AttackRange)
@@ -301,7 +308,6 @@ public class ReptilianEnemy : MonoBehaviour
         lastKnownPosition = player.position;
     }
 
-    // Busca l'última posició coneguda
     private void SearchLastPosition()
     {
         if (!searching)
@@ -354,7 +360,6 @@ public class ReptilianEnemy : MonoBehaviour
         }
     }
 
-    // Patrulla entre punts
     private void Patrol()
     {
         if (!canPatrol || !HasPatrolPoints())
@@ -393,7 +398,6 @@ public class ReptilianEnemy : MonoBehaviour
         Move(direction.normalized);
     }
 
-    // Torna al punt inicial
     private void ReturnToSpawn()
     {
         Vector2 direction = spawnPosition - rb.position;
@@ -435,7 +439,6 @@ public class ReptilianEnemy : MonoBehaviour
         UpdateMovementAnimation();
     }
 
-    // Actualitza la direcció de l'Animator
     private void UpdateVisual(Vector2 direction)
     {
         if (animator == null || direction.sqrMagnitude < 0.001f)
@@ -451,8 +454,6 @@ public class ReptilianEnemy : MonoBehaviour
         animator.SetInteger("Direction", directionValue);
     }
 
-    // Rep dany del jugador
-
     public void TakeDamage(float damage)
     {
         if (isDead)
@@ -460,7 +461,9 @@ public class ReptilianEnemy : MonoBehaviour
 
         currentHealth -= damage;
 
-        // Busca el jugador que ha provocat el cop
+        if (currentHealth > 0)
+            SonidoMundo.SonarAleatorio(sonidosGolpe, transform.position);
+
         PlayerController attackingPlayer = FindObjectOfType<PlayerController>();
 
         if (attackingPlayer != null)
@@ -485,8 +488,6 @@ public class ReptilianEnemy : MonoBehaviour
             Die();
     }
 
-
-    // Rep l'impuls del cop
     public void KnockBack(float force, Vector2 direction)
     {
         if (isDead)
@@ -501,17 +502,12 @@ public class ReptilianEnemy : MonoBehaviour
             ForceMode2D.Impulse
         );
 
-    //    Debug.Log("REPTILIAN: Knockback rebut! Força: " + force);
     }
-
-    // Efecte blanc quan rep un cop
 
     private IEnumerator DamageFlash()
     {
         if (spriteRenderer == null)
             yield break;
-
-      //  Debug.Log("REPTILIAN: Efecte de dany activat");
 
         spriteRenderer.color = Color.red;
 
@@ -523,8 +519,6 @@ public class ReptilianEnemy : MonoBehaviour
         flashCoroutine = null;
     }
 
-
-    // Gestiona la mort
     private void Die()
     {
         if (isDead)
@@ -532,54 +526,47 @@ public class ReptilianEnemy : MonoBehaviour
 
         isDead = true;
 
+        SonidoMundo.Sonar(sonidoMuerte, transform.position);
+
         StopMovement();
 
-        // Atura la física
         rb.simulated = false;
 
-        // Atura l'Animator
         if (animator != null)
             animator.enabled = false;
 
-        // Desactiva els atacs
         if (meleeAttack != null)
             meleeAttack.enabled = false;
 
         if (rangedAttack != null)
             rangedAttack.enabled = false;
 
-        // Desactiva el hitbox de l'arma
         ReptilianWeaponHitbox hitbox =
             GetComponentInChildren<ReptilianWeaponHitbox>();
 
         if (hitbox != null)
             hitbox.enabled = false;
 
-        // Desactiva tots els colliders
         Collider2D[] colliders =
             GetComponentsInChildren<Collider2D>();
 
         foreach (Collider2D col in colliders)
             col.enabled = false;
 
-        // Amaga la icona de cerca
         if (searchIcon != null)
             searchIcon.SetActive(false);
 
-        // Atura l'efecte de dany
         if (flashCoroutine != null)
         {
             StopCoroutine(flashCoroutine);
             flashCoroutine = null;
         }
 
-        // DROP
         DropResource();
 
         StartCoroutine(DeathFade());
     }
 
-    // Genera un recurs aleatori en morir
     private void DropResource()
     {
         float chance = Random.Range(0f, 100f);
@@ -612,7 +599,6 @@ public class ReptilianEnemy : MonoBehaviour
         }
     }
 
-    // Redueix l'alpha fins que desapareix
     private IEnumerator DeathFade()
     {
         if (spriteRenderer == null)
