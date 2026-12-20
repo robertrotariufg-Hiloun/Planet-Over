@@ -18,7 +18,7 @@ MonoBehaviour:
   lifeBonus: 0
   objectImage: {fileID: 0}
   itemName: SWORD LVL2
-  description: "+10 de da\xF1o."
+  description: "Haces +10 de da\xF1o."
   LVL: LVL 2
   redPlant: 0
   bluePlant: 0
