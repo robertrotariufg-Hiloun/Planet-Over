@@ -198,10 +198,11 @@ MonoBehaviour:
   maxLife: 100
   currentLife: 100
   isDead: 0
-  vidaText: {fileID: 0}
   baseDamage: 15
   damage: 15
   damage_2: 1
+  canAttack: 1
+  isPlayer2: 0
   weaponPivot: {fileID: 3739450010288306826}
   turnSpeed: 900
   maxHunger: 100
@@ -214,6 +215,29 @@ MonoBehaviour:
   hungerBar: {fileID: 0}
   healthBar: {fileID: 0}
   knockback: 0
+  canvasPause: {fileID: 0}
+  canvasSettings: {fileID: 0}
+  sonidosPaso:
+  - {fileID: 8300000, guid: 6b31838ef416a6c4999f9249e4efbbfe, type: 3}
+  - {fileID: 8300000, guid: 23d4d9414fc1b034fb7a5f758f380edf, type: 3}
+  - {fileID: 8300000, guid: cf46d83ce65d17945af45d42005e8bbb, type: 3}
+  intervaloPasos: 0.35
+  sonidosAtaque:
+  - {fileID: 8300000, guid: c4eb15ccfab84924a95a44d4593a63de, type: 3}
+  - {fileID: 8300000, guid: b73f83520b90c18409858aa90caec37e, type: 3}
+  - {fileID: 8300000, guid: 610706c33616647488b30bb06dbc2b90, type: 3}
+  sonidosDano:
+  - {fileID: 8300000, guid: 547c27d08848c0b4fbda303e6fa250b7, type: 3}
+  - {fileID: 8300000, guid: 9470a66111a77064c94c28de07131033, type: 3}
+  sonidoMorir: {fileID: 8300000, guid: d37c4f9f470f5b649a2b7521611ee3a7, type: 3}
+  sonidoCurarse: {fileID: 8300000, guid: a885912fb4c0873418a63ab8410129c5, type: 3}
+  sonidoComer: {fileID: 8300000, guid: 9ebcb70c5b7aa4749875155ac28142a3, type: 3}
+  sonidoHambre: {fileID: 8300000, guid: 3010f86cccb730640a5cebf608074f7d, type: 3}
+  umbralHambre: 0.2
+  sonidoLatido: {fileID: 8300000, guid: d8b875dd50110e04ab33a30ccb7569b2, type: 3}
+  umbralVidaBaja: 0.25
+  sonidoPausaAbrir: {fileID: 8300000, guid: a200dd3f427e30145a3322967618a9dc, type: 3}
+  sonidoPausaCerrar: {fileID: 8300000, guid: 0127f4898079e99469ea8ad9fa1ac05e, type: 3}
 --- !u!1 &9007056287525623501
 GameObject:
   m_ObjectHideFlags: 0
