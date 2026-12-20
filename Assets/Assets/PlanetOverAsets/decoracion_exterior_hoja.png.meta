@@ -1,0 +1,1131 @@
+fileFormatVersion: 2
+guid: bb21a70ff7a9079409aa8d8338178fec
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3257649950701728128
+    second: decoracion_exterior_hoja_0
+  - first:
+      213: 7776779593915391041
+    second: decoracion_exterior_hoja_1
+  - first:
+      213: 3643786638761858252
+    second: decoracion_exterior_hoja_2
+  - first:
+      213: -1964296955169178927
+    second: decoracion_exterior_hoja_3
+  - first:
+      213: 1790371722876825775
+    second: decoracion_exterior_hoja_4
+  - first:
+      213: 3077737927841578288
+    second: decoracion_exterior_hoja_5
+  - first:
+      213: 4316560883074079289
+    second: decoracion_exterior_hoja_6
+  - first:
+      213: -8657777116537642979
+    second: decoracion_exterior_hoja_7
+  - first:
+      213: -6835277993016959569
+    second: decoracion_exterior_hoja_8
+  - first:
+      213: 9152984030291361788
+    second: decoracion_exterior_hoja_9
+  - first:
+      213: 4622210975368038055
+    second: decoracion_exterior_hoja_10
+  - first:
+      213: 5687790819853420065
+    second: decoracion_exterior_hoja_11
+  - first:
+      213: 5773975326613475011
+    second: decoracion_exterior_hoja_12
+  - first:
+      213: 1327974885504860824
+    second: decoracion_exterior_hoja_13
+  - first:
+      213: -7617857631096054536
+    second: decoracion_exterior_hoja_14
+  - first:
+      213: -4422959688887078792
+    second: decoracion_exterior_hoja_15
+  - first:
+      213: 6499761809682412888
+    second: decoracion_exterior_hoja_16
+  - first:
+      213: 7533930448850994883
+    second: decoracion_exterior_hoja_17
+  - first:
+      213: -1597689913664401881
+    second: decoracion_exterior_hoja_18
+  - first:
+      213: -1630197233093863260
+    second: decoracion_exterior_hoja_19
+  - first:
+      213: -4798525231733521087
+    second: decoracion_exterior_hoja_20
+  - first:
+      213: -5925253862494624731
+    second: decoracion_exterior_hoja_21
+  - first:
+      213: -794020027155448730
+    second: decoracion_exterior_hoja_22
+  - first:
+      213: 4643009199174544042
+    second: decoracion_exterior_hoja_23
+  - first:
+      213: -7685180147729660374
+    second: decoracion_exterior_hoja_24
+  - first:
+      213: -2293969921411793602
+    second: decoracion_exterior_hoja_25
+  - first:
+      213: 4978778517560730130
+    second: decoracion_exterior_hoja_26
+  - first:
+      213: -2994263346834880478
+    second: decoracion_exterior_hoja_27
+  - first:
+      213: -402210953680241449
+    second: decoracion_exterior_hoja_28
+  - first:
+      213: -8713983090143245609
+    second: decoracion_exterior_hoja_29
+  - first:
+      213: -207562628491794125
+    second: decoracion_exterior_hoja_30
+  - first:
+      213: 965878111544012735
+    second: decoracion_exterior_hoja_31
+  - first:
+      213: -8500832601828049202
+    second: decoracion_exterior_hoja_32
+  - first:
+      213: -8428271887234643968
+    second: decoracion_exterior_hoja_33
+  - first:
+      213: 368438467331319912
+    second: decoracion_exterior_hoja_34
+  - first:
+      213: -4267443339648833241
+    second: decoracion_exterior_hoja_35
+  - first:
+      213: 8533223014481668198
+    second: decoracion_exterior_hoja_36
+  - first:
+      213: -5206979421496460202
+    second: decoracion_exterior_hoja_37
+  - first:
+      213: 4551930116766206041
+    second: decoracion_exterior_hoja_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 15
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 38
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08ecadd21a08ac2d0800000000000000
+      internalID: -3257649950701728128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_1
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 31
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c55d766dbaceb60800000000000000
+      internalID: 7776779593915391041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_2
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 44
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc417b074a4519230800000000000000
+      internalID: 3643786638761858252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_3
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 44
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da72c9935a6db4e0800000000000000
+      internalID: -1964296955169178927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_4
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 48
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa03afd989da8d810800000000000000
+      internalID: 1790371722876825775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_5
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 44
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03d7ebcb65256ba20800000000000000
+      internalID: 3077737927841578288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_6
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 43
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a1af6c04187eb30800000000000000
+      internalID: 4316560883074079289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_7
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 47
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d10a448559569d780800000000000000
+      internalID: -8657777116537642979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_8
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 44
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faddd2551e63421a0800000000000000
+      internalID: -6835277993016959569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_9
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 40
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfff6502b7ee50f70800000000000000
+      internalID: 9152984030291361788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_10
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 46
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a649bf7464652040800000000000000
+      internalID: 4622210975368038055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_11
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 38
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 126471e8d971fee40800000000000000
+      internalID: 5687790819853420065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_12
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 45
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce8aacb7f7412050800000000000000
+      internalID: 5773975326613475011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_13
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 49
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89248295f1aed6210800000000000000
+      internalID: 1327974885504860824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_14
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 35
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc550d78dee74690800000000000000
+      internalID: -7617857631096054536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_15
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 36
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8707308c89d7e92c0800000000000000
+      internalID: -4422959688887078792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_16
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 35
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85535cebdeac33a50800000000000000
+      internalID: 6499761809682412888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_17
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 45
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c64346a3d5ed8860800000000000000
+      internalID: 7533930448850994883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_18
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 46
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e0fca0d7dd3d9e0800000000000000
+      internalID: -1597689913664401881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_19
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 41
+        width: 35
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a89d9fe0406069e0800000000000000
+      internalID: -1630197233093863260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_20
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 50
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14546c4b9b6386db0800000000000000
+      internalID: -4798525231733521087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_21
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 22
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5242ff1610545cda0800000000000000
+      internalID: -5925253862494624731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_22
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 12
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c7ad00ef21bf4f0800000000000000
+      internalID: -794020027155448730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_23
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 12
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa6ba554484f6040800000000000000
+      internalID: 4643009199174544042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_24
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 12
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2680bb9f51c85590800000000000000
+      internalID: -7685180147729660374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_25
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 16
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3db1dca28e2a20e0800000000000000
+      internalID: -2293969921411793602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_26
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 13
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 212ad8adeac281540800000000000000
+      internalID: 4978778517560730130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_27
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 18
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2284fefa95d3276d0800000000000000
+      internalID: -2994263346834880478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_28
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 16
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc3e15c44f0b6af0800000000000000
+      internalID: -402210953680241449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_29
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 11
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da40455c86b11780800000000000000
+      internalID: -8713983090143245609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_30
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 15
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 339a91c93e69e1df0800000000000000
+      internalID: -207562628491794125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_31
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 10
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbfe7e6660d776d00800000000000000
+      internalID: 965878111544012735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_32
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 16
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecebaf8b9c9f60a80800000000000000
+      internalID: -8500832601828049202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_33
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 20
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 008c7fa9f53c80b80800000000000000
+      internalID: -8428271887234643968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_34
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 3
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8686fde75d4fc1500800000000000000
+      internalID: 368438467331319912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_35
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 14
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 729ef1974eef6c4c0800000000000000
+      internalID: -4267443339648833241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_36
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 16
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6682e57ee191c6670800000000000000
+      internalID: 8533223014481668198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_37
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 18
+        width: 27
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c3feccdc71db7b0800000000000000
+      internalID: -5206979421496460202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_exterior_hoja_38
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 16
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9588044f254bb2f30800000000000000
+      internalID: 4551930116766206041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      decoracion_exterior_hoja_0: -3257649950701728128
+      decoracion_exterior_hoja_1: 7776779593915391041
+      decoracion_exterior_hoja_10: 4622210975368038055
+      decoracion_exterior_hoja_11: 5687790819853420065
+      decoracion_exterior_hoja_12: 5773975326613475011
+      decoracion_exterior_hoja_13: 1327974885504860824
+      decoracion_exterior_hoja_14: -7617857631096054536
+      decoracion_exterior_hoja_15: -4422959688887078792
+      decoracion_exterior_hoja_16: 6499761809682412888
+      decoracion_exterior_hoja_17: 7533930448850994883
+      decoracion_exterior_hoja_18: -1597689913664401881
+      decoracion_exterior_hoja_19: -1630197233093863260
+      decoracion_exterior_hoja_2: 3643786638761858252
+      decoracion_exterior_hoja_20: -4798525231733521087
+      decoracion_exterior_hoja_21: -5925253862494624731
+      decoracion_exterior_hoja_22: -794020027155448730
+      decoracion_exterior_hoja_23: 4643009199174544042
+      decoracion_exterior_hoja_24: -7685180147729660374
+      decoracion_exterior_hoja_25: -2293969921411793602
+      decoracion_exterior_hoja_26: 4978778517560730130
+      decoracion_exterior_hoja_27: -2994263346834880478
+      decoracion_exterior_hoja_28: -402210953680241449
+      decoracion_exterior_hoja_29: -8713983090143245609
+      decoracion_exterior_hoja_3: -1964296955169178927
+      decoracion_exterior_hoja_30: -207562628491794125
+      decoracion_exterior_hoja_31: 965878111544012735
+      decoracion_exterior_hoja_32: -8500832601828049202
+      decoracion_exterior_hoja_33: -8428271887234643968
+      decoracion_exterior_hoja_34: 368438467331319912
+      decoracion_exterior_hoja_35: -4267443339648833241
+      decoracion_exterior_hoja_36: 8533223014481668198
+      decoracion_exterior_hoja_37: -5206979421496460202
+      decoracion_exterior_hoja_38: 4551930116766206041
+      decoracion_exterior_hoja_4: 1790371722876825775
+      decoracion_exterior_hoja_5: 3077737927841578288
+      decoracion_exterior_hoja_6: 4316560883074079289
+      decoracion_exterior_hoja_7: -8657777116537642979
+      decoracion_exterior_hoja_8: -6835277993016959569
+      decoracion_exterior_hoja_9: 9152984030291361788
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
