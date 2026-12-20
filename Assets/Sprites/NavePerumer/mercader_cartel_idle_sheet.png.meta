@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: 3781d6e34a2aea24b90ae9036e9f2aa1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2503160860495613569
+    second: mercader_cartel_idle_sheet_0
+  - first:
+      213: 1368033785572209621
+    second: mercader_cartel_idle_sheet_1
+  - first:
+      213: 7099275920790829671
+    second: mercader_cartel_idle_sheet_2
+  - first:
+      213: 1790232353705856475
+    second: mercader_cartel_idle_sheet_3
+  - first:
+      213: -6531223389990535616
+    second: mercader_cartel_idle_sheet_4
+  - first:
+      213: 608153105901606053
+    second: mercader_cartel_idle_sheet_5
+  - first:
+      213: 5740350791512114169
+    second: mercader_cartel_idle_sheet_6
+  - first:
+      213: 3638749634707662242
+    second: mercader_cartel_idle_sheet_7
+  - first:
+      213: -7631493750299988186
+    second: mercader_cartel_idle_sheet_8
+  - first:
+      213: 8401605092676336230
+    second: mercader_cartel_idle_sheet_9
+  - first:
+      213: 8116611749464074105
+    second: mercader_cartel_idle_sheet_10
+  - first:
+      213: 479182142234614260
+    second: mercader_cartel_idle_sheet_11
+  - first:
+      213: 6816945279005085915
+    second: mercader_cartel_idle_sheet_12
+  - first:
+      213: 9028884266623238710
+    second: mercader_cartel_idle_sheet_13
+  - first:
+      213: -6155758962809783757
+    second: mercader_cartel_idle_sheet_14
+  - first:
+      213: 6850083433408185881
+    second: mercader_cartel_idle_sheet_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mercader_cartel_idle_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1057
+        width: 437
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e80815a830db220800000000000000
+      internalID: 2503160860495613569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_idle_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 1057
+        width: 437
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3b3c5da7b3cf210800000000000000
+      internalID: 1368033785572209621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_idle_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 1057
+        width: 437
+        height: 320
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76ab83d16d1b58260800000000000000
+      internalID: 7099275920790829671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_idle_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 1057
+        width: 437
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd8c0437de28d810800000000000000
+      internalID: 1790232353705856475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_idle_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 709
+        width: 437
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e34e24eee6c55a0800000000000000
+      internalID: -6531223389990535616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_idle_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 709
+        width: 437
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4d0561708907800800000000000000
+      internalID: 608153105901606053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_idle_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 709
+        width: 437
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f3463691a2d9af40800000000000000
+      internalID: 5740350791512114169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_idle_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 709
+        width: 437
+        height: 327
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a5255b838f6f7230800000000000000
+      internalID: 3638749634707662242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_idle_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 361
+        width: 437
+        height: 327
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f61c31edc771690800000000000000
+      internalID: -7631493750299988186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_idle_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 361
+        width: 437
+        height: 327
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66af514715f789470800000000000000
+      internalID: 8401605092676336230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_idle_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 361
+        width: 437
+        height: 327
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 977619ae16ff3a070800000000000000
+      internalID: 8116611749464074105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_idle_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 361
+        width: 437
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9da9a9e9566a600800000000000000
+      internalID: 479182142234614260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_idle_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 13
+        width: 437
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0df501d97aa9e50800000000000000
+      internalID: 6816945279005085915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_idle_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 13
+        width: 437
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6320136476a0d4d70800000000000000
+      internalID: 9028884266623238710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_idle_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 13
+        width: 437
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33abbc286d9529aa0800000000000000
+      internalID: -6155758962809783757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_idle_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 13
+        width: 437
+        height: 320
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9164512e692601f50800000000000000
+      internalID: 6850083433408185881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      mercader_cartel_idle_sheet_0: 2503160860495613569
+      mercader_cartel_idle_sheet_1: 1368033785572209621
+      mercader_cartel_idle_sheet_10: 8116611749464074105
+      mercader_cartel_idle_sheet_11: 479182142234614260
+      mercader_cartel_idle_sheet_12: 6816945279005085915
+      mercader_cartel_idle_sheet_13: 9028884266623238710
+      mercader_cartel_idle_sheet_14: -6155758962809783757
+      mercader_cartel_idle_sheet_15: 6850083433408185881
+      mercader_cartel_idle_sheet_2: 7099275920790829671
+      mercader_cartel_idle_sheet_3: 1790232353705856475
+      mercader_cartel_idle_sheet_4: -6531223389990535616
+      mercader_cartel_idle_sheet_5: 608153105901606053
+      mercader_cartel_idle_sheet_6: 5740350791512114169
+      mercader_cartel_idle_sheet_7: 3638749634707662242
+      mercader_cartel_idle_sheet_8: -7631493750299988186
+      mercader_cartel_idle_sheet_9: 8401605092676336230
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: abb575bd4e72e994ca6a692ab226a839
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3189900084715010398
+    second: mercader_cartel_sacar_sheet_0
+  - first:
+      213: 94421816064260195
+    second: mercader_cartel_sacar_sheet_1
+  - first:
+      213: 1154469281401653894
+    second: mercader_cartel_sacar_sheet_2
+  - first:
+      213: 3913769383887709746
+    second: mercader_cartel_sacar_sheet_3
+  - first:
+      213: 7279012858998715029
+    second: mercader_cartel_sacar_sheet_4
+  - first:
+      213: 4337057486301536691
+    second: mercader_cartel_sacar_sheet_5
+  - first:
+      213: -3679305507376942800
+    second: mercader_cartel_sacar_sheet_6
+  - first:
+      213: 3291623705536501194
+    second: mercader_cartel_sacar_sheet_7
+  - first:
+      213: 2294588938835358065
+    second: mercader_cartel_sacar_sheet_8
+  - first:
+      213: 35308144699415683
+    second: mercader_cartel_sacar_sheet_9
+  - first:
+      213: 3159639776405546508
+    second: mercader_cartel_sacar_sheet_10
+  - first:
+      213: 2020305311624533544
+    second: mercader_cartel_sacar_sheet_11
+  - first:
+      213: 3971072893147687045
+    second: mercader_cartel_sacar_sheet_12
+  - first:
+      213: 2280451956748372824
+    second: mercader_cartel_sacar_sheet_13
+  - first:
+      213: 3592487120806416694
+    second: mercader_cartel_sacar_sheet_14
+  - first:
+      213: 3157108404032117969
+    second: mercader_cartel_sacar_sheet_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mercader_cartel_sacar_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1057
+        width: 430
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a6c29516c23bb3d0800000000000000
+      internalID: -3189900084715010398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_sacar_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 1057
+        width: 430
+        height: 311
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368be8534247f4100800000000000000
+      internalID: 94421816064260195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_sacar_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 1057
+        width: 430
+        height: 297
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68acb0ed1bf750010800000000000000
+      internalID: 1154469281401653894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_sacar_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 1057
+        width: 430
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2362d63c480805630800000000000000
+      internalID: 3913769383887709746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_sacar_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 709
+        width: 430
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5927e1021af340560800000000000000
+      internalID: 7279012858998715029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_sacar_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 709
+        width: 437
+        height: 305
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b1a3791ec2503c30800000000000000
+      internalID: 4337057486301536691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_sacar_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 709
+        width: 437
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 031b8a4822b70fcc0800000000000000
+      internalID: -3679305507376942800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_sacar_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 709
+        width: 437
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac512c602523ead20800000000000000
+      internalID: 3291623705536501194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_sacar_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 361
+        width: 437
+        height: 331
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17172dc8b7408df10800000000000000
+      internalID: 2294588938835358065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_sacar_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 361
+        width: 437
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c9c7e02907d7000800000000000000
+      internalID: 35308144699415683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_sacar_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 361
+        width: 437
+        height: 327
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c06e8dad2ab49db20800000000000000
+      internalID: 3159639776405546508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_sacar_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 361
+        width: 437
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82617351af0990c10800000000000000
+      internalID: 2020305311624533544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_sacar_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 13
+        width: 437
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5882045b1c51c1730800000000000000
+      internalID: 3971072893147687045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_sacar_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 13
+        width: 437
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85bc459e8fac5af10800000000000000
+      internalID: 2280451956748372824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_sacar_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 13
+        width: 437
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63115d7a0041bd130800000000000000
+      internalID: 3592487120806416694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_cartel_sacar_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 13
+        width: 437
+        height: 320
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc1cbbcd5d40db20800000000000000
+      internalID: 3157108404032117969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      mercader_cartel_sacar_sheet_0: -3189900084715010398
+      mercader_cartel_sacar_sheet_1: 94421816064260195
+      mercader_cartel_sacar_sheet_10: 3159639776405546508
+      mercader_cartel_sacar_sheet_11: 2020305311624533544
+      mercader_cartel_sacar_sheet_12: 3971072893147687045
+      mercader_cartel_sacar_sheet_13: 2280451956748372824
+      mercader_cartel_sacar_sheet_14: 3592487120806416694
+      mercader_cartel_sacar_sheet_15: 3157108404032117969
+      mercader_cartel_sacar_sheet_2: 1154469281401653894
+      mercader_cartel_sacar_sheet_3: 3913769383887709746
+      mercader_cartel_sacar_sheet_4: 7279012858998715029
+      mercader_cartel_sacar_sheet_5: 4337057486301536691
+      mercader_cartel_sacar_sheet_6: -3679305507376942800
+      mercader_cartel_sacar_sheet_7: 3291623705536501194
+      mercader_cartel_sacar_sheet_8: 2294588938835358065
+      mercader_cartel_sacar_sheet_9: 35308144699415683
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

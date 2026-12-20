@@ -1,55 +1,55 @@
 fileFormatVersion: 2
-guid: c8fb70e9fe5a86441a68d077f965b370
+guid: b276c4b36d9a9664190cc255bbacca5a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8077530418087066559
-    second: PerumerSpriteSheelt_0
+      213: -4211020103235495466
+    second: mercader_idle_sheet_0
   - first:
-      213: -8041374057813582776
-    second: PerumerSpriteSheelt_1
+      213: 1354347038846376006
+    second: mercader_idle_sheet_1
   - first:
-      213: 8768109935549364947
-    second: PerumerSpriteSheelt_2
+      213: -5080440679123700593
+    second: mercader_idle_sheet_2
   - first:
-      213: 8104659786316361517
-    second: PerumerSpriteSheelt_3
+      213: -3652045138658197862
+    second: mercader_idle_sheet_3
   - first:
-      213: 1701861692922099437
-    second: PerumerSpriteSheelt_4
+      213: -1176010708667480097
+    second: mercader_idle_sheet_4
   - first:
-      213: -3819722973069890196
-    second: PerumerSpriteSheelt_5
+      213: 7937292908861530441
+    second: mercader_idle_sheet_5
   - first:
-      213: 2936877299545312724
-    second: PerumerSpriteSheelt_6
+      213: 3253899250590578233
+    second: mercader_idle_sheet_6
   - first:
-      213: 7045764129690082408
-    second: PerumerSpriteSheelt_7
+      213: -2928065403968591115
+    second: mercader_idle_sheet_7
   - first:
-      213: 3264335783329131991
-    second: PerumerSpriteSheelt_8
+      213: 2089522051968099774
+    second: mercader_idle_sheet_8
   - first:
-      213: -3157274440987355858
-    second: PerumerSpriteSheelt_9
+      213: -1407705684252603237
+    second: mercader_idle_sheet_9
   - first:
-      213: 2259286691954059657
-    second: PerumerSpriteSheelt_10
+      213: 3459196163910386867
+    second: mercader_idle_sheet_10
   - first:
-      213: 5428037888813860804
-    second: PerumerSpriteSheelt_11
+      213: 2966930121670673376
+    second: mercader_idle_sheet_11
   - first:
-      213: -8933179610116093441
-    second: PerumerSpriteSheelt_12
+      213: 1512838182617788773
+    second: mercader_idle_sheet_12
   - first:
-      213: -3121830483660512304
-    second: PerumerSpriteSheelt_13
+      213: 4789784410404481926
+    second: mercader_idle_sheet_13
   - first:
-      213: 103530872804915071
-    second: PerumerSpriteSheelt_14
+      213: -8806172507914482206
+    second: mercader_idle_sheet_14
   - first:
-      213: 3348204675730978369
-    second: PerumerSpriteSheelt_15
+      213: -3878228591857863969
+    second: mercader_idle_sheet_15
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -117,7 +117,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 16384
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 0
@@ -145,13 +145,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: PerumerSpriteSheelt_0
+      name: mercader_idle_sheet_0
       rect:
         serializedVersion: 2
-        x: 13
-        y: 1059
-        width: 430
-        height: 323
+        x: 14
+        y: 1058
+        width: 428
+        height: 317
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -160,20 +160,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 144028f91e8d6ef80800000000000000
-      internalID: -8077530418087066559
+      spriteID: 6d99e9ce6837f85c0800000000000000
+      internalID: -4211020103235495466
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PerumerSpriteSheelt_1
+      name: mercader_idle_sheet_1
       rect:
         serializedVersion: 2
-        x: 467
-        y: 1059
-        width: 430
-        height: 323
+        x: 468
+        y: 1058
+        width: 428
+        height: 317
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -182,20 +182,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 84cdaf146ec476090800000000000000
-      internalID: -8041374057813582776
+      spriteID: 6485a09c47b9bc210800000000000000
+      internalID: 1354347038846376006
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PerumerSpriteSheelt_2
+      name: mercader_idle_sheet_2
       rect:
         serializedVersion: 2
-        x: 921
-        y: 1059
-        width: 430
-        height: 323
+        x: 922
+        y: 1058
+        width: 428
+        height: 318
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -204,20 +204,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3da3efbe7859ea970800000000000000
-      internalID: 8768109935549364947
+      spriteID: f843362ae16ae79b0800000000000000
+      internalID: -5080440679123700593
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PerumerSpriteSheelt_3
+      name: mercader_idle_sheet_3
       rect:
         serializedVersion: 2
-        x: 1375
-        y: 1059
-        width: 430
-        height: 323
+        x: 1376
+        y: 1058
+        width: 428
+        height: 319
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -226,19 +226,85 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d2fa7c4a229897070800000000000000
-      internalID: 8104659786316361517
+      spriteID: a9ef596bb44515dc0800000000000000
+      internalID: -3652045138658197862
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PerumerSpriteSheelt_4
+      name: mercader_idle_sheet_4
       rect:
         serializedVersion: 2
-        x: 13
-        y: 712
-        width: 430
+        x: 14
+        y: 710
+        width: 428
+        height: 320
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7c1d1cd78fdafe0800000000000000
+      internalID: -1176010708667480097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_idle_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 710
+        width: 428
+        height: 322
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9412be6d8dde62e60800000000000000
+      internalID: 7937292908861530441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_idle_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 710
+        width: 428
+        height: 324
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9367c56e02c282d20800000000000000
+      internalID: 3253899250590578233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mercader_idle_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 710
+        width: 428
         height: 325
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -248,19 +314,19 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: de6777f513a3e9710800000000000000
-      internalID: 1701861692922099437
+      spriteID: 5fa6755570c6d57d0800000000000000
+      internalID: -2928065403968591115
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PerumerSpriteSheelt_5
+      name: mercader_idle_sheet_8
       rect:
         serializedVersion: 2
-        x: 467
-        y: 712
-        width: 430
+        x: 14
+        y: 362
+        width: 428
         height: 325
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -270,19 +336,19 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c6d25c9913e9dfac0800000000000000
-      internalID: -3819722973069890196
+      spriteID: eb567e94c397ffc10800000000000000
+      internalID: 2089522051968099774
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PerumerSpriteSheelt_6
+      name: mercader_idle_sheet_9
       rect:
         serializedVersion: 2
-        x: 921
-        y: 712
-        width: 430
+        x: 468
+        y: 362
+        width: 428
         height: 325
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -292,19 +358,19 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4dd8e4cf752e1c820800000000000000
-      internalID: 2936877299545312724
+      spriteID: b9c43d57323d67ce0800000000000000
+      internalID: -1407705684252603237
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PerumerSpriteSheelt_7
+      name: mercader_idle_sheet_10
       rect:
         serializedVersion: 2
-        x: 1375
-        y: 712
-        width: 430
+        x: 922
+        y: 362
+        width: 428
         height: 325
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -314,20 +380,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 86cdd59552597c160800000000000000
-      internalID: 7045764129690082408
+      spriteID: 3b4c54e5598810030800000000000000
+      internalID: 3459196163910386867
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PerumerSpriteSheelt_8
+      name: mercader_idle_sheet_11
       rect:
         serializedVersion: 2
-        x: 13
-        y: 364
-        width: 430
-        height: 325
+        x: 1376
+        y: 362
+        width: 428
+        height: 324
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -336,20 +402,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7ddede889104d4d20800000000000000
-      internalID: 3264335783329131991
+      spriteID: 0e34697e937ac2920800000000000000
+      internalID: 2966930121670673376
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PerumerSpriteSheelt_9
+      name: mercader_idle_sheet_12
       rect:
         serializedVersion: 2
-        x: 467
-        y: 364
-        width: 430
-        height: 325
+        x: 14
+        y: 14
+        width: 428
+        height: 322
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -358,20 +424,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e255786bf9b1f24d0800000000000000
-      internalID: -3157274440987355858
+      spriteID: 561b49dcf4eaef410800000000000000
+      internalID: 1512838182617788773
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PerumerSpriteSheelt_10
+      name: mercader_idle_sheet_13
       rect:
         serializedVersion: 2
-        x: 921
-        y: 364
-        width: 430
-        height: 325
+        x: 468
+        y: 14
+        width: 428
+        height: 320
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -380,20 +446,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 98960bfa6499a5f10800000000000000
-      internalID: 2259286691954059657
+      spriteID: 68becdc3b8bb87240800000000000000
+      internalID: 4789784410404481926
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PerumerSpriteSheelt_11
+      name: mercader_idle_sheet_14
       rect:
         serializedVersion: 2
-        x: 1375
-        y: 364
-        width: 430
-        height: 325
+        x: 922
+        y: 14
+        width: 428
+        height: 319
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -402,20 +468,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4c78c1e63b3445b40800000000000000
-      internalID: 5428037888813860804
+      spriteID: 2ed42fad2c03ac580800000000000000
+      internalID: -8806172507914482206
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PerumerSpriteSheelt_12
+      name: mercader_idle_sheet_15
       rect:
         serializedVersion: 2
-        x: 13
-        y: 16
-        width: 430
-        height: 325
+        x: 1376
+        y: 14
+        width: 428
+        height: 318
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -424,74 +490,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ff984408978f60480800000000000000
-      internalID: -8933179610116093441
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: PerumerSpriteSheelt_13
-      rect:
-        serializedVersion: 2
-        x: 467
-        y: 16
-        width: 430
-        height: 325
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0d3ed6c17b70da4d0800000000000000
-      internalID: -3121830483660512304
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: PerumerSpriteSheelt_14
-      rect:
-        serializedVersion: 2
-        x: 921
-        y: 16
-        width: 430
-        height: 325
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f77b2d0c7c0df6100800000000000000
-      internalID: 103530872804915071
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: PerumerSpriteSheelt_15
-      rect:
-        serializedVersion: 2
-        x: 1375
-        y: 16
-        width: 430
-        height: 325
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1463f3cb966377e20800000000000000
-      internalID: 3348204675730978369
+      spriteID: fd27c88b4a3cd2ac0800000000000000
+      internalID: -3878228591857863969
       vertices: []
       indices: 
       edges: []
@@ -500,7 +500,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: b12fbfe166220e74388954351d18cecb
+    spriteID: 410bf1ab5d4f09f4dac33ef1cbb354ca
     internalID: 0
     vertices: []
     indices: 
@@ -508,24 +508,26 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      PerumerSpriteSheelt_0: -8077530418087066559
-      PerumerSpriteSheelt_1: -8041374057813582776
-      PerumerSpriteSheelt_10: 2259286691954059657
-      PerumerSpriteSheelt_11: 5428037888813860804
-      PerumerSpriteSheelt_12: -8933179610116093441
-      PerumerSpriteSheelt_13: -3121830483660512304
-      PerumerSpriteSheelt_14: 103530872804915071
-      PerumerSpriteSheelt_15: 3348204675730978369
-      PerumerSpriteSheelt_2: 8768109935549364947
-      PerumerSpriteSheelt_3: 8104659786316361517
-      PerumerSpriteSheelt_4: 1701861692922099437
-      PerumerSpriteSheelt_5: -3819722973069890196
-      PerumerSpriteSheelt_6: 2936877299545312724
-      PerumerSpriteSheelt_7: 7045764129690082408
-      PerumerSpriteSheelt_8: 3264335783329131991
-      PerumerSpriteSheelt_9: -3157274440987355858
+      mercader_idle_sheet_0: -4211020103235495466
+      mercader_idle_sheet_1: 1354347038846376006
+      mercader_idle_sheet_10: 3459196163910386867
+      mercader_idle_sheet_11: 2966930121670673376
+      mercader_idle_sheet_12: 1512838182617788773
+      mercader_idle_sheet_13: 4789784410404481926
+      mercader_idle_sheet_14: -8806172507914482206
+      mercader_idle_sheet_15: -3878228591857863969
+      mercader_idle_sheet_2: -5080440679123700593
+      mercader_idle_sheet_3: -3652045138658197862
+      mercader_idle_sheet_4: -1176010708667480097
+      mercader_idle_sheet_5: 7937292908861530441
+      mercader_idle_sheet_6: 3253899250590578233
+      mercader_idle_sheet_7: -2928065403968591115
+      mercader_idle_sheet_8: 2089522051968099774
+      mercader_idle_sheet_9: -1407705684252603237
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
