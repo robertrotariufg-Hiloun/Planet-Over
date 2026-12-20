@@ -62,6 +62,7 @@ public class LevelManager : MonoBehaviour
     private GameObject panelPausa;
     [SerializeField] private GameObject itemResumenPrefab;
     [SerializeField] private Transform contenidoResumen;
+    [SerializeField] private TMP_Text dayCompletedText;
 
     private Text armaText;
     private Text armaduraText;
@@ -511,9 +512,10 @@ public class LevelManager : MonoBehaviour
         if (!hasResources)
             expeditionSummaryText.text += "\nNo has recogido recursos.";
 
+        dayCompletedText.text = "day " + GetCurrentDay() + " completed!";
+
         UpdateUI();
 
-        timeExpiredText.gameObject.SetActive(false);
         endDayPanel.SetActive(true);
 
         Time.timeScale = 0f;
