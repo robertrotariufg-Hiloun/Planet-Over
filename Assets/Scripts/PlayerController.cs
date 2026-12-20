@@ -51,6 +51,7 @@ public class PlayerController : MonoBehaviour
     [Header("UI Stats")]
     [SerializeField] private HealthBar healthBar;
 
+
     private Rigidbody2D rb;
     private Animator animator;
     private Vector2 movement;
@@ -64,8 +65,7 @@ public class PlayerController : MonoBehaviour
     private float currentAngle;
     private bool pendingAttack;
 
-    [SerializeField] private GameObject canvasPause;
-    [SerializeField] private GameObject canvasSettings;
+
     private bool isPaused = false;
 
     [Header("Sonidos")]
@@ -85,6 +85,7 @@ public class PlayerController : MonoBehaviour
 
     private float pasoTimer;
     private bool hambreSono;
+    public bool enZonaCrafteo;
     private GameObject latido;
 
     private void Start()
@@ -106,14 +107,7 @@ public class PlayerController : MonoBehaviour
         weapon = GetComponentInChildren<WeaponController>();
         inventario = FindObjectOfType<InventarioUI>();
         mainCamera = Camera.main;
-        foreach (Canvas c in FindObjectsByType(typeof(Canvas), FindObjectsInactive.Include, FindObjectsSortMode.None))
-        {
-            if (c.name == "CanvasPause") canvasPause = c.gameObject;
-            if (c.name == "CanvasSettings") canvasSettings = c.gameObject;
-        }
 
-        canvasPause.SetActive(false);
-        canvasSettings.SetActive(false);
 
         LoadStats();
         UpdateLife();
@@ -122,17 +116,7 @@ public class PlayerController : MonoBehaviour
 
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Escape))
-        {
-            if (isPaused)
-            {
-                Reanudar();
-            }
-            else
-            {
-                Pausar();
-            }
-        }
+   
         if (isPaused) return;
 
         if (isDead == true)
@@ -215,46 +199,9 @@ public class PlayerController : MonoBehaviour
 
         rb.linearVelocity = movement.normalized * speed;
     }
-    private void Pausar()
-    {
-        isPaused = true;
-        Time.timeScale = 0f;
-        canvasPause.SetActive(true);
-        SonarUI(sonidoPausaAbrir);
-        ActualizarLatido();
 
-        if (levelManager != null)
-        {
-            levelManager.ActualizarStats();
-        }
-    }
 
-    public void Reanudar()
-    {
-        isPaused = false;
-        Time.timeScale = 1f;
-        canvasPause.SetActive(false);
-        canvasSettings.SetActive(false);
-        SonarUI(sonidoPausaCerrar);
-        ActualizarLatido();
-    }
 
-    public void AbrirOpciones()
-    {
-        canvasPause.SetActive(false);
-        canvasSettings.SetActive(true);
-    }
-    public void CerrarOpciones()
-    {
-        canvasPause.SetActive(true);
-        canvasSettings.SetActive(false);
-    }
-    public void SalirAlMenu()
-    {
-        Time.timeScale = 1f;
-        GameManager.Instance.ResetRun();
-        SceneManager.LoadScene("MainMenu");
-    }
 
     private void Cheat()
     {
@@ -504,6 +451,7 @@ public class PlayerController : MonoBehaviour
     {
         if (collision.CompareTag("Crafteo") && inventario != null)
         {
+            enZonaCrafteo = true;
             inventario.EntrarZonaCrafteo();
         }
     }
@@ -512,6 +460,7 @@ public class PlayerController : MonoBehaviour
     {
         if (collision.CompareTag("Crafteo") && inventario != null)
         {
+            enZonaCrafteo = false;
             inventario.SalirZonaCrafteo();
         }
     }

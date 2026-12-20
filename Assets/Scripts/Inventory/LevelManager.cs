@@ -58,11 +58,13 @@ public class LevelManager : MonoBehaviour
     private Transform notificationContainer;
 
     [Header("UI")]
-    [SerializeField]
-    private GameObject panelPausa;
+    
+    [SerializeField] private GameObject panelPausa;
+    [SerializeField] private GameObject canvasSettings;
     [SerializeField] private GameObject itemResumenPrefab;
     [SerializeField] private Transform contenidoResumen;
     [SerializeField] private TMP_Text dayCompletedText;
+    [SerializeField] private GameObject panelCrafteo;
 
     private Text armaText;
     private Text armaduraText;
@@ -154,8 +156,7 @@ public class LevelManager : MonoBehaviour
 
     public void Pause()
     {
-        if (panelPausa == null)
-            return;
+        if (panelCrafteo != null && panelCrafteo.activeInHierarchy  && player.enZonaCrafteo) return;
 
         if (!panelPausa.activeInHierarchy)
         {
@@ -180,6 +181,12 @@ public class LevelManager : MonoBehaviour
         StartCoroutine(Loading());
     }
 
+    public void AbrirOpciones()
+    {
+        panelPausa.SetActive(false);
+        canvasSettings.SetActive(true);
+    }
+
     private IEnumerator Loading()
     {
         yield return new WaitForSecondsRealtime(3f);
@@ -202,11 +209,8 @@ public class LevelManager : MonoBehaviour
 
     public void Reiniciar()
     {
-        if (gameManager != null)
-            gameManager.ResetRun();
-
+        panelPausa.SetActive(false);
         Time.timeScale = 1f;
-        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 
     public void ActualizarStats()
