@@ -6,6 +6,9 @@ public class WeaponController : MonoBehaviour
     [Header("Atac")]
     [SerializeField] private float knockBackForce;
 
+    [Header("Sonidos")]
+    [SerializeField] private AudioClip[] sonidosGolpeEnemigo;
+
     private Animator animator;
     private LevelManager levelManager;
     private PlayerController player;
@@ -24,7 +27,6 @@ public class WeaponController : MonoBehaviour
 
     public void Attack()
     {
-        // Permet tornar a fer mal en un nou atac
         enemiesHit.Clear();
         mineralsHit.Clear();
         enemyBaseHit.Clear();
@@ -52,18 +54,17 @@ public class WeaponController : MonoBehaviour
         if (player == null)
             return;
 
-        // Busca l'enemic al mateix objecte o als seus pares
         ReptilianEnemy reptilian =
             collision.GetComponentInParent<ReptilianEnemy>();
 
         if (reptilian == null)
             return;
 
-        // Evita fer mal més d'una vegada durant el mateix atac
         if (enemiesHit.Contains(reptilian))
             return;
 
         enemiesHit.Add(reptilian);
+        SonidoMundo.SonarAleatorio(sonidosGolpeEnemigo, reptilian.transform.position);
 
         Debug.Log("PLAYER: Atacant reptilià! Dany: " + player.damage);
 
@@ -86,7 +87,7 @@ public class WeaponController : MonoBehaviour
         {
             return;
         }
-            
+
         EnemyBase enemy = collision.GetComponentInParent<EnemyBase>();
 
         if (enemy == null)
@@ -100,6 +101,7 @@ public class WeaponController : MonoBehaviour
         }
 
         enemyBaseHit.Add(enemy);
+        SonidoMundo.SonarAleatorio(sonidosGolpeEnemigo, enemy.transform.position);
         enemy.TakeDamage(player.damage);
 
         Vector2 knockbackDirection =
@@ -119,7 +121,6 @@ public class WeaponController : MonoBehaviour
         if (mineral == null)
             return;
 
-        // Evita fer mal més d'una vegada durant el mateix atac
         if (mineralsHit.Contains(mineral))
             return;
 

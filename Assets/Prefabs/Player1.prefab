@@ -215,8 +215,6 @@ MonoBehaviour:
   hungerBar: {fileID: 0}
   healthBar: {fileID: 0}
   knockback: 0
-  canvasPause: {fileID: 0}
-  canvasSettings: {fileID: 0}
   sonidosPaso:
   - {fileID: 8300000, guid: 6b31838ef416a6c4999f9249e4efbbfe, type: 3}
   - {fileID: 8300000, guid: 23d4d9414fc1b034fb7a5f758f380edf, type: 3}
@@ -238,6 +236,7 @@ MonoBehaviour:
   umbralVidaBaja: 0.25
   sonidoPausaAbrir: {fileID: 8300000, guid: a200dd3f427e30145a3322967618a9dc, type: 3}
   sonidoPausaCerrar: {fileID: 8300000, guid: 0127f4898079e99469ea8ad9fa1ac05e, type: 3}
+  enZonaCrafteo: 0
 --- !u!1 &9007056287525623501
 GameObject:
   m_ObjectHideFlags: 0
@@ -445,3 +444,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WeaponController
   knockBackForce: 100
+  sonidosGolpeEnemigo:
+  - {fileID: 8300000, guid: 8b8cc7f75c628f14b8733a5c1a8cca65, type: 3}
+  - {fileID: 8300000, guid: f70e89ed54a4bd442975df03fc83d6a0, type: 3}
