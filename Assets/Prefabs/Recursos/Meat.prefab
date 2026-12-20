@@ -158,6 +158,8 @@ MonoBehaviour:
   launchTime: 0.45
   launchHeight: 0.5
   collectTime: 0.3
+  sonidosRecoger:
+  - {fileID: 8300000, guid: 58ab4e4ddbbdb8c4fbb5805e541eb0c4, type: 3}
 --- !u!1 &7068962302490844635
 GameObject:
   m_ObjectHideFlags: 0

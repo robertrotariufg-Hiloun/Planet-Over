@@ -5020,6 +5020,9 @@ MonoBehaviour:
   launchTime: 0.45
   launchHeight: 0.5
   collectTime: 0.3
+  sonidosRecoger:
+  - {fileID: 8300000, guid: 7efb22e4cca239f45a487f06c91dc36c, type: 3}
+  - {fileID: 8300000, guid: 9956d3e80aebe934abc956fe813fdfaf, type: 3}
 --- !u!114 &1153966416376711202
 MonoBehaviour:
   m_ObjectHideFlags: 0

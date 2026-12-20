@@ -5016,3 +5016,9 @@ MonoBehaviour:
   resourceType: 2
   quanty: 1
   pickupDelay: 1
+  launchTime: 0.45
+  launchHeight: 0.5
+  collectTime: 0.3
+  sonidosRecoger:
+  - {fileID: 8300000, guid: 4a04c844a7ecfbe488cc7dbfb374e2ad, type: 3}
+  - {fileID: 8300000, guid: 64c1050fc72b7d14bb8ef754f75cf858, type: 3}
