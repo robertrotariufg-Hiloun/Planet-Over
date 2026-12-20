@@ -68670,6 +68670,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1427668042}
     - target: {fileID: 3641769362145670133, guid: ddd25aa17d84ab844b99a6473c142452, type: 3}
+      propertyPath: sonidoNotificacion
+      value: 
+      objectReference: {fileID: 8300000, guid: ec9c4f418a274eb4ab3964cf6ae01d92, type: 3}
+    - target: {fileID: 3641769362145670133, guid: ddd25aa17d84ab844b99a6473c142452, type: 3}
       propertyPath: expeditionSummaryText
       value: 
       objectReference: {fileID: 1875359914}
