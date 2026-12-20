@@ -1,4 +1,3 @@
-
 using System.Collections;
 using UnityEngine;
 
@@ -20,13 +19,16 @@ public class ReptilianRangedAttack : MonoBehaviour
     [SerializeField] private float throwAngle = -45f;
     [SerializeField] private float throwDuration = 0.3f;
 
+    [Header("Sonidos")]
+    [SerializeField] private AudioClip sonidoDisparo;
+    [SerializeField] private AudioClip sonidoLanza;
+
     private float nextAttackTime;
     private bool isAttacking;
 
     public float AttackRange => attackRange;
     public float MinimumRange => minimumRange;
 
-    // Comprova si pot llançar
     public void TryAttack(Vector2 direction)
     {
         if (isAttacking || Time.time < nextAttackTime)
@@ -35,7 +37,6 @@ public class ReptilianRangedAttack : MonoBehaviour
         StartCoroutine(ThrowRoutine(direction));
     }
 
-    // Executa el llançament
     private IEnumerator ThrowRoutine(Vector2 direction)
     {
         isAttacking = true;
@@ -61,12 +62,14 @@ public class ReptilianRangedAttack : MonoBehaviour
             yield return null;
         }
 
-        // Genera i orienta la llança
         GameObject spear = Instantiate(
             spearPrefab,
             firePoint.position,
             Quaternion.identity
         );
+
+        SonidoMundo.Sonar(sonidoDisparo, firePoint.position);
+        SonidoMundo.Sonar(sonidoLanza, firePoint.position, 0.7f);
 
         float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
 

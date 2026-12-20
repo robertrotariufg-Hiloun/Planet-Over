@@ -5054,6 +5054,10 @@ MonoBehaviour:
     prefab: {fileID: 2307656036655668394, guid: 9c0e550fc109987448ee7f0710d01112, type: 3}
   spreadRadius: 2.5
   breakEffect: {fileID: 1504450755696170024, guid: 79466e336b3c64f49a016eebc9aeb8d8, type: 3}
+  sonidosPicar:
+  - {fileID: 8300000, guid: f80e1ce93339b6e44967905d94de5133, type: 3}
+  - {fileID: 8300000, guid: e2a9aab4bd1cc53408ae777b7758d80c, type: 3}
+  sonidoRomper: {fileID: 8300000, guid: c84b86259ed83924ba3ddeb5f113d762, type: 3}
 --- !u!61 &3402925906000870311
 BoxCollider2D:
   m_ObjectHideFlags: 0
