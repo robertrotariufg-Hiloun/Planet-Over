@@ -90,11 +90,6 @@ public class LevelManager : MonoBehaviour
 
     [SerializeField] private AudioClip musica;
 
-    [Header("Sonidos")]
-    [SerializeField] private AudioClip sonidoPausaAbrir;
-    [SerializeField] private AudioClip sonidoPausaCerrar;
-    [SerializeField] private AudioClip sonidoNotificacion;
-
     private bool IsShipScene
     {
         get { return SceneManager.GetActiveScene().name == shipSceneName; }
@@ -166,13 +161,11 @@ public class LevelManager : MonoBehaviour
         {
             ActualizarStats();
             panelPausa.SetActive(true);
-            Sonar(sonidoPausaAbrir);
             Time.timeScale = 0f;
         }
         else
         {
             panelPausa.SetActive(false);
-            Sonar(sonidoPausaCerrar);
             Time.timeScale = 1f;
         }
     }
@@ -226,7 +219,7 @@ public class LevelManager : MonoBehaviour
         }
         else
         {
-            Debug.LogWarning("STATS: no encuentro el texto EspadaLVL en esta escena");
+           
         }
 
         if (armaduraText != null)
@@ -235,7 +228,7 @@ public class LevelManager : MonoBehaviour
         }
         else
         {
-            Debug.LogWarning("STATS: no encuentro el texto ArmaduraLVL en esta escena");
+           
         }
 
         BuscarTextosPausa();
@@ -277,7 +270,7 @@ public class LevelManager : MonoBehaviour
 
     public void AddItem(TipoRecurso tipo, int amount)
     {
-        Debug.Log("LEVEL MANAGER: AddItem executat! Recurs: " + tipo);
+      
 
         if (gameManager == null || gameData == null || gameData.recursos == null)
             return;
@@ -293,7 +286,7 @@ public class LevelManager : MonoBehaviour
     {
         if (notificationPrefab == null || notificationContainer == null)
         {
-            Debug.LogWarning("Falten les referències de notificacions.");
+            
             return;
         }
 
@@ -305,11 +298,9 @@ public class LevelManager : MonoBehaviour
 
         if (item == null)
         {
-            Debug.LogError("El prefab no té PickupNotificationItem!");
+           
             return;
         }
-
-        Sonar(sonidoNotificacion);
 
         foreach (Recursos recurso in gameData.recursos)
         {
@@ -507,12 +498,12 @@ public class LevelManager : MonoBehaviour
             resumen.Setup(gameData.recursos[i].imageObj, GetResourceName(gameData.recursos[i].tipo), retained);
         }
 
-        expeditionSummaryText.text = escaped ? "EXPEDICIÓN COMPLETADA" : "EXPEDICIÓN FALLIDA";
+        expeditionSummaryText.text = escaped ? "EXPEDICION COMPLETADA" : "EXPEDICION FALLIDA";
 
         if (!hasResources)
             expeditionSummaryText.text += "\nNo has recogido recursos.";
 
-        dayCompletedText.text = "day " + GetCurrentDay() + " completed!";
+        dayCompletedText.text = "DIA " + GetCurrentDay() + " COMPLETADO!";
 
         UpdateUI();
 
@@ -524,7 +515,7 @@ public class LevelManager : MonoBehaviour
 
     public void ContinueToShip()
     {
-       
+
 
         if (gameManager != null)
             gameManager.ConfirmExpeditionReturned();
@@ -635,7 +626,7 @@ public class LevelManager : MonoBehaviour
             GameObject obj = GameObject.Find("EspadaLVL");
             if (obj != null)
             {
-                armaText = obj.GetComponentInChildren<Text>(true);   
+                armaText = obj.GetComponentInChildren<Text>(true);
             }
         }
 
@@ -644,7 +635,7 @@ public class LevelManager : MonoBehaviour
             GameObject obj = GameObject.Find("ArmaduraLVL");
             if (obj != null)
             {
-                armaduraText = obj.GetComponentInChildren<Text>(true); 
+                armaduraText = obj.GetComponentInChildren<Text>(true);
             }
         }
     }
@@ -696,11 +687,5 @@ public class LevelManager : MonoBehaviour
     {
         gameData.inventarioUsuario.Add(receta);
         UpdateUI();
-    }
-
-    private void Sonar(AudioClip clip)
-    {
-        if (clip == null || AudioManager.instance == null) return;
-        AudioManager.instance.PlayUISFX(clip);
     }
 }

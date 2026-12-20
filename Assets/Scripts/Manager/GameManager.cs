@@ -96,8 +96,6 @@ public class GameManager : MonoBehaviour
         {
             DayDuration = duration;
             timerConfigured = true;
-
-            Debug.Log("Durada del dia configurada: " + DayDuration);
         }
     }
 
@@ -156,7 +154,7 @@ public class GameManager : MonoBehaviour
             return;
         }
 
-        Debug.LogWarning("GameManager: no s'ha trobat el recurs " + type);
+        
 
  
     }
@@ -340,31 +338,8 @@ public class GameManager : MonoBehaviour
         IsPlayer2 = player2;
     }
 
-    // ======================================================
-    // DEBUG PLANET OVER - MOSTRAR INVENTARI
-    // ES POT ELIMINAR DESPRÉS DE LES PROVES
-    // ======================================================
-
     public void DebugInventory(string context)
     {
-       /* Debug.Log("==========================================");
-        Debug.Log("[DEBUG PLANET OVER] " + context);
-        Debug.Log("[DEBUG] GAME MANAGER ID: " + GetInstanceID());
-        Debug.Log("[DEBUG] DIA: " + CurrentDay);
-        Debug.Log("[DEBUG] TEMPS: " + ElapsedTime);
-        Debug.Log("[DEBUG] EXPEDICIÓ ACTIVA: " + ExpeditionActive);
-        Debug.Log("[DEBUG] EXPEDICIÓ COMPLETADA: " + ExpeditionDone);
-
-        if (Data != null && Data.recursos != null)
-        {
-            Debug.Log("[DEBUG] ===== INVENTARI ACTUAL =====");
-
-            foreach (Recursos recurs in Data.recursos)
-            {
-                Debug.Log("[DEBUG] " + recurs.tipo + ": " + recurs.cantidad);
-            }
-        }
-
-        Debug.Log("========== FINAL DEBUG PLANET OVER =========="); */
+       
     }
 }
