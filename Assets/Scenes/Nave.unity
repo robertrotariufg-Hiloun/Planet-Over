@@ -14736,6 +14736,7 @@ MonoBehaviour:
   fps: 0
   enBucle: 0
   sonido: {fileID: 0}
+  sonidoParar: {fileID: 0}
   reiniciarAlCerrar: 1
   escala: 8
   estaAbierto: 0
@@ -21649,7 +21650,8 @@ MonoBehaviour:
   - {fileID: -4812289257991416025, guid: 033a5c4b4697a492eb35b7bc5fdb871f, type: 3}
   fps: 10
   enBucle: 1
-  sonido: {fileID: 0}
+  sonido: {fileID: 8300000, guid: 11fd3dbab6f7bc34491ce3e81d12e0d6, type: 3}
+  sonidoParar: {fileID: 8300000, guid: b2568128508fe2d479ad224c66a2f9b0, type: 3}
   reiniciarAlCerrar: 1
   escala: 10
   estaAbierto: 0
@@ -22851,7 +22853,8 @@ MonoBehaviour:
   - {fileID: 1614659640746604236, guid: fb838211ca43d4819902f7ba96ce967b, type: 3}
   fps: 10
   enBucle: 0
-  sonido: {fileID: 0}
+  sonido: {fileID: 8300000, guid: 8398847d5c39a734dba216a8995ef407, type: 3}
+  sonidoParar: {fileID: 0}
   reiniciarAlCerrar: 1
   escala: 8
   estaAbierto: 0
@@ -24741,7 +24744,8 @@ MonoBehaviour:
   - {fileID: -5122155078764487763, guid: f19d1e6aaf6df47cfada48645af6f24c, type: 3}
   fps: 10
   enBucle: 0
-  sonido: {fileID: 0}
+  sonido: {fileID: 8300000, guid: 4e8f2d3369f9fbe47b76054a03efe01b, type: 3}
+  sonidoParar: {fileID: 0}
   reiniciarAlCerrar: 1
   escala: 8
   estaAbierto: 0

@@ -18,6 +18,7 @@ public class VisorObjeto : MonoBehaviour, IPointerEnterHandler, IPointerExitHand
     public float fps = 10f;
     public bool enBucle = false;
     public AudioClip sonido;
+    public AudioClip sonidoParar;
     public bool reiniciarAlCerrar = true;
 
     [Header("Tamano")]
@@ -60,6 +61,7 @@ public class VisorObjeto : MonoBehaviour, IPointerEnterHandler, IPointerExitHand
 
     public void Cerrar()
     {
+        if (animando && enBucle) Sonar(sonidoParar);
         StopAllCoroutines();
         fuente.Stop();
 
@@ -135,6 +137,7 @@ public class VisorObjeto : MonoBehaviour, IPointerEnterHandler, IPointerExitHand
     {
         StopAllCoroutines();
         fuente.Stop();
+        Sonar(sonidoParar);
         animando = false;
         Poner(spriteResaltado != null ? spriteResaltado : spriteNormal);
     }
@@ -144,5 +147,11 @@ public class VisorObjeto : MonoBehaviour, IPointerEnterHandler, IPointerExitHand
         if (s == null) return;
         imagen.sprite = s;
         imagen.rectTransform.sizeDelta = s.rect.size * escala;
+    }
+
+    void Sonar(AudioClip clip)
+    {
+        if (clip == null || AudioManager.instance == null) return;
+        AudioManager.instance.PlayUISFX(clip);
     }
 }
