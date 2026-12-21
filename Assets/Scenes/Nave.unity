@@ -11418,6 +11418,7 @@ MonoBehaviour:
   - DORMIR TE HACE RECUPERAR VIDA
   - MEJORAR TUS STATS TE AYUDARA EN LAS EXPEDICIONES
   - MATA A LOS REPTILIANOS PARA CONSEGUIR CARNE FRESCA
+  - PROCURA REGRESAR AQUI ANTES DE LAS 23:00
 --- !u!1 &703531970
 GameObject:
   m_ObjectHideFlags: 0
@@ -23812,7 +23813,7 @@ MonoBehaviour:
   - {fileID: -4812289257991416025, guid: 033a5c4b4697a492eb35b7bc5fdb871f, type: 3}
   fps: 10
   enBucle: 1
-  sonido: {fileID: 8300000, guid: 11fd3dbab6f7bc34491ce3e81d12e0d6, type: 3}
+  sonido: {fileID: 8300000, guid: 6593d05c99d66554ca16bf2b7eaf279a, type: 3}
   sonidoParar: {fileID: 8300000, guid: b2568128508fe2d479ad224c66a2f9b0, type: 3}
   reiniciarAlCerrar: 1
   escala: 10

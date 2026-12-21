@@ -374,7 +374,7 @@ MonoBehaviour:
   lookAngle: 360
   searchIcon: {fileID: 3027643545994871785}
   dropMeat: {fileID: 3435128382672993805, guid: 524fa50fc3fb1cc44bf25761cce5bb63, type: 3}
-  dropChance: 88.2
+  dropChance: 90
   dropResource: 6
   meleeAttack: {fileID: 2924091218284777160}
   rangedAttack: {fileID: 0}

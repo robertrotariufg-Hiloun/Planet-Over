@@ -222,7 +222,7 @@ MonoBehaviour:
   lookAngle: 60
   searchIcon: {fileID: 826170838341300598}
   dropMeat: {fileID: 3435128382672993805, guid: 524fa50fc3fb1cc44bf25761cce5bb63, type: 3}
-  dropChance: 30
+  dropChance: 50
   dropResource: 6
   meleeAttack: {fileID: 2660085039038738163}
   rangedAttack: {fileID: 0}
