@@ -179,6 +179,12 @@ public class SettingsManager : MonoBehaviour
     public void ClosePanel()
     {
         gameObject.SetActive(false);
+
+        LevelManager levelManager = FindObjectOfType<LevelManager>();
+        if (levelManager != null)
+        {
+            levelManager.VolverAPausa();
+        }
     }
 
 

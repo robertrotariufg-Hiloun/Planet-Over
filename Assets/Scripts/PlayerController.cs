@@ -117,8 +117,11 @@ public class PlayerController : MonoBehaviour
 
     private void Update()
     {
-   
-        if (isPaused) return;
+
+        if (Time.timeScale == 0f)
+        {
+            return;
+        }
 
         if (isDead == true)
         {
@@ -177,6 +180,11 @@ public class PlayerController : MonoBehaviour
 
     private void LateUpdate()
     {
+        if (Time.timeScale == 0f)     
+        {
+            return;
+        }
+
         if (isDead == true || currentLife <= 0)
         {
             return;

@@ -109,6 +109,16 @@ public class LevelManager : MonoBehaviour
 
     private void Start()
     {
+        if (panelPausa != null)
+        {
+            panelPausa.SetActive(false);
+        }
+
+        if (canvasSettings != null)
+        {
+            canvasSettings.SetActive(false);
+        }
+
         if (gameManager != null)
         {
             armaActual = gameManager.ArmaActual;
@@ -155,7 +165,31 @@ public class LevelManager : MonoBehaviour
 
     public void Pause()
     {
-        if (panelCrafteo != null && panelCrafteo.activeInHierarchy  && player.enZonaCrafteo && player.enItems) return;
+        if (panelPausa == null)
+        {
+            return;
+        }
+
+        if (endDayPanel != null && endDayPanel.activeInHierarchy)
+        {
+            return;
+        }
+
+        if (player == null)
+        {
+            player = FindObjectOfType<PlayerController>();
+        }
+        if (panelCrafteo != null && panelCrafteo.activeInHierarchy && player != null && player.enZonaCrafteo && player.enItems)
+        {
+            return;
+        }
+
+        if (canvasSettings != null && canvasSettings.activeInHierarchy)
+        {
+            canvasSettings.SetActive(false);
+            panelPausa.SetActive(true);
+            return;
+        }
 
         if (!panelPausa.activeInHierarchy)
         {
@@ -165,9 +199,20 @@ public class LevelManager : MonoBehaviour
         }
         else
         {
-            panelPausa.SetActive(false);
-            Time.timeScale = 1f;
+            Reanudar();
         }
+    }
+
+    public void Reanudar()
+    {
+        panelPausa.SetActive(false);
+
+        if (canvasSettings != null)
+        {
+            canvasSettings.SetActive(false);
+        }
+
+        Time.timeScale = 1f;
     }
 
     public void PlayButton()
@@ -209,8 +254,15 @@ public class LevelManager : MonoBehaviour
 
     public void Reiniciar()
     {
-        panelPausa.SetActive(false);
-        Time.timeScale = 1f;
+        Reanudar();
+    }
+
+    public void VolverAPausa()
+    {
+        if (panelPausa != null && Time.timeScale == 0f)
+        {
+            panelPausa.SetActive(true);
+        }
     }
 
     public void ActualizarStats()
