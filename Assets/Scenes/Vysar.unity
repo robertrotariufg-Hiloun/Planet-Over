@@ -3658,7 +3658,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 389136421}
         m_TargetAssemblyTypeName: LevelManager, Assembly-CSharp
-        m_MethodName: Reiniciar
+        m_MethodName: Reanudar
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -4888,10 +4888,10 @@ PrefabInstance:
       addedObject: {fileID: 1308437751}
     - targetCorrespondingSourceObject: {fileID: 451698787748391616, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 304434563}
+      addedObject: {fileID: 1987318791}
     - targetCorrespondingSourceObject: {fileID: 451698787748391616, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1987318791}
+      addedObject: {fileID: 304434563}
     - targetCorrespondingSourceObject: {fileID: 451698787748391616, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1349834975}
@@ -81280,7 +81280,7 @@ GameObject:
   - component: {fileID: 1987318793}
   - component: {fileID: 1987318792}
   m_Layer: 5
-  m_Name: Reanudar (1)
+  m_Name: PAUSA
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -81348,19 +81348,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1987318793}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: 
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!114 &1987318793
 MonoBehaviour:
   m_ObjectHideFlags: 0
