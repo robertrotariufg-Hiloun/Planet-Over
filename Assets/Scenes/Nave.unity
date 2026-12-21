@@ -156,7 +156,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 4, y: 93.9}
+  m_AnchoredPosition: {x: 4, y: 143.3}
   m_SizeDelta: {x: 459.16, y: 146.19}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &337094
@@ -6741,6 +6741,7 @@ GameObject:
   - component: {fileID: 255722337}
   - component: {fileID: 255722336}
   - component: {fileID: 255722335}
+  - component: {fileID: 255722338}
   m_Layer: 5
   m_Name: Reanudar
   m_TagString: Untagged
@@ -6861,6 +6862,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 255722333}
   m_CullTransparentMesh: 1
+--- !u!114 &255722338
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 255722333}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdee82860d253fb48a9df5332ad76be5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SonidoUI
+  sonido: {fileID: 8300000, guid: febb63edda325f64c84257617571c004, type: 3}
+  sonarAlAbrir: 0
 --- !u!4 &266097185 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7244228080605897485, guid: 41e59dce886773f449bc566c8cd0b74e, type: 3}
@@ -7875,6 +7890,7 @@ GameObject:
   - component: {fileID: 360251114}
   - component: {fileID: 360251113}
   - component: {fileID: 360251112}
+  - component: {fileID: 360251115}
   m_Layer: 5
   m_Name: Opciones
   m_TagString: Untagged
@@ -7995,6 +8011,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 360251110}
   m_CullTransparentMesh: 1
+--- !u!114 &360251115
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 360251110}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdee82860d253fb48a9df5332ad76be5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SonidoUI
+  sonido: {fileID: 8300000, guid: a573ca31d27d23c45a10002a752ac44f, type: 3}
+  sonarAlAbrir: 0
 --- !u!1 &364740826
 GameObject:
   m_ObjectHideFlags: 0
@@ -11415,10 +11445,10 @@ MonoBehaviour:
   frases:
   - HAS HECHO YA LA EXPEDICION O ESTAS EN ELLO?
   - SABIAS QUE PUEDES CRAFTEAR EN LA SALA DE CRAFTEO?
-  - DORMIR TE HACE RECUPERAR VIDA
-  - MEJORAR TUS STATS TE AYUDARA EN LAS EXPEDICIONES
   - MATA A LOS REPTILIANOS PARA CONSEGUIR CARNE FRESCA
   - PROCURA REGRESAR AQUI ANTES DE LAS 23:00
+  - MEJORAR TUS STATS TE AYUDARA EN LAS EXPEDICIONES
+  - DORMIR TE HACE RECUPERAR VIDA
 --- !u!1 &703531970
 GameObject:
   m_ObjectHideFlags: 0
@@ -16711,6 +16741,7 @@ GameObject:
   - component: {fileID: 1239483650}
   - component: {fileID: 1239483649}
   - component: {fileID: 1239483648}
+  - component: {fileID: 1239483651}
   m_Layer: 5
   m_Name: Salir
   m_TagString: Untagged
@@ -16831,6 +16862,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1239483646}
   m_CullTransparentMesh: 1
+--- !u!114 &1239483651
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1239483646}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdee82860d253fb48a9df5332ad76be5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SonidoUI
+  sonido: {fileID: 8300000, guid: 38211ceab182c134b8a07863e0bc5681, type: 3}
+  sonarAlAbrir: 0
 --- !u!1 &1284503981
 GameObject:
   m_ObjectHideFlags: 0
@@ -26152,7 +26197,7 @@ Canvas:
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
-  m_SortingOrder: 12
+  m_SortingOrder: 13
   m_TargetDisplay: 0
 --- !u!224 &1891893264
 RectTransform:

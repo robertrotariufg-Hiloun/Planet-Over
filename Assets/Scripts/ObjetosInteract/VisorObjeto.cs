@@ -34,6 +34,8 @@ public class VisorObjeto : MonoBehaviour, IPointerEnterHandler, IPointerExitHand
     [HideInInspector] public bool estaAbierto;
     [HideInInspector] public int frameCierre = -1;
 
+    public static bool HayVisorAbierto;
+
     AudioSource fuente;
     bool animando;
     bool escribiendo;
@@ -55,6 +57,7 @@ public class VisorObjeto : MonoBehaviour, IPointerEnterHandler, IPointerExitHand
     {
         panel.SetActive(true);
         estaAbierto = true;
+        HayVisorAbierto = true;
         frameApertura = Time.frameCount;
 
         escalaTiempoAntes = Time.timeScale;
@@ -83,12 +86,18 @@ public class VisorObjeto : MonoBehaviour, IPointerEnterHandler, IPointerExitHand
         if (textoDescripcion != null) textoDescripcion.gameObject.SetActive(false);
 
         estaAbierto = false;
+        HayVisorAbierto = false;
         frameCierre = Time.frameCount;
         panel.SetActive(false);
 
         Time.timeScale = escalaTiempoAntes;
         Cursor.visible = cursorVisibleAntes;
         Cursor.lockState = cursorLockAntes;
+    }
+
+    void OnDestroy()
+    {
+        if (estaAbierto) HayVisorAbierto = false;
     }
 
     void Update()

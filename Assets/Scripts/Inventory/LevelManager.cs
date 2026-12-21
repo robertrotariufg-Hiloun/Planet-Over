@@ -57,20 +57,20 @@ public class LevelManager : MonoBehaviour
     private Transform notificationContainer;
 
     [Header("UI")]
-    
-    [SerializeField] 
+
+    [SerializeField]
     private GameObject panelPausa;
-    [SerializeField] 
+    [SerializeField]
     private GameObject canvasSettings;
-    [SerializeField] 
+    [SerializeField]
     private GameObject itemResumenPrefab;
-    [SerializeField] 
+    [SerializeField]
     private Transform contenidoResumen;
-    [SerializeField] 
+    [SerializeField]
     private TMP_Text dayCompletedText;
-    [SerializeField] 
+    [SerializeField]
     private GameObject noRecursosText;
-    [SerializeField] 
+    [SerializeField]
     private GameObject panelCrafteo;
 
     private Text armaText;
@@ -157,7 +157,7 @@ public class LevelManager : MonoBehaviour
 
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Escape))
+        if (Input.GetKeyDown(KeyCode.Escape) && VisorObjeto.HayVisorAbierto == false)
             Pause();
 
         if (IsShipScene || gameManager == null || !gameManager.ExpeditionActive ||
@@ -283,7 +283,7 @@ public class LevelManager : MonoBehaviour
         }
         else
         {
-           
+
         }
 
         if (armaduraText != null)
@@ -292,7 +292,7 @@ public class LevelManager : MonoBehaviour
         }
         else
         {
-           
+
         }
 
         BuscarTextosPausa();
@@ -334,7 +334,7 @@ public class LevelManager : MonoBehaviour
 
     public void AddItem(TipoRecurso tipo, int amount)
     {
-      
+
 
         if (gameManager == null || gameData == null || gameData.recursos == null)
             return;
@@ -350,7 +350,7 @@ public class LevelManager : MonoBehaviour
     {
         if (notificationPrefab == null || notificationContainer == null)
         {
-            
+
             return;
         }
 
@@ -362,7 +362,7 @@ public class LevelManager : MonoBehaviour
 
         if (item == null)
         {
-           
+
             return;
         }
 

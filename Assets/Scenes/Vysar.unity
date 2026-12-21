@@ -3586,6 +3586,7 @@ GameObject:
   - component: {fileID: 304434566}
   - component: {fileID: 304434565}
   - component: {fileID: 304434564}
+  - component: {fileID: 304434567}
   m_Layer: 5
   m_Name: Reanudar
   m_TagString: Untagged
@@ -3706,6 +3707,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 304434562}
   m_CullTransparentMesh: 1
+--- !u!114 &304434567
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 304434562}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdee82860d253fb48a9df5332ad76be5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SonidoUI
+  sonido: {fileID: 8300000, guid: febb63edda325f64c84257617571c004, type: 3}
+  sonarAlAbrir: 0
 --- !u!1 &313349187
 GameObject:
   m_ObjectHideFlags: 0
@@ -62410,6 +62425,7 @@ GameObject:
   - component: {fileID: 919167945}
   - component: {fileID: 919167944}
   - component: {fileID: 919167943}
+  - component: {fileID: 919167946}
   m_Layer: 5
   m_Name: Salir
   m_TagString: Untagged
@@ -62530,6 +62546,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 919167941}
   m_CullTransparentMesh: 1
+--- !u!114 &919167946
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 919167941}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdee82860d253fb48a9df5332ad76be5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SonidoUI
+  sonido: {fileID: 8300000, guid: 38211ceab182c134b8a07863e0bc5681, type: 3}
+  sonarAlAbrir: 0
 --- !u!1 &920133788
 GameObject:
   m_ObjectHideFlags: 0
@@ -69971,6 +70001,7 @@ GameObject:
   - component: {fileID: 1349834978}
   - component: {fileID: 1349834977}
   - component: {fileID: 1349834976}
+  - component: {fileID: 1349834979}
   m_Layer: 5
   m_Name: Opciones
   m_TagString: Untagged
@@ -70091,6 +70122,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1349834974}
   m_CullTransparentMesh: 1
+--- !u!114 &1349834979
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1349834974}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdee82860d253fb48a9df5332ad76be5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SonidoUI
+  sonido: {fileID: 8300000, guid: a573ca31d27d23c45a10002a752ac44f, type: 3}
+  sonarAlAbrir: 0
 --- !u!1 &1360752447
 GameObject:
   m_ObjectHideFlags: 0
