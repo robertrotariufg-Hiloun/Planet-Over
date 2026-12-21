@@ -46,7 +46,7 @@ public class VentanalController : MonoBehaviour
             {
                 interactionUsed = true;
                 Sonar(sonidoSalir);
-                SceneFader.LoadScene("EscenaFinal");
+                SceneFader.LoadScene("TransSelvara");
             }
             return;
         }
