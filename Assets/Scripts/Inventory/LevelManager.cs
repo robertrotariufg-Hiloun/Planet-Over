@@ -494,7 +494,7 @@ public class LevelManager : MonoBehaviour
 
             GameObject item = Instantiate(itemResumenPrefab, contenidoResumen);
             ItemResumen resumen = (ItemResumen)item.GetComponent(typeof(ItemResumen));
-            resumen.Setup(gameData.recursos[i].imageObj, GetResourceName(gameData.recursos[i].tipo), retained);
+            resumen.Setup(gameData.recursos[i].imageObj, GetResourceName(gameData.recursos[i].tipo), retained, escaped);
         }
 
         expeditionSummaryText.text = escaped ? "EXPEDICION COMPLETADA" : "EXPEDICION FALLIDA";
