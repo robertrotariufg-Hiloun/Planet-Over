@@ -1,0 +1,819 @@
+fileFormatVersion: 2
+guid: 5048aa735927cc044af452a155d0418f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1357122988495487422
+    second: IconoPlanetOver_1024_0
+  - first:
+      213: 1723958558258049726
+    second: IconoPlanetOver_1024_1
+  - first:
+      213: -9191909113282079207
+    second: IconoPlanetOver_1024_2
+  - first:
+      213: 1279845300189915527
+    second: IconoPlanetOver_1024_3
+  - first:
+      213: 8096958597348783342
+    second: IconoPlanetOver_1024_4
+  - first:
+      213: -2584698122428923678
+    second: IconoPlanetOver_1024_5
+  - first:
+      213: 5534144045799724128
+    second: IconoPlanetOver_1024_6
+  - first:
+      213: -8683432716009335443
+    second: IconoPlanetOver_1024_7
+  - first:
+      213: -4247532052029652000
+    second: IconoPlanetOver_1024_8
+  - first:
+      213: -1631043193274516925
+    second: IconoPlanetOver_1024_9
+  - first:
+      213: -8184811686010266216
+    second: IconoPlanetOver_1024_10
+  - first:
+      213: 26113578413862388
+    second: IconoPlanetOver_1024_11
+  - first:
+      213: 2589248433870973788
+    second: IconoPlanetOver_1024_12
+  - first:
+      213: -6857160677543468252
+    second: IconoPlanetOver_1024_13
+  - first:
+      213: 8505216170773987305
+    second: IconoPlanetOver_1024_14
+  - first:
+      213: -3806116598076050036
+    second: IconoPlanetOver_1024_15
+  - first:
+      213: 3531971444369829130
+    second: IconoPlanetOver_1024_16
+  - first:
+      213: -9155615519535286349
+    second: IconoPlanetOver_1024_17
+  - first:
+      213: 4637334764559105816
+    second: IconoPlanetOver_1024_18
+  - first:
+      213: -7870140629205510130
+    second: IconoPlanetOver_1024_19
+  - first:
+      213: 919942228559930846
+    second: IconoPlanetOver_1024_20
+  - first:
+      213: 8587276262572050874
+    second: IconoPlanetOver_1024_21
+  - first:
+      213: 2609878158800419710
+    second: IconoPlanetOver_1024_22
+  - first:
+      213: -8646346052373692804
+    second: IconoPlanetOver_1024_23
+  - first:
+      213: -1036803037568096254
+    second: IconoPlanetOver_1024_24
+  - first:
+      213: 1862224205415984214
+    second: IconoPlanetOver_1024_25
+  - first:
+      213: 8587696230582228574
+    second: IconoPlanetOver_1024_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IconoPlanetOver_1024_0
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 997
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24eb53215d78a2de0800000000000000
+      internalID: -1357122988495487422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconoPlanetOver_1024_1
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 1009
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb23770cc2bbce710800000000000000
+      internalID: 1723958558258049726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconoPlanetOver_1024_2
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 1009
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916552fbc57cf6080800000000000000
+      internalID: -9191909113282079207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconoPlanetOver_1024_3
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 1009
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 789e545058ce2c110800000000000000
+      internalID: 1279845300189915527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconoPlanetOver_1024_4
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 1009
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4f40cd1fc2e5070800000000000000
+      internalID: 8096958597348783342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconoPlanetOver_1024_5
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 997
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e0410180ce412cd0800000000000000
+      internalID: -2584698122428923678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconoPlanetOver_1024_6
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 997
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0645cb140ba3dcc40800000000000000
+      internalID: 5534144045799724128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconoPlanetOver_1024_7
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 973
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d65124b93ff3e7780800000000000000
+      internalID: -8683432716009335443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconoPlanetOver_1024_8
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 985
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e3cfa26a1cbd05c0800000000000000
+      internalID: -4247532052029652000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconoPlanetOver_1024_9
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 985
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34abd8b7bde5d59e0800000000000000
+      internalID: -1631043193274516925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconoPlanetOver_1024_10
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 985
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d54e5f225b96e80800000000000000
+      internalID: -8184811686010266216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconoPlanetOver_1024_11
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 949
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fd2c254926cc5000800000000000000
+      internalID: 26113578413862388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconoPlanetOver_1024_12
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 961
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5bad107bbbdee320800000000000000
+      internalID: 2589248433870973788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconoPlanetOver_1024_13
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 961
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 423ae3fc1b876d0a0800000000000000
+      internalID: -6857160677543468252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconoPlanetOver_1024_14
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 877
+        width: 98
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ef34e47b09980670800000000000000
+      internalID: 8505216170773987305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconoPlanetOver_1024_15
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 937
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8575f5ae15fd2bc0800000000000000
+      internalID: -3806116598076050036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconoPlanetOver_1024_16
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 697
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0dac72c055140130800000000000000
+      internalID: 3531971444369829130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconoPlanetOver_1024_17
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 1
+        width: 914
+        height: 926
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b7bb0a8138b0f080800000000000000
+      internalID: -9155615519535286349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconoPlanetOver_1024_18
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 649
+        width: 14
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f7d12166f1b5040800000000000000
+      internalID: 4637334764559105816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconoPlanetOver_1024_19
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 613
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0816d7abc4a7c290800000000000000
+      internalID: -7870140629205510130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconoPlanetOver_1024_20
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 589
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed52233359a44cc00800000000000000
+      internalID: 919942228559930846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconoPlanetOver_1024_21
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 541
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab940c273422c2770800000000000000
+      internalID: 8587276262572050874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconoPlanetOver_1024_22
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 505
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b79529b56283420800000000000000
+      internalID: 2609878158800419710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconoPlanetOver_1024_23
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 481
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e3a2f5312020880800000000000000
+      internalID: -8646346052373692804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconoPlanetOver_1024_24
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 445
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20825bb61298c91f0800000000000000
+      internalID: -1036803037568096254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconoPlanetOver_1024_25
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 421
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c24ff5c03f7d910800000000000000
+      internalID: 1862224205415984214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconoPlanetOver_1024_26
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 373
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5690ded830ad2770800000000000000
+      internalID: 8587696230582228574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      IconoPlanetOver_1024_0: -1357122988495487422
+      IconoPlanetOver_1024_1: 1723958558258049726
+      IconoPlanetOver_1024_10: -8184811686010266216
+      IconoPlanetOver_1024_11: 26113578413862388
+      IconoPlanetOver_1024_12: 2589248433870973788
+      IconoPlanetOver_1024_13: -6857160677543468252
+      IconoPlanetOver_1024_14: 8505216170773987305
+      IconoPlanetOver_1024_15: -3806116598076050036
+      IconoPlanetOver_1024_16: 3531971444369829130
+      IconoPlanetOver_1024_17: -9155615519535286349
+      IconoPlanetOver_1024_18: 4637334764559105816
+      IconoPlanetOver_1024_19: -7870140629205510130
+      IconoPlanetOver_1024_2: -9191909113282079207
+      IconoPlanetOver_1024_20: 919942228559930846
+      IconoPlanetOver_1024_21: 8587276262572050874
+      IconoPlanetOver_1024_22: 2609878158800419710
+      IconoPlanetOver_1024_23: -8646346052373692804
+      IconoPlanetOver_1024_24: -1036803037568096254
+      IconoPlanetOver_1024_25: 1862224205415984214
+      IconoPlanetOver_1024_26: 8587696230582228574
+      IconoPlanetOver_1024_3: 1279845300189915527
+      IconoPlanetOver_1024_4: 8096958597348783342
+      IconoPlanetOver_1024_5: -2584698122428923678
+      IconoPlanetOver_1024_6: 5534144045799724128
+      IconoPlanetOver_1024_7: -8683432716009335443
+      IconoPlanetOver_1024_8: -4247532052029652000
+      IconoPlanetOver_1024_9: -1631043193274516925
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
