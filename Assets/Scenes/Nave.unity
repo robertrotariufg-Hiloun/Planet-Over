@@ -244,6 +244,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TextoDialogoIA
   velocidad: 0.04
+  sonar: 0
+  sonidosLetra:
+  - {fileID: 8300000, guid: 15b1bf213af31684395e4201fe386244, type: 3}
+  - {fileID: 8300000, guid: 76cf43ebd87773449b3423c58cf4625b, type: 3}
+  - {fileID: 8300000, guid: c7dce8647b9f85c479bc4b227921f4a4, type: 3}
+  cadaCuantasLetras: 2
 --- !u!1 &9404550
 GameObject:
   m_ObjectHideFlags: 0
@@ -23111,7 +23117,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1875464881861882743, guid: 18c8b66f94aa2ad41b6589a1dd1df829, type: 3}
       propertyPath: m_SortingOrder
-      value: 13
+      value: 14
       objectReference: {fileID: 0}
     - target: {fileID: 2487077642983902613, guid: 18c8b66f94aa2ad41b6589a1dd1df829, type: 3}
       propertyPath: m_Pivot.x
@@ -24691,6 +24697,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TextoDialogoIA
   velocidad: 0.04
+  sonar: 1
+  sonidosLetra:
+  - {fileID: 8300000, guid: 15b1bf213af31684395e4201fe386244, type: 3}
+  - {fileID: 8300000, guid: 76cf43ebd87773449b3423c58cf4625b, type: 3}
+  - {fileID: 8300000, guid: c7dce8647b9f85c479bc4b227921f4a4, type: 3}
+  cadaCuantasLetras: 2
 --- !u!1 &1745263279
 GameObject:
   m_ObjectHideFlags: 0
@@ -25914,10 +25926,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
@@ -25946,7 +25958,7 @@ Canvas:
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
-  m_SortingOrder: 10
+  m_SortingOrder: 12
   m_TargetDisplay: 0
 --- !u!224 &1891893264
 RectTransform:
