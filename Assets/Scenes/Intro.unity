@@ -151,7 +151,7 @@ MonoBehaviour:
   video: {fileID: 1372406226}
   duracion: 10
   siguienteEscena: Nave
-  sePuedeSaltar: 1
+  sePuedeSaltar: 0
   reiniciarPartida: 0
 --- !u!4 &40308356
 Transform:
