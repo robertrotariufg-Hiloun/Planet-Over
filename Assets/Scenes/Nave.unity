@@ -7194,7 +7194,6 @@ MonoBehaviour:
     - tipo: 7
       cantidad: 0
       imageObj: {fileID: 0}
-  dayDuration: 300
   startHour: 8
   endHour: 23
   clockText: {fileID: 661226985}
@@ -7230,7 +7229,7 @@ MonoBehaviour:
   notificationPrefab: {fileID: 0}
   notificationContainer: {fileID: 0}
   panelPausa: {fileID: 1510093160}
-  canvasSettings: {fileID: 0}
+  canvasSettings: {fileID: 1817695851}
   itemResumenPrefab: {fileID: 7678793071168922996, guid: c9bc905980ad57549bff612704c14727, type: 3}
   contenidoResumen: {fileID: 572196688}
   dayCompletedText: {fileID: 1568875554}
@@ -23297,7 +23296,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1510093161
 RectTransform:
   m_ObjectHideFlags: 0
