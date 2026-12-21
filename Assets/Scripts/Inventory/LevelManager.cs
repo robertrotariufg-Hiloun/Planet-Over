@@ -13,7 +13,6 @@ public class LevelManager : MonoBehaviour
     public GameData gameData;
 
     [Header("Temps")]
-    [SerializeField]
     private float dayDuration = 180f;
     [SerializeField]
     private int startHour = 8;
