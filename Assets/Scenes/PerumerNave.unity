@@ -153,8 +153,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -125.5, y: 42}
-  m_SizeDelta: {x: 25, y: 18}
+  m_AnchoredPosition: {x: -142, y: 42}
+  m_SizeDelta: {x: 22.9, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &7418363
 MonoBehaviour:
@@ -1005,12 +1005,12 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 25
+  m_fontSize: 23
   m_fontSizeBase: 25
   m_fontWeight: 400
   m_enableAutoSizing: 1
   m_fontSizeMin: 10
-  m_fontSizeMax: 25
+  m_fontSizeMax: 23
   m_fontStyle: 0
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -1173,12 +1173,12 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 25
+  m_fontSize: 23
   m_fontSizeBase: 25
   m_fontWeight: 400
   m_enableAutoSizing: 1
   m_fontSizeMin: 10
-  m_fontSizeMax: 25
+  m_fontSizeMax: 23
   m_fontStyle: 0
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -1762,12 +1762,12 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 25
+  m_fontSize: 23
   m_fontSizeBase: 25
   m_fontWeight: 400
   m_enableAutoSizing: 1
   m_fontSizeMin: 10
-  m_fontSizeMax: 25
+  m_fontSizeMax: 23
   m_fontStyle: 0
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -2198,19 +2198,19 @@ MonoBehaviour:
   - nombre: Visita 1 (basicas)
     ofertas:
     - pides: 0
-      cantidadPides: 5
+      cantidadPides: 2
       pides2: 0
       cantidadPides2: 0
       recibes: 2
       cantidadRecibes: 2
     - pides: 1
-      cantidadPides: 5
+      cantidadPides: 3
       pides2: 0
       cantidadPides2: 0
       recibes: 3
       cantidadRecibes: 2
     - pides: 0
-      cantidadPides: 4
+      cantidadPides: 2
       pides2: 0
       cantidadPides2: 0
       recibes: 1
@@ -2224,7 +2224,7 @@ MonoBehaviour:
       recibes: 6
       cantidadRecibes: 1
     - pides: 1
-      cantidadPides: 4
+      cantidadPides: 3
       pides2: 0
       cantidadPides2: 0
       recibes: 6
@@ -2379,12 +2379,12 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 25
+  m_fontSize: 23
   m_fontSizeBase: 25
   m_fontWeight: 400
   m_enableAutoSizing: 1
   m_fontSizeMin: 10
-  m_fontSizeMax: 25
+  m_fontSizeMax: 23
   m_fontStyle: 0
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
