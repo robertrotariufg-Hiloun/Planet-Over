@@ -189,7 +189,8 @@ public class EnemyBase : MonoBehaviour
     public void KnockBack(float _knockbackForce, Vector2 _direct)
     {
         knockback = true;
-        rb.AddForce(_direct * _knockbackForce);
+        rb.linearVelocity = Vector2.zero;                                  
+        rb.AddForce(_direct.normalized * _knockbackForce, ForceMode2D.Impulse);
         Invoke("KnockbackEnd", 1f);
     }
 
