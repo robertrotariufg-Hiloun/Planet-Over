@@ -155,7 +155,7 @@ public class LevelManager : MonoBehaviour
 
     public void Pause()
     {
-        if (panelCrafteo != null && panelCrafteo.activeInHierarchy  && player.enZonaCrafteo) return;
+        if (panelCrafteo != null && panelCrafteo.activeInHierarchy  && player.enZonaCrafteo && player.enItems) return;
 
         if (!panelPausa.activeInHierarchy)
         {
@@ -183,6 +183,7 @@ public class LevelManager : MonoBehaviour
     public void AbrirOpciones()
     {
         panelPausa.SetActive(false);
+
         canvasSettings.SetActive(true);
     }
 

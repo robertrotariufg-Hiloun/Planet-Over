@@ -86,6 +86,7 @@ public class PlayerController : MonoBehaviour
     private float pasoTimer;
     private bool hambreSono;
     public bool enZonaCrafteo;
+    public bool enItems;
     private GameObject latido;
 
     private void Start()
@@ -454,6 +455,10 @@ public class PlayerController : MonoBehaviour
             enZonaCrafteo = true;
             inventario.EntrarZonaCrafteo();
         }
+        if (collision.CompareTag("Items"))
+        {
+            enItems = true;
+        }
     }
 
     private void OnTriggerExit2D(Collider2D collision)
@@ -462,6 +467,10 @@ public class PlayerController : MonoBehaviour
         {
             enZonaCrafteo = false;
             inventario.SalirZonaCrafteo();
+        }
+        if (collision.CompareTag("Items"))
+        {
+            enItems = false;
         }
     }
 
