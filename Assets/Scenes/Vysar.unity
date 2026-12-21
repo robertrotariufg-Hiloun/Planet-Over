@@ -3656,9 +3656,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1331614977776179181}
-        m_TargetAssemblyTypeName: PlayerController, Assembly-CSharp
-        m_MethodName: Reanudar
+      - m_Target: {fileID: 389136421}
+        m_TargetAssemblyTypeName: LevelManager, Assembly-CSharp
+        m_MethodName: Reiniciar
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -4862,7 +4862,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9179607420467988748, guid: d1a7a745533c9eb41aa39134a352a833, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
@@ -62480,9 +62480,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1331614977776179181}
-        m_TargetAssemblyTypeName: PlayerController, Assembly-CSharp
-        m_MethodName: SalirAlMenu
+      - m_Target: {fileID: 389136421}
+        m_TargetAssemblyTypeName: LevelManager, Assembly-CSharp
+        m_MethodName: Exit
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -69904,8 +69904,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1331614977776179181}
-        m_TargetAssemblyTypeName: PlayerController, Assembly-CSharp
+      - m_Target: {fileID: 389136421}
+        m_TargetAssemblyTypeName: LevelManager, Assembly-CSharp
         m_MethodName: AbrirOpciones
         m_Mode: 1
         m_Arguments:
@@ -70338,6 +70338,10 @@ PrefabInstance:
       propertyPath: endDayPanel
       value: 
       objectReference: {fileID: 2123528036}
+    - target: {fileID: 3641769362145670133, guid: ddd25aa17d84ab844b99a6473c142452, type: 3}
+      propertyPath: canvasSettings
+      value: 
+      objectReference: {fileID: 1684735913}
     - target: {fileID: 3641769362145670133, guid: ddd25aa17d84ab844b99a6473c142452, type: 3}
       propertyPath: continueButton
       value: 
