@@ -1,4 +1,5 @@
 using System.Collections;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.EventSystems;
@@ -24,11 +25,19 @@ public class VisorObjeto : MonoBehaviour, IPointerEnterHandler, IPointerExitHand
     [Header("Tamano")]
     public int escala = 8;
 
+    [Header("Descripcion")]
+    public TMP_Text textoDescripcion;
+    [TextArea(2, 6)] public string descripcion;
+    public bool maquinaDeEscribir = true;
+    public float letrasPorSegundo = 40f;
+
     [HideInInspector] public bool estaAbierto;
     [HideInInspector] public int frameCierre = -1;
 
     AudioSource fuente;
     bool animando;
+    bool escribiendo;
+    float letrasMostradas;
     bool yaHecho;
     int frameApertura;
     float escalaTiempoAntes;
@@ -57,6 +66,8 @@ public class VisorObjeto : MonoBehaviour, IPointerEnterHandler, IPointerExitHand
 
         if (yaHecho && frames.Length > 0) Poner(frames[frames.Length - 1]);
         else Poner(spriteNormal);
+
+        MostrarDescripcion();
     }
 
     public void Cerrar()
@@ -68,6 +79,8 @@ public class VisorObjeto : MonoBehaviour, IPointerEnterHandler, IPointerExitHand
         if (reiniciarAlCerrar) yaHecho = false;
         else if (animando && !enBucle && frames.Length > 0) yaHecho = true;
         animando = false;
+        escribiendo = false;
+        if (textoDescripcion != null) textoDescripcion.gameObject.SetActive(false);
 
         estaAbierto = false;
         frameCierre = Time.frameCount;
@@ -81,6 +94,8 @@ public class VisorObjeto : MonoBehaviour, IPointerEnterHandler, IPointerExitHand
     void Update()
     {
         if (!estaAbierto) return;
+
+        if (escribiendo) Escribir();
 
         if (Input.GetKeyDown(KeyCode.E) && Time.frameCount > frameApertura) Cerrar();
     }
@@ -140,6 +155,39 @@ public class VisorObjeto : MonoBehaviour, IPointerEnterHandler, IPointerExitHand
         Sonar(sonidoParar);
         animando = false;
         Poner(spriteResaltado != null ? spriteResaltado : spriteNormal);
+    }
+
+    void MostrarDescripcion()
+    {
+        if (textoDescripcion == null) return;
+
+        textoDescripcion.gameObject.SetActive(true);
+        textoDescripcion.text = descripcion;
+        letrasMostradas = 0f;
+
+        if (maquinaDeEscribir && letrasPorSegundo > 0f && !string.IsNullOrEmpty(descripcion))
+        {
+            textoDescripcion.maxVisibleCharacters = 0;
+            escribiendo = true;
+        }
+        else
+        {
+            textoDescripcion.maxVisibleCharacters = int.MaxValue;
+            escribiendo = false;
+        }
+    }
+
+    void Escribir()
+    {
+        letrasMostradas += letrasPorSegundo * Time.unscaledDeltaTime;
+        int n = (int)letrasMostradas;
+        textoDescripcion.maxVisibleCharacters = n;
+
+        if (n >= textoDescripcion.text.Length)
+        {
+            textoDescripcion.maxVisibleCharacters = int.MaxValue;
+            escribiendo = false;
+        }
     }
 
     void Poner(Sprite s)
