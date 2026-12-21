@@ -25,5 +25,5 @@ MonoBehaviour:
   metal: 5
   stone: 20
   fluorita: 15
-  sugilita: 15
+  sugilita: 13
   siguienteNivel: {fileID: 0}

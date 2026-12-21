@@ -77,7 +77,7 @@ public class CraftingManager : MonoBehaviour
             && levelManager.GetCantidad(TipoRecurso.FragmentoMetal) >= receta.metal
             && levelManager.GetCantidad(TipoRecurso.Piedra) >= receta.stone
             && levelManager.GetCantidad(TipoRecurso.Fluorita) >= receta.fluorita
-            && levelManager.GetCantidad(TipoRecurso.Mineral) >= receta.sugilita;
+            && levelManager.GetCantidad(TipoRecurso.Sugilita) >= receta.sugilita;
     }
 
     private void RestarRecursos(Receta receta)
@@ -87,6 +87,6 @@ public class CraftingManager : MonoBehaviour
         levelManager.ConsumeItem(TipoRecurso.FragmentoMetal, receta.metal);
         levelManager.ConsumeItem(TipoRecurso.Piedra, receta.stone);
         levelManager.ConsumeItem(TipoRecurso.Fluorita, receta.fluorita);
-        levelManager.ConsumeItem(TipoRecurso.Mineral, receta.sugilita);
+        levelManager.ConsumeItem(TipoRecurso.Sugilita, receta.sugilita);
     }
 }

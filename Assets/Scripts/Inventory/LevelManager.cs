@@ -14,7 +14,7 @@ public class LevelManager : MonoBehaviour
 
     [Header("Temps")]
     [SerializeField]
-    private float dayDuration = 300f;
+    private float dayDuration = 180f;
     [SerializeField]
     private int startHour = 8;
     [SerializeField]
@@ -328,7 +328,7 @@ public class LevelManager : MonoBehaviour
             case TipoRecurso.Piedra: return "Piedra";
             case TipoRecurso.PlantaAzul: return "Planta Azul";
             case TipoRecurso.Fluorita: return "Fluorita";
-            case TipoRecurso.Mineral: return "Sugilita";
+            case TipoRecurso.Sugilita: return "Sugilita";
             case TipoRecurso.Comida: return "Carne";
             default: return tipo.ToString();
         }
@@ -411,14 +411,11 @@ public class LevelManager : MonoBehaviour
             gameManager.ExpeditionDone)
             return;
 
-        Debug.Log("S'ha acabat el temps! L'expedició ha finalitzat.");
-
         HandleExpeditionFailure();
     }
 
     public void HandleSuccessfulEscape()
     {
-        Debug.Log("FADE: HandleSuccessfulEscape");
         if (gameManager == null || gameManager.ExpeditionDone)
             return;
 
@@ -428,7 +425,6 @@ public class LevelManager : MonoBehaviour
 
     public void HandleExpeditionFailure()
     {
-        Debug.Log("FADE: HandleExpeditionFailure");
         if (gameManager == null || gameManager.ExpeditionDone)
             return;
 
@@ -438,7 +434,6 @@ public class LevelManager : MonoBehaviour
 
     public void HandlePlayerDeath()
     {
-        Debug.Log("FADE: HandlePlayerDeath");
         if (gameManager == null || gameManager.ExpeditionDone)
             return;
 
@@ -519,8 +514,6 @@ public class LevelManager : MonoBehaviour
 
     public void ContinueToShip()
     {
-
-
         if (gameManager != null)
             gameManager.ConfirmExpeditionReturned();
 

@@ -99,7 +99,7 @@ public class GameManager : MonoBehaviour
         }
     }
 
-    public float DayDuration { get; private set; } = 300f;
+    public float DayDuration { get; private set; } = 180f;
 
     public void BeginExpedition()
     {

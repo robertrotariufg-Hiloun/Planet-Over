@@ -8,7 +8,7 @@ public static class TablaProbabilidades
 
         if (r < 75f) return TipoRecurso.Piedra;
         if (r < 85f) return TipoRecurso.Fluorita;
-        if (r < 95f) return TipoRecurso.Mineral;
+        if (r < 95f) return TipoRecurso.Sugilita;
         return TipoRecurso.FragmentoMetal;
     }
 
@@ -18,7 +18,7 @@ public static class TablaProbabilidades
 
         switch (tipo)
         {
-            case TipoRecurso.Mineral:
+            case TipoRecurso.Sugilita:
             case TipoRecurso.Fluorita:
                 if (r < 60f) return 1;
                 if (r < 92f) return 2;

@@ -25,7 +25,7 @@ public class PanelMateriales : MonoBehaviour
         TipoRecurso.PlantaRoja,
         TipoRecurso.PlantaAzul,
         TipoRecurso.Fluorita,
-        TipoRecurso.Mineral,
+        TipoRecurso.Sugilita,
         TipoRecurso.FragmentoMetal,
     };
 

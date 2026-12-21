@@ -271,7 +271,7 @@ public class IntercambioMercader : MonoBehaviour
             case Item.PlantaAzul: return TipoRecurso.PlantaAzul;
             case Item.PolvoMetal: return TipoRecurso.FragmentoMetal;
             case Item.Fluorita: return TipoRecurso.Fluorita;
-            case Item.Sugilita: return TipoRecurso.Mineral;
+            case Item.Sugilita: return TipoRecurso.Sugilita;
             default: return TipoRecurso.PlantaRoja;
         }
     }

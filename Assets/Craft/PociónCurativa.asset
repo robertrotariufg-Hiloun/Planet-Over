@@ -20,7 +20,7 @@ MonoBehaviour:
   itemName: LIFE POTION
   description: Recupera +50 de vida.
   LVL: 
-  redPlant: 5
+  redPlant: 3
   bluePlant: 2
   metal: 0
   stone: 0

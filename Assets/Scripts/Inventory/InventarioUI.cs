@@ -196,7 +196,7 @@ public class InventarioUI : MonoBehaviour
         }
         if (receta.sugilita > 0)
         {
-            coste += "x" + receta.sugilita + " Mineral\n";
+            coste += "x" + receta.sugilita + " Sugilita\n";
         }
         costeText.text = coste;
     }

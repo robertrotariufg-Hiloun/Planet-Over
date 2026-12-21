@@ -9,7 +9,7 @@ public enum TipoRecurso
     Piedra,
     PlantaAzul,
     Fluorita,
-    Mineral,
+    Sugilita,
     Comida,
     
     Pocion
