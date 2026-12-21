@@ -65000,8 +65000,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 7932153089972131208}
-        m_TargetAssemblyTypeName: PlayerController, Assembly-CSharp
+      - m_Target: {fileID: 7555592523838714505}
+        m_TargetAssemblyTypeName: LevelManager, Assembly-CSharp
         m_MethodName: AbrirOpciones
         m_Mode: 1
         m_Arguments:
@@ -74767,9 +74767,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 7932153089972131208}
-        m_TargetAssemblyTypeName: PlayerController, Assembly-CSharp
-        m_MethodName: Reanudar
+      - m_Target: {fileID: 7555592523838714505}
+        m_TargetAssemblyTypeName: LevelManager, Assembly-CSharp
+        m_MethodName: Exit
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -75493,9 +75493,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 7932153089972131208}
-        m_TargetAssemblyTypeName: PlayerController, Assembly-CSharp
-        m_MethodName: SalirAlMenu
+      - m_Target: {fileID: 7555592523838714505}
+        m_TargetAssemblyTypeName: LevelManager, Assembly-CSharp
+        m_MethodName: MainMenuButton
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -82346,6 +82346,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 0}
     - target: {fileID: 3641769362145670133, guid: ddd25aa17d84ab844b99a6473c142452, type: 3}
+      propertyPath: panelPausa
+      value: 
+      objectReference: {fileID: 1413699320}
+    - target: {fileID: 3641769362145670133, guid: ddd25aa17d84ab844b99a6473c142452, type: 3}
       propertyPath: dayDuration
       value: 120
       objectReference: {fileID: 0}
@@ -82373,6 +82377,10 @@ PrefabInstance:
       propertyPath: curativosText
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 3641769362145670133, guid: ddd25aa17d84ab844b99a6473c142452, type: 3}
+      propertyPath: canvasSettings
+      value: 
+      objectReference: {fileID: 1092201304}
     - target: {fileID: 3641769362145670133, guid: ddd25aa17d84ab844b99a6473c142452, type: 3}
       propertyPath: continueButton
       value: 
