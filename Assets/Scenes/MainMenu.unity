@@ -247,8 +247,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MusicaEscena
   musica: {fileID: 8300000, guid: a3135f5d4bd5347afb71f4067525d2a2, type: 3}
-  volumen: 0.2
-  pararMusicaSiNoHay: 0
+  volumen: 0.1
+  pararMusicaSiNoHay: 1
 --- !u!4 &390819316
 Transform:
   m_ObjectHideFlags: 0
