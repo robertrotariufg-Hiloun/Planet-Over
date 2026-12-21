@@ -199,7 +199,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 6
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5048930912946918542, guid: aeaddd17f368d134aa9af29aa09ec505, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -74769,7 +74769,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 7555592523838714505}
         m_TargetAssemblyTypeName: LevelManager, Assembly-CSharp
-        m_MethodName: Exit
+        m_MethodName: Reanudar
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -75965,7 +75965,7 @@ GameObject:
   - component: {fileID: 1322777961}
   - component: {fileID: 1322777960}
   m_Layer: 5
-  m_Name: Reanudar (1)
+  m_Name: PAUSA
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -76033,19 +76033,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1322777961}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: 
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!114 &1322777961
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -76727,8 +76715,8 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1260093642}
-  - {fileID: 1105680274}
   - {fileID: 1322777959}
+  - {fileID: 1105680274}
   - {fileID: 360798427}
   - {fileID: 1282982350}
   - {fileID: 1603933362}
