@@ -250,6 +250,8 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 76cf43ebd87773449b3423c58cf4625b, type: 3}
   - {fileID: 8300000, guid: c7dce8647b9f85c479bc4b227921f4a4, type: 3}
   cadaCuantasLetras: 2
+  icono: {fileID: 0}
+  margen: 20
 --- !u!1 &9404550
 GameObject:
   m_ObjectHideFlags: 0
@@ -6068,7 +6070,7 @@ MonoBehaviour:
   asistente: {fileID: 693987662}
   mensajeExpedicion: VE AL SELECTOR DE PLANETAS PARA INICIAR LA EXPEDICION
   mensajeDescansar: BUEN TRABAJO. VE A DESCANSAR PARA EMPEZAR UN NUEVO DIA
-  mensajeFinal: YA TIENES LOS PROPULSORES. VE AL VENTANAL PARA VOLVER A CASA
+  mensajeFinal: YA TIENES LOS PROPULSORES. VE AL VENTANAL PARA IR A SELVARA
 --- !u!1 &136928187
 GameObject:
   m_ObjectHideFlags: 0
@@ -8697,7 +8699,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -747.9, y: 57.3}
+  m_AnchoredPosition: {x: -485, y: 57.3}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &489301475
@@ -24703,6 +24705,8 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 76cf43ebd87773449b3423c58cf4625b, type: 3}
   - {fileID: 8300000, guid: c7dce8647b9f85c479bc4b227921f4a4, type: 3}
   cadaCuantasLetras: 2
+  icono: {fileID: 489301473}
+  margen: 55
 --- !u!1 &1745263279
 GameObject:
   m_ObjectHideFlags: 0

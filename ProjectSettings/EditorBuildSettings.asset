@@ -27,6 +27,9 @@ EditorBuildSettings:
     path: Assets/Scenes/Trans/TransVysar.unity
     guid: 2c57770bfca45b742b8a57d18fc112f0
   - enabled: 1
+    path: Assets/Scenes/Trans/TransSelvara.unity
+    guid: df24ccdaf3a0b254bbfe6c25c704ae32
+  - enabled: 1
     path: Assets/Scenes/PerumerNave.unity
     guid: 7cadd887b523f1340bce181a403a4250
   - enabled: 1

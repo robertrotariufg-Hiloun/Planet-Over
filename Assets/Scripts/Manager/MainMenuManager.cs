@@ -20,6 +20,10 @@ public class MainMenuManager : MonoBehaviour
     private void Start()
     {
         Time.timeScale = 1f;
+        if (GameManager.Instance != null)
+        {
+            GameManager.Instance.ResetRun();
+        }
     }
 
     public void Play()

@@ -293,6 +293,22 @@ public class GameManager : MonoBehaviour
         HasPlayerStats = false;
         IsPlayer2 = false;
         PropulsoresCrafteados = false;
+
+        if (Data != null)
+        {
+            if (Data.recursos != null)
+            {
+                for (int i = 0; i < Data.recursos.Length; i++)
+                {
+                    Data.recursos[i].cantidad = 0;
+                }
+            }
+
+            if (Data.inventarioUsuario != null)
+            {
+                Data.inventarioUsuario.Clear();
+            }
+        }
     }
 
     public void FinishExpeditionDay()

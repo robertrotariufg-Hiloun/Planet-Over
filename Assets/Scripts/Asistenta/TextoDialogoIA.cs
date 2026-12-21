@@ -15,6 +15,11 @@ public class TextoDialogoIA : MonoBehaviour
     [SerializeField]
     private int cadaCuantasLetras = 2;
 
+    [SerializeField]
+    private RectTransform icono;      
+    [SerializeField]
+    private float margen = 55f;
+
     private Text texto;
     private Coroutine escribiendo;
 
@@ -41,6 +46,7 @@ public class TextoDialogoIA : MonoBehaviour
         for (int i = 0; i < mensaje.Length; i++)
         {
             texto.text += mensaje[i];
+            ColocarIcono();                        
 
             if (char.IsWhiteSpace(mensaje[i]) == false)
             {
@@ -56,6 +62,20 @@ public class TextoDialogoIA : MonoBehaviour
         }
 
         escribiendo = null;
+    }
+
+    private void ColocarIcono()
+    {
+        if (icono == null)
+        {
+            return;
+        }
+
+        float ancho = Mathf.Min(texto.preferredWidth, texto.rectTransform.rect.width);
+
+        float x = -ancho / 2f - margen;
+
+        icono.anchoredPosition = new Vector2(x, icono.anchoredPosition.y);
     }
 
     private void SonarLetra()

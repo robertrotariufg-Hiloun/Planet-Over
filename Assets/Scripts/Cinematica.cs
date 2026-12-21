@@ -1,19 +1,40 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.Video;
 
 public class Cinematica : MonoBehaviour
 {
     [SerializeField]
-    private float duracion = 10f;                
+    private VideoPlayer video;                 
     [SerializeField]
-    private string siguienteEscena = "Nave"; 
+    private float duracion = 5f;               
     [SerializeField]
-    private bool sePuedeSaltar = true;       
+    private string siguienteEscena = "Nave";   
+    [SerializeField]
+    private bool sePuedeSaltar = true;         
     [SerializeField]
     private bool reiniciarPartida = false;     
 
     private float tiempo;
     private bool cargando;
+
+    void Start()
+    {
+        if (AudioManager.instance != null)
+        {
+            AudioSource[] fuentes = AudioManager.instance.GetComponentsInChildren<AudioSource>();
+            foreach (AudioSource fuente in fuentes)
+            {
+                fuente.Stop();
+            }
+        }
+
+        if (video != null)
+        {
+            video.isLooping = false;                 
+            video.loopPointReached += AlAcabarVideo;   
+        }
+    }
 
     void Update()
     {
@@ -22,21 +43,37 @@ public class Cinematica : MonoBehaviour
             return;
         }
 
-        tiempo += Time.deltaTime;
-
-        bool saltar = sePuedeSaltar == true && Input.anyKeyDown;
-
-        if (tiempo >= duracion || saltar == true)
+        if (sePuedeSaltar == true && Input.anyKeyDown)
         {
             Terminar();
+            return;
         }
+
+        if (video == null)
+        {
+            tiempo += Time.deltaTime;
+
+            if (tiempo >= duracion)
+            {
+                Terminar();
+            }
+        }
+    }
+
+    private void AlAcabarVideo(VideoPlayer vp)
+    {
+        Terminar();
     }
 
     private void Terminar()
     {
+        if (cargando == true)
+        {
+            return;
+        }
+
         cargando = true;
 
-        // Si la partida ha acabado, borrar el progreso para que la siguiente empiece de cero
         if (reiniciarPartida == true && GameManager.Instance != null)
         {
             GameManager.Instance.ResetRun();

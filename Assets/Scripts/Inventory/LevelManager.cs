@@ -58,12 +58,20 @@ public class LevelManager : MonoBehaviour
 
     [Header("UI")]
     
-    [SerializeField] private GameObject panelPausa;
-    [SerializeField] private GameObject canvasSettings;
-    [SerializeField] private GameObject itemResumenPrefab;
-    [SerializeField] private Transform contenidoResumen;
-    [SerializeField] private TMP_Text dayCompletedText;
-    [SerializeField] private GameObject panelCrafteo;
+    [SerializeField] 
+    private GameObject panelPausa;
+    [SerializeField] 
+    private GameObject canvasSettings;
+    [SerializeField] 
+    private GameObject itemResumenPrefab;
+    [SerializeField] 
+    private Transform contenidoResumen;
+    [SerializeField] 
+    private TMP_Text dayCompletedText;
+    [SerializeField] 
+    private GameObject noRecursosText;
+    [SerializeField] 
+    private GameObject panelCrafteo;
 
     private Text armaText;
     private Text armaduraText;
@@ -551,8 +559,10 @@ public class LevelManager : MonoBehaviour
 
         expeditionSummaryText.text = escaped ? "EXPEDICION COMPLETADA" : "EXPEDICION FALLIDA";
 
-        if (!hasResources)
-            expeditionSummaryText.text += "\nNo has recogido recursos.";
+        if (noRecursosText != null)
+        {
+            noRecursosText.SetActive(hasResources == false);
+        }
 
         dayCompletedText.text = "DIA " + GetCurrentDay() + " COMPLETADO!";
 

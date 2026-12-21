@@ -2468,7 +2468,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5a98b5a81a14a42b0adddc710dae0bed, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenuManager
-  Nave: Nave
+  Nave: Intro
   settingsPanel: {fileID: 1129607284}
   sonidoConfirmar: {fileID: 8300000, guid: febb63edda325f64c84257617571c004, type: 3}
   sonidoClick: {fileID: 8300000, guid: a573ca31d27d23c45a10002a752ac44f, type: 3}
