@@ -5,7 +5,15 @@ using UnityEngine.UI;
 public class TextoDialogoIA : MonoBehaviour
 {
     [SerializeField]
-    private float velocidad = 0.04f;    
+    private float velocidad = 0.04f;
+
+    [Header("Sonido")]
+    [SerializeField]
+    private bool sonar = true;
+    [SerializeField]
+    private AudioClip[] sonidosLetra;
+    [SerializeField]
+    private int cadaCuantasLetras = 2;
 
     private Text texto;
     private Coroutine escribiendo;
@@ -15,10 +23,8 @@ public class TextoDialogoIA : MonoBehaviour
         texto = GetComponent<Text>();
     }
 
-    // Escribe el mensaje letra a letra
     public void Escribir(string mensaje)
     {
-        // Si estaba escribiendo otra frase, la corta
         if (escribiendo != null)
         {
             StopCoroutine(escribiendo);
@@ -30,13 +36,45 @@ public class TextoDialogoIA : MonoBehaviour
     private IEnumerator EscribirLetras(string mensaje)
     {
         texto.text = "";
+        int contador = 0;
 
         for (int i = 0; i < mensaje.Length; i++)
         {
-            texto.text += mensaje[i];                         
+            texto.text += mensaje[i];
+
+            if (char.IsWhiteSpace(mensaje[i]) == false)
+            {
+                contador++;
+
+                if (contador % Mathf.Max(1, cadaCuantasLetras) == 0)
+                {
+                    SonarLetra();
+                }
+            }
+
             yield return new WaitForSecondsRealtime(velocidad);
         }
 
         escribiendo = null;
+    }
+
+    private void SonarLetra()
+    {
+        if (sonar == false || sonidosLetra == null || sonidosLetra.Length == 0)
+        {
+            return;
+        }
+
+        if (AudioManager.instance == null)
+        {
+            return;
+        }
+
+        AudioClip clip = sonidosLetra[Random.Range(0, sonidosLetra.Length)];
+
+        if (clip != null)
+        {
+            AudioManager.instance.PlayUISFX(clip);
+        }
     }
 }

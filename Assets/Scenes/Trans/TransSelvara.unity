@@ -10647,7 +10647,7 @@ MonoBehaviour:
   escalaInicial: 1
   escalaFinal: 5
   duracion: 2.5
-  siguienteEscena: CineSelvara
+  siguienteEscena: EscenaFinal
   sonidoVuelo: {fileID: 8300000, guid: 94c770a9ac926284c9faff5e15c6bf47, type: 3}
 --- !u!1 &1789744434
 GameObject:
